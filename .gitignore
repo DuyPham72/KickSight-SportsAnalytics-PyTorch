@@ -21,3 +21,5 @@ weights/
 outputs/
 runs/
 *.mp4
+# the one clip SoccerNet allowed us to publish
+!demo/reading_fulham_broadcast.mp4

@@ -3,11 +3,11 @@
 KickSight finds every **pass**, **kick (shot)** and **goal** in a broadcast soccer video. It tracks the players and the
 ball, works out where the camera is pointing to place them on the pitch in metres, and spots actions from those positions.
 
-<p align="center"><img src="demo/reading_fulham_goal.gif" width="860"></p>
+<p align="center"><img src="demo/reading_fulham_broadcast.gif" width="860"></p>
 
-*Test game Reading – Fulham. Left: camera view (pitch model through the fitted homography, landmarks +, players).
-Right: the same players on the pitch. Green banner = correct prediction, red = false alarm, yellow = missed.
-SoccerNet video may not be published, so the demo is drawn without its pixels.*
+*30 s of the held-out test game Reading – Fulham. Left: the broadcast with the pitch model drawn through the fitted
+homography, the keypoint landmarks (+) and the tracked players. Right: the same players on the pitch in metres.
+Green banner = correct prediction, red = false alarm, yellow = missed. Video: SoccerNet, shown with permission (see [Credits](#credits)).*
 
 ## Results
 
@@ -57,7 +57,7 @@ model's mAP@1 from 60.0 to 70.5 (figure above).
 3. **Action spotting:** a Transformer reads 7 s of player and ball positions in metres; a 5-model ensemble scores passes
    and kicks, and a rule detects the ball crossing the goal line.
 
-<p align="center"><img src="demo/figures/homography.png" width="860"></p>
+<p align="center"><img src="demo/figures/homography_broadcast.png" width="860"></p>
 
 ## Quick start
 
@@ -145,3 +145,11 @@ third_party/PnLCalib            # git submodule (GPL-2.0)
 data (SoccerNet: non-commercial research only). Built on [PnLCalib](https://github.com/mguti97/PnLCalib),
 [Ultralytics](https://github.com/ultralytics/ultralytics), [timm](https://github.com/huggingface/pytorch-image-models)
 and [SoccerNet](https://www.soccer-net.org/).
+
+## Credits
+
+The 30-second broadcast clip in the demo (`demo/reading_fulham_broadcast.gif`, `demo/reading_fulham_broadcast.mp4`) and
+the frame in `demo/figures/homography_broadcast.png` are from the [SoccerNet](https://www.soccer-net.org/) Ball Action
+Spotting 2025 dataset (Reading – Fulham, English Championship, 1 October 2019). They are shown with the permission of
+the SoccerNet team. All rights to the footage remain with its owners; it may not be reused from this repository. To
+work with the full dataset, sign the [SoccerNet NDA](https://www.soccer-net.org/data).

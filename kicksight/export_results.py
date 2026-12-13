@@ -13,6 +13,9 @@ No detector or calibration network runs here; only the small action models.
 
   python -m kicksight.export_results
   python -m kicksight.export_results --pitch-only --clip-sec 30
+  python -m kicksight.export_results --broadcast --clip-sec 30 --games "2019-10-01 - Reading - Fulham"
+                          broadcast.mp4, broadcast.gif: the pitch-only layout drawn on the broadcast frame
+                          (demo/ has one 30 s clip of this, published with SoccerNet's permission)
 """
 from __future__ import annotations
 import argparse, csv, json, subprocess, shutil, sys
@@ -32,6 +35,7 @@ GREEN, RED, YELLOW, WHITE = (80, 220, 80), (60, 60, 235), (40, 220, 240), (255, 
 def tc(f): return f"{int(f / 25) // 60:02d}:{int(f / 25) % 60:02d}.{int(f % 25 * 4):02d}"
 
 
+LM = (255, 220, 0)                                                      # cyan: keypoint landmarks (pitch model on broadcast)
 TEAM = [(147, 20, 255), (255, 191, 0), (71, 99, 255), (0, 215, 255)]    # team A, team B, unknown, referee (same palette as outputs/demo)
 
 
@@ -142,21 +146,25 @@ def image_polylines(H, wh=(1280, 720)):
     return [r for r in runs if len(r) > 1]
 
 
-def camera_view(H, feet, teams, ball, landmarks, scale=0.5):
-    """The camera's view without its pixels: pitch model through H, keypoint landmarks, players and ball where they stand."""
-    im = np.full((int(720 * scale), int(1280 * scale), 3), (46, 84, 52), np.uint8)
+def camera_view(H, feet, teams, ball, landmarks, scale=0.5, frame=None):
+    """The camera's view: pitch model through H, keypoint landmarks, players and ball where they stand. Drawn on the
+    broadcast frame when one is given, otherwise on plain green (no broadcast pixels)."""
+    size = (int(1280 * scale), int(720 * scale))
+    im = cv2.resize(frame, size, interpolation=cv2.INTER_AREA) if frame is not None else np.full((size[1], size[0], 3), (46, 84, 52), np.uint8)
     if H is None:
         cv2.putText(im, "no calibration (close-up or replay)", (im.shape[1] // 2 - 150, im.shape[0] // 2), cv2.FONT_HERSHEY_SIMPLEX, 0.55, WHITE, 1, cv2.LINE_AA)
     else:
-        for r in image_polylines(H): cv2.polylines(im, [np.int32(r * scale)], False, (230, 230, 230), 1, cv2.LINE_AA)
-    for x, y in landmarks: cv2.drawMarker(im, (int(x * scale), int(y * scale)), (255, 220, 0), cv2.MARKER_CROSS, 11, 2, cv2.LINE_AA)   # cyan +
+        for r in image_polylines(H): cv2.polylines(im, [np.int32(r * scale)], False, (230, 230, 230) if frame is None else LM, 1, cv2.LINE_AA)
+    lm = LM if frame is None else WHITE                              # on the broadcast frame the model lines are cyan, landmarks white
+    for x, y in landmarks: cv2.drawMarker(im, (int(x * scale), int(y * scale)), lm, cv2.MARKER_CROSS, 11, 2, cv2.LINE_AA)
+    if frame is not None: return im                                  # players and ball are already ringed on the frame
     for (x, y), tm in zip(feet, teams):
         cv2.circle(im, (int(x * scale), int(y * scale)), 6, TEAM[tm], -1, cv2.LINE_AA); cv2.circle(im, (int(x * scale), int(y * scale)), 6, (0, 0, 0), 1, cv2.LINE_AA)
     if ball is not None: cv2.circle(im, (int(ball[0] * scale), int(ball[1] * scale)), 4, WHITE, -1, cv2.LINE_AA)
     return im
 
 
-def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
+def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False, broadcast=False):
     t = pd.read_csv(tracks_dir / "tracks.csv"); t = t[(t.frame >= f0) & (t.frame < f1) & t.class_id.isin([1, 2, 3])]
     t = vote_class(t); team = team_of_tracks(video, t, f0, f1)
     boxes = {int(f): d[["class_id", "x1", "y1", "x2", "y2", "track_id"]].values for f, d in t.groupby("frame")}
@@ -202,13 +210,14 @@ def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
             xy = D._project(np.repeat(H[None], len(feet), 0), feet) if len(feet) else xy
             xy = np.array([smooth(int(tid), q, f) if tid >= 0 else q for q, tid in zip(xy, bx[:, 5])]).reshape(-1, 2)
             if f in ball: bm = smooth("ball", D._project(H[None], np.array([ball[f]]))[0], f, alpha=0.5, reset_m=8.0)
-        if pitch_only:                                           # camera view | top-down pitch, no broadcast pixels
+        if pitch_only:                                           # camera view (plain or on the broadcast frame) | top-down pitch
+            cam = camera_view(Hs[k].astype(np.float64) if valid else None, feet, tm, ball.get(f), landmarks(f) if valid else [],
+                              frame=im if broadcast else None)
             im = np.full((size[1], size[0], 3), 255, np.uint8); im[:40] = 0
-            cam = camera_view(Hs[k].astype(np.float64) if valid else None, feet, tm, ball.get(f), landmarks(f) if valid else [])
             mm = minimap(xy, tm, bm, valid, w=PW); im[66:66 + 360, :640] = cam; im[66:66 + mm.shape[0], 652:652 + PW] = mm
-            for x, txt in ((4, "Camera view: pitch model through H, landmarks, players"), (656, "Same moment on the pitch (metres)")):
+            for x, txt in ((4, "Broadcast: pitch model through H, landmarks, players" if broadcast else "Camera view: pitch model through H, landmarks, players"), (656, "Same moment on the pitch (metres)")):
                 cv2.putText(im, txt, (x, 58), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (60, 60, 60), 1, cv2.LINE_AA)
-            cv2.drawMarker(im, (812, 18), (255, 220, 0), cv2.MARKER_CROSS, 11, 2, cv2.LINE_AA)       # key: landmark, referee, ball
+            cv2.drawMarker(im, (812, 18), WHITE if broadcast else LM, cv2.MARKER_CROSS, 11, 2, cv2.LINE_AA)       # key: landmark, referee, ball
             cv2.circle(im, (930, 18), 6, TEAM[3], -1, cv2.LINE_AA); cv2.circle(im, (1036, 18), 4, WHITE, -1, cv2.LINE_AA)
             for x, txt in ((824, "landmark"), (942, "referee"), (1046, "ball")):
                 cv2.putText(im, txt, (x, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.5, WHITE, 1, cv2.LINE_AA)
@@ -230,8 +239,9 @@ def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", str(out)], check=True)
         tmp.unlink()
         if pitch_only:                                           # GIF for the README (8 fps, 256-colour palette)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-vf", "fps=8,split[a][b];[a]palettegen[p];[b][p]paletteuse",
-                            str(out.with_suffix(".gif"))], check=True)
+            vf = ("fps=6,scale=900:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];"   # real frames: ~8 MB
+                  "[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle") if broadcast else "fps=8,split[a][b];[a]palettegen[p];[b][p]paletteuse"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-vf", vf, str(out.with_suffix(".gif"))], check=True)
     else:
         tmp.replace(out)
 
@@ -240,6 +250,8 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--clip-sec", type=int, default=180); ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", type=Path, default=EXPORTS)
     ap.add_argument("--pitch-only", action="store_true", help="draw the clip without broadcast pixels: camera view + top-down pitch (pitch.mp4 + pitch.gif)")
+    ap.add_argument("--broadcast", action="store_true", help="like --pitch-only, but the camera view is drawn on the broadcast frame (broadcast.mp4 + broadcast.gif)")
+    ap.add_argument("--games", nargs="+", default=TEST, help="test games to export (default: both)")
     ap.add_argument("--minimap-dense", default=None, help="homography file used for the minimap only, e.g. dense_H_gate.npz (default: the same file the events come from, dense_H_vit_gate.npz)"); a = ap.parse_args()
     cfg = [r for r in json.load(open(ACTIONS / "snbas_eval.json"))["rows"] if r["postproc"] == "tuned on val"][0]["cfg"]
     models = []
@@ -248,7 +260,7 @@ def main():
         m = ActionHead(num_fg_classes=3, **ck["arch"]).to(a.device); m.load_state_dict(ck["model"]); models.append(m.eval())
     ga = argparse.Namespace(tracks_root=TRACKS, calib_root=CALIB, dense_name="dense_H_vit_gate.npz")   # final system #12 (ViTPose-S)
     summary = []
-    for name in TEST:
+    for name in a.games:
         g = E.load_game(name, "pitch", ga); od = a.out / name; od.mkdir(parents=True, exist_ok=True)
         p = np.mean([D.frame_probs(m, g, a.device) for m in models], 0); p[:, 2] = D.goal_rule_score(g.feats)
         rows, preds = [], []
@@ -268,7 +280,8 @@ def main():
         goal = [r["frame"] for r in rows if r["class"] == "GOAL" and r["result"] == "hit"]
         f0 = max(0, (goal[0] if goal else g.num_frames // 3) - int(a.clip_sec * 25 * 2 / 3)); f1 = min(g.num_frames, f0 + a.clip_sec * 25)
         render(g, rows, f0, f1, E.SNBAS / name / "720p.mp4", ga.tracks_root / name, ga.calib_root / name / (a.minimap_dense or ga.dense_name),
-               od / ("pitch.mp4" if a.pitch_only else "clip.mp4"), pitch_only=a.pitch_only)
+               od / ("broadcast.mp4" if a.broadcast else "pitch.mp4" if a.pitch_only else "clip.mp4"),
+               pitch_only=a.pitch_only or a.broadcast, broadcast=a.broadcast)
         print(f"{name}: clip {tc(f0)}-{tc(f1)} -> {od}", flush=True)
     with open(a.out / "summary.md", "w") as fp:
         fp.write("# Final system on the test games\n\n| game | class | found | false alarms | missed | F1 |\n|---|---|---|---|---|---|\n")
