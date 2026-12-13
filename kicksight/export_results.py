@@ -6,8 +6,9 @@ Per game, into exports/<game>/:
   clip.mp4                3-minute overlay from the cached detections: team-coloured ellipses under the players
                           (referee yellow), ball, minimap, prediction banners
                           (green = matches a label within 1 s, red = false alarm, yellow = labelled event we missed)
-  pitch.mp4, pitch.gif    with --pitch-only: the same clip drawn on a top-down pitch only (no broadcast pixels;
-                          this is what demo/ shows, since SoccerNet video may not be published)
+  pitch.mp4, pitch.gif    with --pitch-only: the same clip without broadcast pixels: camera view (pitch model through H,
+                          landmarks, players) beside the top-down pitch; this is what demo/ shows, since SoccerNet
+                          video may not be published
 No detector or calibration network runs here; only the small action models.
 
   python -m kicksight.export_results
@@ -105,6 +106,56 @@ def minimap(xy, teams, ball, valid, w=320):
     return m
 
 
+def pitch_lines(n=40):
+    """Pitch markings (metres, centre origin) as densified polylines, so they bend correctly through a homography."""
+    L, W = D.PW / 2, D.PH / 2
+    seg = [[(-L, -W), (L, -W)], [(L, -W), (L, W)], [(L, W), (-L, W)], [(-L, W), (-L, -W)], [(0, -W), (0, W)]]
+    for s in (-1, 1):
+        seg += [[(s * L, -20.16), (s * 36, -20.16), (s * 36, 20.16), (s * L, 20.16)],
+                [(s * L, -9.16), (s * 47, -9.16), (s * 47, 9.16), (s * L, 9.16)]]
+        a = np.arccos(5.5 / 9.15); t = np.linspace(-a, a, n) + (np.pi if s > 0 else 0)   # penalty arc outside the box
+        seg.append(list(zip(s * 41.5 + 9.15 * np.cos(t), 9.15 * np.sin(t))))
+    t = np.linspace(0, 2 * np.pi, 2 * n); seg.append(list(zip(9.15 * np.cos(t), 9.15 * np.sin(t))))
+    out = []
+    for poly in seg:
+        q = np.array(poly, float); d = [q[0]]
+        for a_, b_ in zip(q[:-1], q[1:]): d += list(np.linspace(a_, b_, 12)[1:])
+        out.append(np.array(d))
+    return out
+
+
+LINES = pitch_lines()
+
+
+def image_polylines(H, wh=(1280, 720)):
+    """The pitch markings drawn back into the image through H^-1 (native pixels), cut where they pass behind the camera."""
+    G = np.linalg.inv(H); c = H @ [wh[0] / 2, wh[1] / 2, 1.0]; sgn = np.sign((G @ (c / c[2]))[2])
+    runs = []
+    for line in LINES:
+        q = np.c_[line, np.ones(len(line))] @ G.T; ok = q[:, 2] * sgn > 1e-9
+        xy = q[:, :2] / np.where(ok, q[:, 2], 1)[:, None]; ok &= (np.abs(xy) < 4000).all(1)
+        run = []
+        for v, pt in zip(ok, xy):
+            if v: run.append(pt)
+            elif run: runs.append(np.array(run)); run = []
+        if run: runs.append(np.array(run))
+    return [r for r in runs if len(r) > 1]
+
+
+def camera_view(H, feet, teams, ball, landmarks, scale=0.5):
+    """The camera's view without its pixels: pitch model through H, keypoint landmarks, players and ball where they stand."""
+    im = np.full((int(720 * scale), int(1280 * scale), 3), (46, 84, 52), np.uint8)
+    if H is None:
+        cv2.putText(im, "no calibration (close-up or replay)", (im.shape[1] // 2 - 150, im.shape[0] // 2), cv2.FONT_HERSHEY_SIMPLEX, 0.55, WHITE, 1, cv2.LINE_AA)
+    else:
+        for r in image_polylines(H): cv2.polylines(im, [np.int32(r * scale)], False, (230, 230, 230), 1, cv2.LINE_AA)
+    for x, y in landmarks: cv2.drawMarker(im, (int(x * scale), int(y * scale)), (255, 220, 0), cv2.MARKER_CROSS, 11, 2, cv2.LINE_AA)   # cyan +
+    for (x, y), tm in zip(feet, teams):
+        cv2.circle(im, (int(x * scale), int(y * scale)), 6, TEAM[tm], -1, cv2.LINE_AA); cv2.circle(im, (int(x * scale), int(y * scale)), 6, (0, 0, 0), 1, cv2.LINE_AA)
+    if ball is not None: cv2.circle(im, (int(ball[0] * scale), int(ball[1] * scale)), 4, WHITE, -1, cv2.LINE_AA)
+    return im
+
+
 def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
     t = pd.read_csv(tracks_dir / "tracks.csv"); t = t[(t.frame >= f0) & (t.frame < f1) & t.class_id.isin([1, 2, 3])]
     t = vote_class(t); team = team_of_tracks(video, t, f0, f1)
@@ -122,7 +173,13 @@ def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
         if old is not None and f - old[1] <= 5 and np.linalg.norm(xy - old[0]) < reset_m: xy = old[0] + alpha * (xy - old[0])
         ema[key] = (xy, f); return xy
     cap = cv2.VideoCapture(str(video)); cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
-    PW = 720; size = (PW, int(PW * D.PH / D.PW) + 40) if pitch_only else (1280, 720)
+    PW = 556; size = (640 + 12 + PW, 40 + 26 + 360) if pitch_only else (1280, 720)   # pitch-only: camera view | pitch
+    kp = np.load(dense_h.parent / "vit_raw.npz") if pitch_only and (dense_h.parent / "vit_raw.npz").exists() else None
+    def landmarks(f):                                            # keypoints are found every 5th frame: nearest one within 2
+        if kp is None: return np.zeros((0, 2))
+        i = int(np.clip(np.searchsorted(kp["frames"], f), 0, len(kp["frames"]) - 1))
+        i = min((i, max(i - 1, 0)), key=lambda j: abs(int(kp["frames"][j]) - f))
+        return kp["kp_xyp"][kp["kp_i"] == i][:, :2] if abs(int(kp["frames"][i]) - f) <= 2 else np.zeros((0, 2))
     tmp = out.with_suffix(".tmp.mp4"); vw = cv2.VideoWriter(str(tmp), cv2.VideoWriter_fourcc(*"mp4v"), 25, size)
     for f in range(f0, f1):
         ok, im = cap.read()
@@ -145,14 +202,22 @@ def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
             xy = D._project(np.repeat(H[None], len(feet), 0), feet) if len(feet) else xy
             xy = np.array([smooth(int(tid), q, f) if tid >= 0 else q for q, tid in zip(xy, bx[:, 5])]).reshape(-1, 2)
             if f in ball: bm = smooth("ball", D._project(H[None], np.array([ball[f]]))[0], f, alpha=0.5, reset_m=8.0)
-        if pitch_only:                                           # top-down pitch only: no broadcast pixels
-            im = np.vstack([np.zeros((40, PW, 3), np.uint8), minimap(xy, tm, bm, valid, w=PW)])
+        if pitch_only:                                           # camera view | top-down pitch, no broadcast pixels
+            im = np.full((size[1], size[0], 3), 255, np.uint8); im[:40] = 0
+            cam = camera_view(Hs[k].astype(np.float64) if valid else None, feet, tm, ball.get(f), landmarks(f) if valid else [])
+            mm = minimap(xy, tm, bm, valid, w=PW); im[66:66 + 360, :640] = cam; im[66:66 + mm.shape[0], 652:652 + PW] = mm
+            for x, txt in ((4, "Camera view: pitch model through H, landmarks, players"), (656, "Same moment on the pitch (metres)")):
+                cv2.putText(im, txt, (x, 58), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (60, 60, 60), 1, cv2.LINE_AA)
+            cv2.drawMarker(im, (812, 18), (255, 220, 0), cv2.MARKER_CROSS, 11, 2, cv2.LINE_AA)       # key: landmark, referee, ball
+            cv2.circle(im, (930, 18), 6, TEAM[3], -1, cv2.LINE_AA); cv2.circle(im, (1036, 18), 4, WHITE, -1, cv2.LINE_AA)
+            for x, txt in ((824, "landmark"), (942, "referee"), (1046, "ball")):
+                cv2.putText(im, txt, (x, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.5, WHITE, 1, cv2.LINE_AA)
         else:
             mm = minimap(xy, tm, bm, valid); roi = im[10:10 + mm.shape[0], 1280 - 10 - mm.shape[1]:1270]
             cv2.addWeighted(mm, 0.5, roi, 0.5, 0, dst=roi)            # 50% transparent
         cv2.rectangle(im, (0, 0), (430, 34), (0, 0, 0), -1)
         cv2.putText(im, f"{tc(f)}  green=correct red=false alarm yellow=missed", (8, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.5, WHITE, 1, cv2.LINE_AA)
-        y = 70
+        y = 102 if pitch_only else 70
         for r in banners:
             if 0 <= f - r["frame"] < 40:
                 col = {"hit": GREEN, "false alarm": RED, "missed": YELLOW}[r["result"]]
@@ -164,8 +229,8 @@ def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
     if shutil.which("ffmpeg"):                                   # H.264 plays everywhere and is ~5x smaller
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", str(out)], check=True)
         tmp.unlink()
-        if pitch_only:                                           # GIF for the README (10 fps, 256-colour palette)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-vf", "fps=10,split[a][b];[a]palettegen[p];[b][p]paletteuse",
+        if pitch_only:                                           # GIF for the README (8 fps, 256-colour palette)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-vf", "fps=8,split[a][b];[a]palettegen[p];[b][p]paletteuse",
                             str(out.with_suffix(".gif"))], check=True)
     else:
         tmp.replace(out)
@@ -174,7 +239,7 @@ def render(g, rows, f0, f1, video, tracks_dir, dense_h, out, pitch_only=False):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--clip-sec", type=int, default=180); ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", type=Path, default=EXPORTS)
-    ap.add_argument("--pitch-only", action="store_true", help="draw the clip on a top-down pitch only (pitch.mp4 + pitch.gif)")
+    ap.add_argument("--pitch-only", action="store_true", help="draw the clip without broadcast pixels: camera view + top-down pitch (pitch.mp4 + pitch.gif)")
     ap.add_argument("--minimap-dense", default=None, help="homography file used for the minimap only, e.g. dense_H_gate.npz (default: the same file the events come from, dense_H_vit_gate.npz)"); a = ap.parse_args()
     cfg = [r for r in json.load(open(ACTIONS / "snbas_eval.json"))["rows"] if r["postproc"] == "tuned on val"][0]["cfg"]
     models = []

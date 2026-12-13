@@ -1,15 +1,16 @@
 # Demo
 
 Output of the final system on the two held-out test games. SoccerNet video may not be published, so the demo is drawn
-on a top-down pitch from the system's own output (player and ball positions in metres, predicted actions); no broadcast
-pixels are included.
+from the system's own output: the fitted homography, keypoint landmarks, player and ball positions and predicted actions,
+shown both in the camera's view and on a top-down pitch. No broadcast pixels are included.
 
 | File | What it shows |
 |---|---|
-| `reading_fulham_goal.gif`, `stoke_huddersfield_goal.gif` | 30 s around a goal: players (team colours, referee yellow), ball (white), and every predicted pass / shot / goal with its score. Green = matches a labelled event within 1 s, red = false alarm, yellow = labelled event the system missed. "no calibration" = close-up or replay frame with no homography. |
+| `reading_fulham_goal.gif`, `stoke_huddersfield_goal.gif` | 30 s around a goal, two views of the same moment. Left, the camera's view: pitch model drawn through the fitted homography, keypoint landmarks (cyan +), players. Right: players (team colours, referee yellow), ball (white), and every predicted pass / shot / goal with its score. Green = matches a labelled event within 1 s, red = false alarm, yellow = labelled event the system missed. "no calibration" = close-up or replay frame with no homography. |
 | `predictions/*.json` | every predicted action on the full game, in SoccerNet `results_spotting.json` format (time, label, confidence) |
 | `test_summary.md` | events found, false alarms and misses per game and class |
 | `calibration_side_by_side.gif` | the same 20 s and the same detected players through per-frame calibration (the usual approach, left) and KickSight (right) |
+| `figures/homography.png` | one frame placed on the pitch: the 19 landmarks found, the pitch model fitted through them, and the players in camera view and in metres (`python demo/make_homography_figure.py`) |
 | `figures/pipeline.png` | the three stages, what each uses and what each achieves (`python demo/make_pipeline_figure.py`) |
 | `figures/why_pitch_coordinates.png` | the same action model on image pixels, per-frame calibration and KickSight (test macro-F1 and mAP@1) |
 | `figures/why_stable_calibration.png` | where the picture centre lands on the pitch, frame by frame, for one test minute |

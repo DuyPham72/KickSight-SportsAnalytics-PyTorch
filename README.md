@@ -25,12 +25,14 @@ The full experiment log (every variant tried, ablations, what was dropped and wh
 ## Demo
 
 <p align="center">
-  <img src="demo/reading_fulham_goal.gif" width="640"><br>
-  <em>30 s of the Reading – Fulham test game, drawn from the system's output: players in pitch coordinates (team colours),
-  and every predicted pass and goal with its score. Green = matches a labelled event, red = false alarm, yellow = missed.</em>
+  <img src="demo/reading_fulham_goal.gif" width="860"><br>
+  <em>30 s of the Reading – Fulham test game, drawn from the system's output. Left: the camera's view, with the pitch model
+  drawn through the fitted homography, the keypoint landmarks (+) and the players. Right: the same players on the pitch in
+  metres. Banners: every predicted pass and goal with its score; green = matches a labelled event, red = false alarm,
+  yellow = missed.</em>
 </p>
 
-The broadcast video is under the SoccerNet NDA, so the demo shows the top-down pitch only. More in [demo/](demo/):
+The broadcast video is under the SoccerNet NDA, so the demo is drawn without its pixels. More in [demo/](demo/):
 a second test game, the predictions for both full games in SoccerNet format, and the per-class counts.
 
 <p align="center"><img src="demo/figures/pass_trace.png" width="720"></p>
@@ -76,6 +78,8 @@ model's mAP@1 from 60.0 to 70.5 (figure above).
    masked, Shi–Tomasi corners on the grass are followed with Lucas–Kanade optical flow (forward–backward checked), and a
    robust fit gives the pan/tilt/zoom change per frame; chains from both ends of the gap are blended. A **close-up gate**
    drops frames where the fit has nothing to stand on.
+
+   <p align="center"><img src="demo/figures/homography.png" width="860"></p>
 3. **Action spotting** (`kicksight/actions`). Every player and the ball become pitch coordinates. A Transformer
    reads 7-second windows of them and scores each frame for pass and kick; goals come from the ball crossing the goal
    line. Five models (one per held-out training game) are averaged, and thresholds are tuned on the training games.
@@ -168,7 +172,7 @@ python -m kicksight.pipeline                    # the 7 games: detection + calib
 python -m kicksight.actions.evaluate --ckpt weights/action_head/fold_{0,1,2,3,4}/best.pt --modes pitch \
     --val "<5 training games>" --test "2019-10-01 - Reading - Fulham" "2019-10-01 - Stoke City - Huddersfield Town"
 python -m kicksight.export_results              # predictions, events.csv and overlay clips -> outputs/exports
-python -m kicksight.export_results --pitch-only --clip-sec 30    # the top-down demo GIFs
+python -m kicksight.export_results --pitch-only --clip-sec 30    # the demo GIFs (camera view + pitch)
 ```
 
 To retrain the action models: download SoccerTrack v2 (`atomscott/soccertrack-v2` on Hugging Face) into
