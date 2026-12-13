@@ -41,57 +41,6 @@ flow where no lines are visible, and rejects close-ups it cannot support.
   calibration throws players off the pitch or loses them. Right: KickSight.</em>
 </p>
 
-Over every frame of both test games, with the same detections and keypoints on both sides, KickSight puts players and
-the camera in physically impossible places 11 to over 1,000 times less often, while keeping a camera on as many frames:
-
-<p align="center"><img src="demo/figures/per_frame_vs_kicksight.png" width="900"></p>
-
-### How the camera is tracked
-
-PnLCalib solves a full camera (position, rotation, focal length) from the landmarks of a single frame. On its own that
-solution is noisy, and it fails whenever only a few lines are visible. KickSight turns these single-frame solutions into
-one smooth camera track in three steps.
-
-**PTZ refit** ([`ptz_refit.py`](kicksight/calibration/ptz_refit.py))
-
-1. **Split the video into shots.** A jump in the colour histogram between frames marks a cut, and nothing is carried across a cut.
-2. **Fix the camera position.** A broadcast camera sits on a tripod, so its 3D position and roll are estimated once:
-   the median over well-fitted frames, then refined jointly over up to 120 frames. A shot whose camera sits more than
-   20 m away (for example behind the goal) gets its own position.
-3. **Solve only pan, tilt and zoom per frame.** With the position fixed, each frame has 3 unknowns instead of 7, so a
-   touchline and part of the centre circle are enough. The fit minimises, with a robust loss, the reprojection error
-   of the detected landmarks and lines plus the distance from the white line pixels in the image to the pitch model.
-   Each frame starts from the previous one (and a constant-pan prediction), so the fit follows the camera.
-4. **Fit each shot forward and backward.** A frame is kept when both passes agree (within 0.6° pan, 0.35° tilt and
-   3.5% zoom) or when it has strong evidence of its own.
-5. **Gate every frame.** A frame is accepted only with at least 60% inlier landmarks, an RMS error under 5 px, and an
-   uncertainty of the ground position under 1.5 m (propagated from 2 px of pixel noise). Frames that disagree with
-   their neighbours by more than 1.5° pan, 0.7° tilt or 6% zoom are dropped as outliers.
-6. **Smooth and fill.** Pan, tilt and log-zoom are smoothed with a local quadratic fit and interpolated across gaps of
-   up to 1 s inside a shot.
-
-**Camera motion tracking** ([`motion_tracking.py`](kicksight/calibration/motion_tracking.py)): for stretches with no
-visible lines, such as the camera following play across plain grass.
-
-1. **Track the static scene.** Mask out the players, find up to 400 Shi–Tomasi corners on the grass texture, ad boards
-   and crowd, and follow them to the next frame with pyramidal Lucas–Kanade optical flow. Only points that track back
-   to within 0.7 px are kept.
-2. **Fit the camera motion.** Because the camera only rotates and zooms, every static point moves by the same
-   3-parameter warp, whatever its distance. The pan, tilt and zoom change is fitted robustly. A step counts only if at
-   least 25 points (and at least half of them) agree within 1.5 px.
-3. **Chain and close.** Steps are chained forward from the last calibrated frame and backward from the next one. If the
-   forward chain lands within 2 m of the next calibrated frame, the two chains are blended across the gap. Otherwise
-   up to 20 s next to each calibrated frame is filled from one side only. A chain stops by itself at a cut.
-
-<p align="center">
-  <img src="demo/figures/motion_chain.png" width="640"><br>
-  <em>Camera motion tracking fills a 4.6 s gap with no visible pitch lines; the forward and backward chains agree within 0.11°.</em>
-</p>
-
-**Close-up gate** ([`closeup_gate.py`](kicksight/calibration/closeup_gate.py)): when players fill the screen (median box
-at least 150 px tall over one second) and the frame has fewer than 8 line features of its own, its homography is
-dropped instead of guessed. A missing camera costs the action model less than a wrong one.
-
 ## How it works
 
 <p align="center"><img src="demo/figures/pipeline.png" width="900"></p>
