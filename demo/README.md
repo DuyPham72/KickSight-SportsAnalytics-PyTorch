@@ -16,7 +16,7 @@ ball positions and predicted actions, in the camera's view and on a top-down pit
 | `figures/homography.png` | the same frame without broadcast pixels: the 19 landmarks found, the pitch model fitted through them, and the players in camera view and in metres (`python demo/make_homography_figure.py`) |
 | `figures/pipeline.png` | the three stages, what each uses and what each achieves (`python demo/make_pipeline_figure.py`) |
 | `figures/why_pitch_coordinates.png` | the same action model on image pixels, per-frame calibration and KickSight (test macro-F1 and mAP@1) |
-| `figures/why_stable_calibration.png` | where the picture centre lands on the pitch, frame by frame, for one test minute |
+| `figures/per_frame_vs_kicksight.png` | per-frame calibration vs KickSight on every frame of both test games: players moving > 5 m in one frame, camera jumps > 10 m, steps faster than 12.5 m/s, players > 10 m off the pitch |
 | `figures/pass_trace.png` | pass score over 5 seconds of a test game: one labelled pass, detected at 0.90 |
 | `figures/motion_chain.png` | camera motion tracking filling a 4.6 s gap with no visible pitch lines |
 | `figures/coverage.png` | share of frames with a homography per game, before and after motion tracking |
