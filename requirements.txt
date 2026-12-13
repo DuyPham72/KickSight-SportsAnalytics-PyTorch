@@ -5,6 +5,7 @@ lap==0.5.13
 timm==1.0.22
 numpy==2.3.5
 scipy==1.18.1
+shapely==2.2.0
 pandas==3.0.6
 opencv-python==5.0.0.93
 scikit-learn==1.9.1
