@@ -35,20 +35,37 @@ a second test game, the predictions for both full games in SoccerNet format, and
 
 <p align="center"><img src="demo/figures/pass_trace.png" width="720"></p>
 
+## What makes KickSight different
+
+Typical ball-action spotting models read the broadcast image directly, and systems that do place players on the pitch
+usually calibrate the camera on each frame on its own. KickSight does two things differently.
+
+**1. It spots actions from positions on the pitch, not from pixels.** A pass looks different in pixels every time the
+camera pans or zooms, but on the pitch in metres it is always the same: the ball leaves one player and reaches another.
+Given the same action model, pitch coordinates are what make the difference:
+
+<p align="center"><img src="demo/figures/why_pitch_coordinates.png" width="760"></p>
+
+**2. It treats the broadcast camera as one camera that moves smoothly, not a new camera on every frame.** Calibrating
+each frame on its own fails whenever few pitch lines are visible: players jump tens of metres or vanish for a frame.
+KickSight fits one camera position per shot, solves only pan, tilt and zoom per frame, follows the camera with optical
+flow where no lines are visible, and rejects close-ups it cannot support.
+
+<p align="center">
+  <img src="demo/calibration_side_by_side.gif" width="760"><br>
+  <em>The same 20 s, same detected players, through each calibration (no smoothing on either side). Left: per-frame
+  calibration throws players off the pitch or loses them. Right: KickSight.</em>
+</p>
+
+<p align="center"><img src="demo/figures/why_stable_calibration.png" width="760"></p>
+
+Over this test minute, per-frame calibration makes 22 impossible jumps (more than 10 m between consecutive frames);
+KickSight makes none, and has a camera on 98.6% of frames instead of 95.3%. On the test games this raises the action
+model's mAP@1 from 60.0 to 70.5 (figure above).
+
 ## How it works
 
-```
- video ─► 1 Detection + tracking ─────────────────────────────────┐
-      │     YOLO26-m (players, goalkeepers, referees, ball)       │
-      │     + ByteTrack                                           │
-      │                                                           ▼
-      └► 2 Camera calibration ──────────────► 3 Action spotting ─► pass / kick / goal
-            ViTPose-S: 57 pitch landmarks        positions in metres, 7 s windows
-            PnLCalib camera solver               Transformer action head
-            PTZ refit over each shot             5-fold ensemble
-            camera motion tracking               goal rule from ball + goal line
-            close-up gate
-```
+<p align="center"><img src="demo/figures/pipeline.png" width="900"></p>
 
 1. **Detection and tracking** (`kicksight/detection`). YOLO26-m fine-tuned on five merged Roboflow soccer datasets
    (about 6,600 images), run as a TensorRT FP16 engine, with ByteTrack for player identities.
@@ -102,7 +119,7 @@ evaluation/                     # SoccerNet-GSR detection / role / minimap check
 scripts/                        # downloads and the 5-fold training run
 tests/test_pipeline.py          # 44 unit tests
 third_party/PnLCalib            # git submodule (GPL-2.0)
-demo/                           # demo GIFs, predictions on the test games, figures
+demo/                           # demo GIFs, comparison figures (make_comparison.py), predictions
 docs/RESULTS.md                 # full experiment log
 ```
 

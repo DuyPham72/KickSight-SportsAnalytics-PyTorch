@@ -9,6 +9,10 @@ pixels are included.
 | `reading_fulham_goal.gif`, `stoke_huddersfield_goal.gif` | 30 s around a goal: players (team colours, referee yellow), ball (white), and every predicted pass / shot / goal with its score. Green = matches a labelled event within 1 s, red = false alarm, yellow = labelled event the system missed. "no calibration" = close-up or replay frame with no homography. |
 | `predictions/*.json` | every predicted action on the full game, in SoccerNet `results_spotting.json` format (time, label, confidence) |
 | `test_summary.md` | events found, false alarms and misses per game and class |
+| `calibration_side_by_side.gif` | the same 20 s and the same detected players through per-frame calibration (the usual approach, left) and KickSight (right) |
+| `figures/pipeline.png` | the three stages, what each uses and what each achieves (`python demo/make_pipeline_figure.py`) |
+| `figures/why_pitch_coordinates.png` | the same action model on image pixels, per-frame calibration and KickSight (test macro-F1 and mAP@1) |
+| `figures/why_stable_calibration.png` | where the picture centre lands on the pitch, frame by frame, for one test minute |
 | `figures/pass_trace.png` | pass score over 5 seconds of a test game: one labelled pass, detected at 0.90 |
 | `figures/motion_chain.png` | camera motion tracking filling a 4.6 s gap with no visible pitch lines |
 | `figures/coverage.png` | share of frames with a homography per game, before and after motion tracking |
@@ -17,6 +21,7 @@ pixels are included.
 Make them again (needs the SN-BAS data and `python -m kicksight.pipeline` first):
 
 ```bash
+python demo/make_comparison.py                                    # the three comparison files above
 python -m kicksight.export_results --pitch-only --clip-sec 30    # -> outputs/exports/<game>/pitch.gif, results_spotting.json
 python -m kicksight.export_results                               # 3-minute overlay on the broadcast video (keep it local)
 ```
