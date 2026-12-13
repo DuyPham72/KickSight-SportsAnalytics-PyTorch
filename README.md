@@ -1,4 +1,4 @@
-# ⚽ KickSight: Soccer Ball-Action Spotting from Broadcast Video
+# Soccer Ball-Action Spotting from Broadcast Video
 
 KickSight watches a broadcast soccer video and marks the moment of every **pass**, **kick (shot)** and **goal**.
 It finds the players and the ball, works out where the camera is pointing so that every position can be placed on the
