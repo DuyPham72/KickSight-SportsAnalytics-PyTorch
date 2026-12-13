@@ -1,0 +1,22 @@
+# Demo
+
+Output of the final system on the two held-out test games. SoccerNet video may not be published, so the demo is drawn
+on a top-down pitch from the system's own output (player and ball positions in metres, predicted actions); no broadcast
+pixels are included.
+
+| File | What it shows |
+|---|---|
+| `reading_fulham_goal.gif`, `stoke_huddersfield_goal.gif` | 30 s around a goal: players (team colours, referee yellow), ball (white), and every predicted pass / shot / goal with its score. Green = matches a labelled event within 1 s, red = false alarm, yellow = labelled event the system missed. "no calibration" = close-up or replay frame with no homography. |
+| `predictions/*.json` | every predicted action on the full game, in SoccerNet `results_spotting.json` format (time, label, confidence) |
+| `test_summary.md` | events found, false alarms and misses per game and class |
+| `figures/pass_trace.png` | pass score over 5 seconds of a test game: one labelled pass, detected at 0.90 |
+| `figures/motion_chain.png` | camera motion tracking filling a 4.6 s gap with no visible pitch lines |
+| `figures/coverage.png` | share of frames with a homography per game, before and after motion tracking |
+| `figures/runtime.png` | time per stage for 5 minutes of video (RTX 4070 Laptop) |
+
+Make them again (needs the SN-BAS data and `python -m kicksight.pipeline` first):
+
+```bash
+python -m kicksight.export_results --pitch-only --clip-sec 30    # -> outputs/exports/<game>/pitch.gif, results_spotting.json
+python -m kicksight.export_results                               # 3-minute overlay on the broadcast video (keep it local)
+```

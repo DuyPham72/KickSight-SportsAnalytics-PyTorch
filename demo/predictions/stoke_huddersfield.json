@@ -1,0 +1,5919 @@
+{
+ "predictions": [
+  {
+   "gameTime": "1 - 00:00",
+   "label": "PASS",
+   "position": "960",
+   "half": "1",
+   "confidence": 0.8110936880111694
+  },
+  {
+   "gameTime": "1 - 00:03",
+   "label": "PASS",
+   "position": "3720",
+   "half": "1",
+   "confidence": 0.898363471031189
+  },
+  {
+   "gameTime": "1 - 00:10",
+   "label": "PASS",
+   "position": "10800",
+   "half": "1",
+   "confidence": 0.7549256086349487
+  },
+  {
+   "gameTime": "1 - 00:16",
+   "label": "PASS",
+   "position": "16520",
+   "half": "1",
+   "confidence": 0.8610221743583679
+  },
+  {
+   "gameTime": "1 - 00:30",
+   "label": "PASS",
+   "position": "30280",
+   "half": "1",
+   "confidence": 0.5041359066963196
+  },
+  {
+   "gameTime": "1 - 00:32",
+   "label": "PASS",
+   "position": "32000",
+   "half": "1",
+   "confidence": 0.5242176651954651
+  },
+  {
+   "gameTime": "1 - 00:35",
+   "label": "PASS",
+   "position": "35800",
+   "half": "1",
+   "confidence": 0.7332902550697327
+  },
+  {
+   "gameTime": "1 - 00:48",
+   "label": "PASS",
+   "position": "48240",
+   "half": "1",
+   "confidence": 0.7813884019851685
+  },
+  {
+   "gameTime": "1 - 00:49",
+   "label": "SHOT",
+   "position": "49760",
+   "half": "1",
+   "confidence": 0.6684836149215698
+  },
+  {
+   "gameTime": "1 - 01:22",
+   "label": "PASS",
+   "position": "82680",
+   "half": "1",
+   "confidence": 0.46287089586257935
+  },
+  {
+   "gameTime": "1 - 01:54",
+   "label": "PASS",
+   "position": "114640",
+   "half": "1",
+   "confidence": 0.8885064125061035
+  },
+  {
+   "gameTime": "1 - 01:59",
+   "label": "PASS",
+   "position": "119400",
+   "half": "1",
+   "confidence": 0.8934942483901978
+  },
+  {
+   "gameTime": "1 - 02:02",
+   "label": "PASS",
+   "position": "122480",
+   "half": "1",
+   "confidence": 0.9229057431221008
+  },
+  {
+   "gameTime": "1 - 02:05",
+   "label": "PASS",
+   "position": "125640",
+   "half": "1",
+   "confidence": 0.9177881479263306
+  },
+  {
+   "gameTime": "1 - 02:08",
+   "label": "PASS",
+   "position": "128800",
+   "half": "1",
+   "confidence": 0.824598491191864
+  },
+  {
+   "gameTime": "1 - 02:12",
+   "label": "PASS",
+   "position": "132920",
+   "half": "1",
+   "confidence": 0.8955551385879517
+  },
+  {
+   "gameTime": "1 - 02:21",
+   "label": "PASS",
+   "position": "141160",
+   "half": "1",
+   "confidence": 0.6655396223068237
+  },
+  {
+   "gameTime": "1 - 02:24",
+   "label": "PASS",
+   "position": "144240",
+   "half": "1",
+   "confidence": 0.8400260806083679
+  },
+  {
+   "gameTime": "1 - 02:26",
+   "label": "PASS",
+   "position": "146080",
+   "half": "1",
+   "confidence": 0.8028699159622192
+  },
+  {
+   "gameTime": "1 - 02:33",
+   "label": "PASS",
+   "position": "153080",
+   "half": "1",
+   "confidence": 0.5825380086898804
+  },
+  {
+   "gameTime": "1 - 02:37",
+   "label": "PASS",
+   "position": "157160",
+   "half": "1",
+   "confidence": 0.556330680847168
+  },
+  {
+   "gameTime": "1 - 02:44",
+   "label": "PASS",
+   "position": "164000",
+   "half": "1",
+   "confidence": 0.8334724307060242
+  },
+  {
+   "gameTime": "1 - 02:52",
+   "label": "PASS",
+   "position": "172600",
+   "half": "1",
+   "confidence": 0.41464900970458984
+  },
+  {
+   "gameTime": "1 - 02:55",
+   "label": "PASS",
+   "position": "175200",
+   "half": "1",
+   "confidence": 0.7647815346717834
+  },
+  {
+   "gameTime": "1 - 02:55",
+   "label": "PASS",
+   "position": "175960",
+   "half": "1",
+   "confidence": 0.6963125467300415
+  },
+  {
+   "gameTime": "1 - 03:09",
+   "label": "PASS",
+   "position": "189720",
+   "half": "1",
+   "confidence": 0.6916436553001404
+  },
+  {
+   "gameTime": "1 - 03:16",
+   "label": "PASS",
+   "position": "196400",
+   "half": "1",
+   "confidence": 0.8922554850578308
+  },
+  {
+   "gameTime": "1 - 03:17",
+   "label": "PASS",
+   "position": "197720",
+   "half": "1",
+   "confidence": 0.8987778425216675
+  },
+  {
+   "gameTime": "1 - 03:19",
+   "label": "PASS",
+   "position": "199760",
+   "half": "1",
+   "confidence": 0.9235615730285645
+  },
+  {
+   "gameTime": "1 - 03:22",
+   "label": "PASS",
+   "position": "202080",
+   "half": "1",
+   "confidence": 0.8689651489257812
+  },
+  {
+   "gameTime": "1 - 03:24",
+   "label": "PASS",
+   "position": "204880",
+   "half": "1",
+   "confidence": 0.8670076131820679
+  },
+  {
+   "gameTime": "1 - 03:26",
+   "label": "PASS",
+   "position": "206960",
+   "half": "1",
+   "confidence": 0.8665241003036499
+  },
+  {
+   "gameTime": "1 - 03:29",
+   "label": "PASS",
+   "position": "209560",
+   "half": "1",
+   "confidence": 0.7498563528060913
+  },
+  {
+   "gameTime": "1 - 03:44",
+   "label": "PASS",
+   "position": "224640",
+   "half": "1",
+   "confidence": 0.7700797915458679
+  },
+  {
+   "gameTime": "1 - 03:45",
+   "label": "PASS",
+   "position": "225640",
+   "half": "1",
+   "confidence": 0.6245371699333191
+  },
+  {
+   "gameTime": "1 - 03:46",
+   "label": "PASS",
+   "position": "226880",
+   "half": "1",
+   "confidence": 0.8357993960380554
+  },
+  {
+   "gameTime": "1 - 03:50",
+   "label": "PASS",
+   "position": "230160",
+   "half": "1",
+   "confidence": 0.8545061349868774
+  },
+  {
+   "gameTime": "1 - 03:53",
+   "label": "PASS",
+   "position": "233160",
+   "half": "1",
+   "confidence": 0.8771978616714478
+  },
+  {
+   "gameTime": "1 - 03:54",
+   "label": "PASS",
+   "position": "234960",
+   "half": "1",
+   "confidence": 0.7891280055046082
+  },
+  {
+   "gameTime": "1 - 03:56",
+   "label": "PASS",
+   "position": "236760",
+   "half": "1",
+   "confidence": 0.8915895223617554
+  },
+  {
+   "gameTime": "1 - 04:03",
+   "label": "PASS",
+   "position": "243160",
+   "half": "1",
+   "confidence": 0.6700501441955566
+  },
+  {
+   "gameTime": "1 - 04:12",
+   "label": "PASS",
+   "position": "252560",
+   "half": "1",
+   "confidence": 0.8880215883255005
+  },
+  {
+   "gameTime": "1 - 04:14",
+   "label": "PASS",
+   "position": "254440",
+   "half": "1",
+   "confidence": 0.9200922250747681
+  },
+  {
+   "gameTime": "1 - 04:19",
+   "label": "PASS",
+   "position": "259000",
+   "half": "1",
+   "confidence": 0.8931832313537598
+  },
+  {
+   "gameTime": "1 - 04:21",
+   "label": "SHOT",
+   "position": "261080",
+   "half": "1",
+   "confidence": 0.7624999284744263
+  },
+  {
+   "gameTime": "1 - 04:49",
+   "label": "PASS",
+   "position": "289320",
+   "half": "1",
+   "confidence": 0.8187797665596008
+  },
+  {
+   "gameTime": "1 - 04:54",
+   "label": "PASS",
+   "position": "294240",
+   "half": "1",
+   "confidence": 0.678518533706665
+  },
+  {
+   "gameTime": "1 - 04:59",
+   "label": "PASS",
+   "position": "299160",
+   "half": "1",
+   "confidence": 0.8686090707778931
+  },
+  {
+   "gameTime": "1 - 05:01",
+   "label": "PASS",
+   "position": "301160",
+   "half": "1",
+   "confidence": 0.863669753074646
+  },
+  {
+   "gameTime": "1 - 05:03",
+   "label": "PASS",
+   "position": "303960",
+   "half": "1",
+   "confidence": 0.7175523042678833
+  },
+  {
+   "gameTime": "1 - 05:18",
+   "label": "PASS",
+   "position": "318640",
+   "half": "1",
+   "confidence": 0.7983943819999695
+  },
+  {
+   "gameTime": "1 - 05:21",
+   "label": "PASS",
+   "position": "321520",
+   "half": "1",
+   "confidence": 0.8728557825088501
+  },
+  {
+   "gameTime": "1 - 05:24",
+   "label": "PASS",
+   "position": "324400",
+   "half": "1",
+   "confidence": 0.816547691822052
+  },
+  {
+   "gameTime": "1 - 05:26",
+   "label": "PASS",
+   "position": "326480",
+   "half": "1",
+   "confidence": 0.7961858510971069
+  },
+  {
+   "gameTime": "1 - 05:27",
+   "label": "PASS",
+   "position": "327120",
+   "half": "1",
+   "confidence": 0.6655495762825012
+  },
+  {
+   "gameTime": "1 - 05:46",
+   "label": "PASS",
+   "position": "346000",
+   "half": "1",
+   "confidence": 0.7211174964904785
+  },
+  {
+   "gameTime": "1 - 05:46",
+   "label": "PASS",
+   "position": "346520",
+   "half": "1",
+   "confidence": 0.4408961236476898
+  },
+  {
+   "gameTime": "1 - 05:48",
+   "label": "PASS",
+   "position": "348720",
+   "half": "1",
+   "confidence": 0.8644878268241882
+  },
+  {
+   "gameTime": "1 - 05:51",
+   "label": "PASS",
+   "position": "351640",
+   "half": "1",
+   "confidence": 0.9181879162788391
+  },
+  {
+   "gameTime": "1 - 05:56",
+   "label": "PASS",
+   "position": "356880",
+   "half": "1",
+   "confidence": 0.8382818102836609
+  },
+  {
+   "gameTime": "1 - 05:58",
+   "label": "PASS",
+   "position": "358800",
+   "half": "1",
+   "confidence": 0.8908635973930359
+  },
+  {
+   "gameTime": "1 - 06:04",
+   "label": "PASS",
+   "position": "364640",
+   "half": "1",
+   "confidence": 0.7954264283180237
+  },
+  {
+   "gameTime": "1 - 06:14",
+   "label": "PASS",
+   "position": "374080",
+   "half": "1",
+   "confidence": 0.737572431564331
+  },
+  {
+   "gameTime": "1 - 06:19",
+   "label": "PASS",
+   "position": "379120",
+   "half": "1",
+   "confidence": 0.8723279237747192
+  },
+  {
+   "gameTime": "1 - 06:22",
+   "label": "PASS",
+   "position": "382040",
+   "half": "1",
+   "confidence": 0.8509929776191711
+  },
+  {
+   "gameTime": "1 - 06:25",
+   "label": "PASS",
+   "position": "385640",
+   "half": "1",
+   "confidence": 0.8667320013046265
+  },
+  {
+   "gameTime": "1 - 06:28",
+   "label": "PASS",
+   "position": "388280",
+   "half": "1",
+   "confidence": 0.8825459480285645
+  },
+  {
+   "gameTime": "1 - 06:31",
+   "label": "PASS",
+   "position": "391240",
+   "half": "1",
+   "confidence": 0.8939599990844727
+  },
+  {
+   "gameTime": "1 - 06:34",
+   "label": "PASS",
+   "position": "394200",
+   "half": "1",
+   "confidence": 0.8846769332885742
+  },
+  {
+   "gameTime": "1 - 06:37",
+   "label": "PASS",
+   "position": "397240",
+   "half": "1",
+   "confidence": 0.7999939322471619
+  },
+  {
+   "gameTime": "1 - 06:41",
+   "label": "PASS",
+   "position": "401320",
+   "half": "1",
+   "confidence": 0.8900861740112305
+  },
+  {
+   "gameTime": "1 - 06:44",
+   "label": "PASS",
+   "position": "404400",
+   "half": "1",
+   "confidence": 0.8939100503921509
+  },
+  {
+   "gameTime": "1 - 07:04",
+   "label": "PASS",
+   "position": "424920",
+   "half": "1",
+   "confidence": 0.8798106908798218
+  },
+  {
+   "gameTime": "1 - 07:09",
+   "label": "PASS",
+   "position": "429640",
+   "half": "1",
+   "confidence": 0.8865891695022583
+  },
+  {
+   "gameTime": "1 - 07:13",
+   "label": "PASS",
+   "position": "433320",
+   "half": "1",
+   "confidence": 0.5132047533988953
+  },
+  {
+   "gameTime": "1 - 07:43",
+   "label": "PASS",
+   "position": "463240",
+   "half": "1",
+   "confidence": 0.46241575479507446
+  },
+  {
+   "gameTime": "1 - 07:47",
+   "label": "PASS",
+   "position": "467280",
+   "half": "1",
+   "confidence": 0.8719686269760132
+  },
+  {
+   "gameTime": "1 - 07:48",
+   "label": "PASS",
+   "position": "468880",
+   "half": "1",
+   "confidence": 0.7577559351921082
+  },
+  {
+   "gameTime": "1 - 07:50",
+   "label": "PASS",
+   "position": "470160",
+   "half": "1",
+   "confidence": 0.8487250208854675
+  },
+  {
+   "gameTime": "1 - 07:52",
+   "label": "PASS",
+   "position": "472480",
+   "half": "1",
+   "confidence": 0.6536521911621094
+  },
+  {
+   "gameTime": "1 - 08:05",
+   "label": "PASS",
+   "position": "485040",
+   "half": "1",
+   "confidence": 0.67793208360672
+  },
+  {
+   "gameTime": "1 - 08:08",
+   "label": "PASS",
+   "position": "488240",
+   "half": "1",
+   "confidence": 0.9001799821853638
+  },
+  {
+   "gameTime": "1 - 08:10",
+   "label": "PASS",
+   "position": "490560",
+   "half": "1",
+   "confidence": 0.9164528846740723
+  },
+  {
+   "gameTime": "1 - 08:18",
+   "label": "PASS",
+   "position": "498800",
+   "half": "1",
+   "confidence": 0.8894370794296265
+  },
+  {
+   "gameTime": "1 - 08:21",
+   "label": "PASS",
+   "position": "501520",
+   "half": "1",
+   "confidence": 0.917367160320282
+  },
+  {
+   "gameTime": "1 - 08:25",
+   "label": "PASS",
+   "position": "505880",
+   "half": "1",
+   "confidence": 0.6484631299972534
+  },
+  {
+   "gameTime": "1 - 08:28",
+   "label": "PASS",
+   "position": "508920",
+   "half": "1",
+   "confidence": 0.8369426727294922
+  },
+  {
+   "gameTime": "1 - 09:30",
+   "label": "PASS",
+   "position": "570120",
+   "half": "1",
+   "confidence": 0.7853274345397949
+  },
+  {
+   "gameTime": "1 - 09:46",
+   "label": "PASS",
+   "position": "586960",
+   "half": "1",
+   "confidence": 0.7739400267601013
+  },
+  {
+   "gameTime": "1 - 09:55",
+   "label": "PASS",
+   "position": "595760",
+   "half": "1",
+   "confidence": 0.4059901237487793
+  },
+  {
+   "gameTime": "1 - 09:57",
+   "label": "PASS",
+   "position": "597120",
+   "half": "1",
+   "confidence": 0.4343530237674713
+  },
+  {
+   "gameTime": "1 - 09:59",
+   "label": "PASS",
+   "position": "599920",
+   "half": "1",
+   "confidence": 0.9177316427230835
+  },
+  {
+   "gameTime": "1 - 10:04",
+   "label": "PASS",
+   "position": "604960",
+   "half": "1",
+   "confidence": 0.8774477243423462
+  },
+  {
+   "gameTime": "1 - 10:07",
+   "label": "PASS",
+   "position": "607800",
+   "half": "1",
+   "confidence": 0.8684803247451782
+  },
+  {
+   "gameTime": "1 - 10:37",
+   "label": "PASS",
+   "position": "637160",
+   "half": "1",
+   "confidence": 0.7393076419830322
+  },
+  {
+   "gameTime": "1 - 10:38",
+   "label": "PASS",
+   "position": "638920",
+   "half": "1",
+   "confidence": 0.8722769618034363
+  },
+  {
+   "gameTime": "1 - 10:45",
+   "label": "PASS",
+   "position": "645400",
+   "half": "1",
+   "confidence": 0.8913788795471191
+  },
+  {
+   "gameTime": "1 - 10:48",
+   "label": "PASS",
+   "position": "648240",
+   "half": "1",
+   "confidence": 0.9141165018081665
+  },
+  {
+   "gameTime": "1 - 10:52",
+   "label": "PASS",
+   "position": "652320",
+   "half": "1",
+   "confidence": 0.755860447883606
+  },
+  {
+   "gameTime": "1 - 10:58",
+   "label": "PASS",
+   "position": "658440",
+   "half": "1",
+   "confidence": 0.9086302518844604
+  },
+  {
+   "gameTime": "1 - 11:02",
+   "label": "PASS",
+   "position": "662760",
+   "half": "1",
+   "confidence": 0.8839415311813354
+  },
+  {
+   "gameTime": "1 - 11:03",
+   "label": "PASS",
+   "position": "663640",
+   "half": "1",
+   "confidence": 0.920275866985321
+  },
+  {
+   "gameTime": "1 - 11:06",
+   "label": "PASS",
+   "position": "666520",
+   "half": "1",
+   "confidence": 0.8788862228393555
+  },
+  {
+   "gameTime": "1 - 11:09",
+   "label": "PASS",
+   "position": "669440",
+   "half": "1",
+   "confidence": 0.45312732458114624
+  },
+  {
+   "gameTime": "1 - 11:15",
+   "label": "PASS",
+   "position": "675760",
+   "half": "1",
+   "confidence": 0.7069371342658997
+  },
+  {
+   "gameTime": "1 - 11:31",
+   "label": "PASS",
+   "position": "691200",
+   "half": "1",
+   "confidence": 0.627970278263092
+  },
+  {
+   "gameTime": "1 - 11:39",
+   "label": "PASS",
+   "position": "699320",
+   "half": "1",
+   "confidence": 0.4252947270870209
+  },
+  {
+   "gameTime": "1 - 11:42",
+   "label": "PASS",
+   "position": "702760",
+   "half": "1",
+   "confidence": 0.8782163858413696
+  },
+  {
+   "gameTime": "1 - 11:45",
+   "label": "PASS",
+   "position": "705640",
+   "half": "1",
+   "confidence": 0.9111269116401672
+  },
+  {
+   "gameTime": "1 - 11:48",
+   "label": "PASS",
+   "position": "708240",
+   "half": "1",
+   "confidence": 0.8769329786300659
+  },
+  {
+   "gameTime": "1 - 11:49",
+   "label": "PASS",
+   "position": "709840",
+   "half": "1",
+   "confidence": 0.8730031847953796
+  },
+  {
+   "gameTime": "1 - 11:53",
+   "label": "PASS",
+   "position": "713280",
+   "half": "1",
+   "confidence": 0.4207800030708313
+  },
+  {
+   "gameTime": "1 - 11:56",
+   "label": "PASS",
+   "position": "716720",
+   "half": "1",
+   "confidence": 0.5133131742477417
+  },
+  {
+   "gameTime": "1 - 12:48",
+   "label": "PASS",
+   "position": "768000",
+   "half": "1",
+   "confidence": 0.8839887380599976
+  },
+  {
+   "gameTime": "1 - 12:53",
+   "label": "PASS",
+   "position": "773080",
+   "half": "1",
+   "confidence": 0.8568668365478516
+  },
+  {
+   "gameTime": "1 - 12:56",
+   "label": "PASS",
+   "position": "776040",
+   "half": "1",
+   "confidence": 0.8670564889907837
+  },
+  {
+   "gameTime": "1 - 12:59",
+   "label": "PASS",
+   "position": "779960",
+   "half": "1",
+   "confidence": 0.7714515924453735
+  },
+  {
+   "gameTime": "1 - 13:03",
+   "label": "PASS",
+   "position": "783640",
+   "half": "1",
+   "confidence": 0.8704859018325806
+  },
+  {
+   "gameTime": "1 - 13:05",
+   "label": "PASS",
+   "position": "785920",
+   "half": "1",
+   "confidence": 0.8989704251289368
+  },
+  {
+   "gameTime": "1 - 13:13",
+   "label": "PASS",
+   "position": "793480",
+   "half": "1",
+   "confidence": 0.712882399559021
+  },
+  {
+   "gameTime": "1 - 13:16",
+   "label": "PASS",
+   "position": "796400",
+   "half": "1",
+   "confidence": 0.8796249628067017
+  },
+  {
+   "gameTime": "1 - 13:17",
+   "label": "PASS",
+   "position": "797280",
+   "half": "1",
+   "confidence": 0.6769229173660278
+  },
+  {
+   "gameTime": "1 - 13:18",
+   "label": "PASS",
+   "position": "798600",
+   "half": "1",
+   "confidence": 0.9052897691726685
+  },
+  {
+   "gameTime": "1 - 13:20",
+   "label": "PASS",
+   "position": "800680",
+   "half": "1",
+   "confidence": 0.8834220767021179
+  },
+  {
+   "gameTime": "1 - 13:22",
+   "label": "PASS",
+   "position": "802840",
+   "half": "1",
+   "confidence": 0.6837019920349121
+  },
+  {
+   "gameTime": "1 - 13:29",
+   "label": "PASS",
+   "position": "809480",
+   "half": "1",
+   "confidence": 0.6101713180541992
+  },
+  {
+   "gameTime": "1 - 13:41",
+   "label": "SHOT",
+   "position": "821400",
+   "half": "1",
+   "confidence": 0.9762638807296753
+  },
+  {
+   "gameTime": "1 - 14:04",
+   "label": "PASS",
+   "position": "844320",
+   "half": "1",
+   "confidence": 0.903113067150116
+  },
+  {
+   "gameTime": "1 - 14:06",
+   "label": "PASS",
+   "position": "846760",
+   "half": "1",
+   "confidence": 0.6689101457595825
+  },
+  {
+   "gameTime": "1 - 14:10",
+   "label": "PASS",
+   "position": "850360",
+   "half": "1",
+   "confidence": 0.5170028805732727
+  },
+  {
+   "gameTime": "1 - 14:17",
+   "label": "PASS",
+   "position": "857280",
+   "half": "1",
+   "confidence": 0.8212103843688965
+  },
+  {
+   "gameTime": "1 - 14:21",
+   "label": "PASS",
+   "position": "861720",
+   "half": "1",
+   "confidence": 0.8554266095161438
+  },
+  {
+   "gameTime": "1 - 14:45",
+   "label": "PASS",
+   "position": "885160",
+   "half": "1",
+   "confidence": 0.40293675661087036
+  },
+  {
+   "gameTime": "1 - 14:47",
+   "label": "PASS",
+   "position": "887360",
+   "half": "1",
+   "confidence": 0.845634937286377
+  },
+  {
+   "gameTime": "1 - 14:52",
+   "label": "PASS",
+   "position": "892440",
+   "half": "1",
+   "confidence": 0.8634235262870789
+  },
+  {
+   "gameTime": "1 - 15:01",
+   "label": "PASS",
+   "position": "901080",
+   "half": "1",
+   "confidence": 0.8342850804328918
+  },
+  {
+   "gameTime": "1 - 16:23",
+   "label": "PASS",
+   "position": "983280",
+   "half": "1",
+   "confidence": 0.4846861958503723
+  },
+  {
+   "gameTime": "1 - 16:27",
+   "label": "PASS",
+   "position": "987240",
+   "half": "1",
+   "confidence": 0.8572165369987488
+  },
+  {
+   "gameTime": "1 - 16:31",
+   "label": "PASS",
+   "position": "991000",
+   "half": "1",
+   "confidence": 0.878021240234375
+  },
+  {
+   "gameTime": "1 - 16:32",
+   "label": "PASS",
+   "position": "992840",
+   "half": "1",
+   "confidence": 0.902725338935852
+  },
+  {
+   "gameTime": "1 - 16:35",
+   "label": "PASS",
+   "position": "995080",
+   "half": "1",
+   "confidence": 0.8701715469360352
+  },
+  {
+   "gameTime": "1 - 16:37",
+   "label": "PASS",
+   "position": "997800",
+   "half": "1",
+   "confidence": 0.8706668019294739
+  },
+  {
+   "gameTime": "1 - 16:40",
+   "label": "PASS",
+   "position": "1000840",
+   "half": "1",
+   "confidence": 0.7376863360404968
+  },
+  {
+   "gameTime": "1 - 16:55",
+   "label": "PASS",
+   "position": "1015560",
+   "half": "1",
+   "confidence": 0.9002808332443237
+  },
+  {
+   "gameTime": "1 - 16:58",
+   "label": "PASS",
+   "position": "1018360",
+   "half": "1",
+   "confidence": 0.8999065160751343
+  },
+  {
+   "gameTime": "1 - 17:00",
+   "label": "PASS",
+   "position": "1020520",
+   "half": "1",
+   "confidence": 0.92308109998703
+  },
+  {
+   "gameTime": "1 - 17:03",
+   "label": "PASS",
+   "position": "1023040",
+   "half": "1",
+   "confidence": 0.9146699905395508
+  },
+  {
+   "gameTime": "1 - 17:05",
+   "label": "PASS",
+   "position": "1025560",
+   "half": "1",
+   "confidence": 0.9233499765396118
+  },
+  {
+   "gameTime": "1 - 17:13",
+   "label": "PASS",
+   "position": "1033920",
+   "half": "1",
+   "confidence": 0.9078093767166138
+  },
+  {
+   "gameTime": "1 - 17:16",
+   "label": "PASS",
+   "position": "1036880",
+   "half": "1",
+   "confidence": 0.8461432456970215
+  },
+  {
+   "gameTime": "1 - 17:21",
+   "label": "PASS",
+   "position": "1041640",
+   "half": "1",
+   "confidence": 0.8669708967208862
+  },
+  {
+   "gameTime": "1 - 17:24",
+   "label": "PASS",
+   "position": "1044240",
+   "half": "1",
+   "confidence": 0.8260830640792847
+  },
+  {
+   "gameTime": "1 - 17:27",
+   "label": "PASS",
+   "position": "1047880",
+   "half": "1",
+   "confidence": 0.8731621503829956
+  },
+  {
+   "gameTime": "1 - 17:30",
+   "label": "PASS",
+   "position": "1050040",
+   "half": "1",
+   "confidence": 0.8879004716873169
+  },
+  {
+   "gameTime": "1 - 17:33",
+   "label": "PASS",
+   "position": "1053160",
+   "half": "1",
+   "confidence": 0.8821647763252258
+  },
+  {
+   "gameTime": "1 - 17:35",
+   "label": "PASS",
+   "position": "1055080",
+   "half": "1",
+   "confidence": 0.918269157409668
+  },
+  {
+   "gameTime": "1 - 17:37",
+   "label": "PASS",
+   "position": "1057840",
+   "half": "1",
+   "confidence": 0.9201618432998657
+  },
+  {
+   "gameTime": "1 - 17:48",
+   "label": "PASS",
+   "position": "1068120",
+   "half": "1",
+   "confidence": 0.8494991064071655
+  },
+  {
+   "gameTime": "1 - 17:50",
+   "label": "PASS",
+   "position": "1070160",
+   "half": "1",
+   "confidence": 0.8355908393859863
+  },
+  {
+   "gameTime": "1 - 17:51",
+   "label": "PASS",
+   "position": "1071000",
+   "half": "1",
+   "confidence": 0.8361972570419312
+  },
+  {
+   "gameTime": "1 - 17:52",
+   "label": "PASS",
+   "position": "1072360",
+   "half": "1",
+   "confidence": 0.9134372472763062
+  },
+  {
+   "gameTime": "1 - 17:54",
+   "label": "PASS",
+   "position": "1074920",
+   "half": "1",
+   "confidence": 0.8928148150444031
+  },
+  {
+   "gameTime": "1 - 17:58",
+   "label": "PASS",
+   "position": "1078640",
+   "half": "1",
+   "confidence": 0.9093747138977051
+  },
+  {
+   "gameTime": "1 - 18:00",
+   "label": "PASS",
+   "position": "1080840",
+   "half": "1",
+   "confidence": 0.6682340502738953
+  },
+  {
+   "gameTime": "1 - 18:02",
+   "label": "PASS",
+   "position": "1082120",
+   "half": "1",
+   "confidence": 0.882215142250061
+  },
+  {
+   "gameTime": "1 - 18:09",
+   "label": "PASS",
+   "position": "1089200",
+   "half": "1",
+   "confidence": 0.4478444457054138
+  },
+  {
+   "gameTime": "1 - 18:15",
+   "label": "PASS",
+   "position": "1095960",
+   "half": "1",
+   "confidence": 0.7251487970352173
+  },
+  {
+   "gameTime": "1 - 18:18",
+   "label": "PASS",
+   "position": "1098920",
+   "half": "1",
+   "confidence": 0.868969738483429
+  },
+  {
+   "gameTime": "1 - 18:20",
+   "label": "PASS",
+   "position": "1100360",
+   "half": "1",
+   "confidence": 0.8461532592773438
+  },
+  {
+   "gameTime": "1 - 18:22",
+   "label": "PASS",
+   "position": "1102320",
+   "half": "1",
+   "confidence": 0.717559814453125
+  },
+  {
+   "gameTime": "1 - 18:23",
+   "label": "PASS",
+   "position": "1103200",
+   "half": "1",
+   "confidence": 0.5250153541564941
+  },
+  {
+   "gameTime": "1 - 18:33",
+   "label": "PASS",
+   "position": "1113000",
+   "half": "1",
+   "confidence": 0.8673879504203796
+  },
+  {
+   "gameTime": "1 - 18:35",
+   "label": "PASS",
+   "position": "1115600",
+   "half": "1",
+   "confidence": 0.9196365475654602
+  },
+  {
+   "gameTime": "1 - 18:38",
+   "label": "PASS",
+   "position": "1118800",
+   "half": "1",
+   "confidence": 0.8969100713729858
+  },
+  {
+   "gameTime": "1 - 18:41",
+   "label": "PASS",
+   "position": "1121480",
+   "half": "1",
+   "confidence": 0.9202088117599487
+  },
+  {
+   "gameTime": "1 - 18:44",
+   "label": "PASS",
+   "position": "1124240",
+   "half": "1",
+   "confidence": 0.8487951159477234
+  },
+  {
+   "gameTime": "1 - 18:48",
+   "label": "PASS",
+   "position": "1128880",
+   "half": "1",
+   "confidence": 0.8699881434440613
+  },
+  {
+   "gameTime": "1 - 18:49",
+   "label": "PASS",
+   "position": "1129640",
+   "half": "1",
+   "confidence": 0.4458463788032532
+  },
+  {
+   "gameTime": "1 - 18:58",
+   "label": "PASS",
+   "position": "1138800",
+   "half": "1",
+   "confidence": 0.8312472105026245
+  },
+  {
+   "gameTime": "1 - 19:00",
+   "label": "PASS",
+   "position": "1140920",
+   "half": "1",
+   "confidence": 0.7336753606796265
+  },
+  {
+   "gameTime": "1 - 19:15",
+   "label": "PASS",
+   "position": "1155400",
+   "half": "1",
+   "confidence": 0.8532043695449829
+  },
+  {
+   "gameTime": "1 - 19:17",
+   "label": "PASS",
+   "position": "1157960",
+   "half": "1",
+   "confidence": 0.6590844392776489
+  },
+  {
+   "gameTime": "1 - 19:19",
+   "label": "PASS",
+   "position": "1159760",
+   "half": "1",
+   "confidence": 0.8937340974807739
+  },
+  {
+   "gameTime": "1 - 19:22",
+   "label": "PASS",
+   "position": "1162040",
+   "half": "1",
+   "confidence": 0.7913196682929993
+  },
+  {
+   "gameTime": "1 - 19:22",
+   "label": "PASS",
+   "position": "1162800",
+   "half": "1",
+   "confidence": 0.8132327795028687
+  },
+  {
+   "gameTime": "1 - 19:28",
+   "label": "PASS",
+   "position": "1168040",
+   "half": "1",
+   "confidence": 0.7189003229141235
+  },
+  {
+   "gameTime": "1 - 19:30",
+   "label": "PASS",
+   "position": "1170520",
+   "half": "1",
+   "confidence": 0.8791349530220032
+  },
+  {
+   "gameTime": "1 - 19:32",
+   "label": "PASS",
+   "position": "1172840",
+   "half": "1",
+   "confidence": 0.9026479721069336
+  },
+  {
+   "gameTime": "1 - 19:35",
+   "label": "PASS",
+   "position": "1175160",
+   "half": "1",
+   "confidence": 0.8790795207023621
+  },
+  {
+   "gameTime": "1 - 19:41",
+   "label": "PASS",
+   "position": "1181320",
+   "half": "1",
+   "confidence": 0.9120234251022339
+  },
+  {
+   "gameTime": "1 - 19:44",
+   "label": "PASS",
+   "position": "1184600",
+   "half": "1",
+   "confidence": 0.9185190200805664
+  },
+  {
+   "gameTime": "1 - 19:47",
+   "label": "PASS",
+   "position": "1187680",
+   "half": "1",
+   "confidence": 0.9112884402275085
+  },
+  {
+   "gameTime": "1 - 19:51",
+   "label": "PASS",
+   "position": "1191440",
+   "half": "1",
+   "confidence": 0.865047812461853
+  },
+  {
+   "gameTime": "1 - 19:54",
+   "label": "PASS",
+   "position": "1194360",
+   "half": "1",
+   "confidence": 0.9222553372383118
+  },
+  {
+   "gameTime": "1 - 19:57",
+   "label": "PASS",
+   "position": "1197120",
+   "half": "1",
+   "confidence": 0.8825174570083618
+  },
+  {
+   "gameTime": "1 - 19:59",
+   "label": "PASS",
+   "position": "1199800",
+   "half": "1",
+   "confidence": 0.8960633277893066
+  },
+  {
+   "gameTime": "1 - 20:02",
+   "label": "PASS",
+   "position": "1202480",
+   "half": "1",
+   "confidence": 0.8840257525444031
+  },
+  {
+   "gameTime": "1 - 20:03",
+   "label": "PASS",
+   "position": "1203400",
+   "half": "1",
+   "confidence": 0.9234477281570435
+  },
+  {
+   "gameTime": "1 - 20:05",
+   "label": "PASS",
+   "position": "1205640",
+   "half": "1",
+   "confidence": 0.8460261225700378
+  },
+  {
+   "gameTime": "1 - 20:09",
+   "label": "PASS",
+   "position": "1209480",
+   "half": "1",
+   "confidence": 0.8819446563720703
+  },
+  {
+   "gameTime": "1 - 20:11",
+   "label": "PASS",
+   "position": "1211480",
+   "half": "1",
+   "confidence": 0.9224451780319214
+  },
+  {
+   "gameTime": "1 - 20:18",
+   "label": "PASS",
+   "position": "1218960",
+   "half": "1",
+   "confidence": 0.8952938318252563
+  },
+  {
+   "gameTime": "1 - 21:08",
+   "label": "PASS",
+   "position": "1268320",
+   "half": "1",
+   "confidence": 0.7528908848762512
+  },
+  {
+   "gameTime": "1 - 21:17",
+   "label": "PASS",
+   "position": "1277160",
+   "half": "1",
+   "confidence": 0.9027342796325684
+  },
+  {
+   "gameTime": "1 - 21:19",
+   "label": "PASS",
+   "position": "1279840",
+   "half": "1",
+   "confidence": 0.6953598856925964
+  },
+  {
+   "gameTime": "1 - 21:21",
+   "label": "PASS",
+   "position": "1281800",
+   "half": "1",
+   "confidence": 0.5915072560310364
+  },
+  {
+   "gameTime": "1 - 21:25",
+   "label": "PASS",
+   "position": "1285120",
+   "half": "1",
+   "confidence": 0.7544885873794556
+  },
+  {
+   "gameTime": "1 - 21:32",
+   "label": "PASS",
+   "position": "1292360",
+   "half": "1",
+   "confidence": 0.8306695818901062
+  },
+  {
+   "gameTime": "1 - 21:33",
+   "label": "PASS",
+   "position": "1293160",
+   "half": "1",
+   "confidence": 0.6101500391960144
+  },
+  {
+   "gameTime": "1 - 21:34",
+   "label": "PASS",
+   "position": "1294280",
+   "half": "1",
+   "confidence": 0.5391215682029724
+  },
+  {
+   "gameTime": "1 - 21:38",
+   "label": "PASS",
+   "position": "1298320",
+   "half": "1",
+   "confidence": 0.898603081703186
+  },
+  {
+   "gameTime": "1 - 21:41",
+   "label": "PASS",
+   "position": "1301080",
+   "half": "1",
+   "confidence": 0.8989219665527344
+  },
+  {
+   "gameTime": "1 - 21:46",
+   "label": "PASS",
+   "position": "1306560",
+   "half": "1",
+   "confidence": 0.8946849703788757
+  },
+  {
+   "gameTime": "1 - 21:55",
+   "label": "PASS",
+   "position": "1315600",
+   "half": "1",
+   "confidence": 0.8928165435791016
+  },
+  {
+   "gameTime": "1 - 21:56",
+   "label": "PASS",
+   "position": "1316480",
+   "half": "1",
+   "confidence": 0.9129419326782227
+  },
+  {
+   "gameTime": "1 - 21:58",
+   "label": "PASS",
+   "position": "1318200",
+   "half": "1",
+   "confidence": 0.8960312008857727
+  },
+  {
+   "gameTime": "1 - 22:01",
+   "label": "PASS",
+   "position": "1321920",
+   "half": "1",
+   "confidence": 0.8758562803268433
+  },
+  {
+   "gameTime": "1 - 22:06",
+   "label": "PASS",
+   "position": "1326400",
+   "half": "1",
+   "confidence": 0.8094395399093628
+  },
+  {
+   "gameTime": "1 - 22:19",
+   "label": "PASS",
+   "position": "1339160",
+   "half": "1",
+   "confidence": 0.5273445844650269
+  },
+  {
+   "gameTime": "1 - 22:53",
+   "label": "PASS",
+   "position": "1373440",
+   "half": "1",
+   "confidence": 0.7662106156349182
+  },
+  {
+   "gameTime": "1 - 22:56",
+   "label": "PASS",
+   "position": "1376560",
+   "half": "1",
+   "confidence": 0.8822161555290222
+  },
+  {
+   "gameTime": "1 - 22:58",
+   "label": "PASS",
+   "position": "1378560",
+   "half": "1",
+   "confidence": 0.8506433367729187
+  },
+  {
+   "gameTime": "1 - 23:01",
+   "label": "PASS",
+   "position": "1381280",
+   "half": "1",
+   "confidence": 0.8763433694839478
+  },
+  {
+   "gameTime": "1 - 23:03",
+   "label": "PASS",
+   "position": "1383360",
+   "half": "1",
+   "confidence": 0.8989295959472656
+  },
+  {
+   "gameTime": "1 - 23:08",
+   "label": "PASS",
+   "position": "1388080",
+   "half": "1",
+   "confidence": 0.8820024728775024
+  },
+  {
+   "gameTime": "1 - 23:13",
+   "label": "PASS",
+   "position": "1393640",
+   "half": "1",
+   "confidence": 0.9157534837722778
+  },
+  {
+   "gameTime": "1 - 23:15",
+   "label": "PASS",
+   "position": "1395880",
+   "half": "1",
+   "confidence": 0.9153575897216797
+  },
+  {
+   "gameTime": "1 - 23:19",
+   "label": "PASS",
+   "position": "1399320",
+   "half": "1",
+   "confidence": 0.9169549942016602
+  },
+  {
+   "gameTime": "1 - 23:23",
+   "label": "PASS",
+   "position": "1403960",
+   "half": "1",
+   "confidence": 0.8529536128044128
+  },
+  {
+   "gameTime": "1 - 23:29",
+   "label": "PASS",
+   "position": "1409360",
+   "half": "1",
+   "confidence": 0.8972668647766113
+  },
+  {
+   "gameTime": "1 - 23:34",
+   "label": "PASS",
+   "position": "1414120",
+   "half": "1",
+   "confidence": 0.8167616724967957
+  },
+  {
+   "gameTime": "1 - 23:36",
+   "label": "PASS",
+   "position": "1416400",
+   "half": "1",
+   "confidence": 0.8075892329216003
+  },
+  {
+   "gameTime": "1 - 23:38",
+   "label": "PASS",
+   "position": "1418520",
+   "half": "1",
+   "confidence": 0.8686177134513855
+  },
+  {
+   "gameTime": "1 - 23:41",
+   "label": "PASS",
+   "position": "1421480",
+   "half": "1",
+   "confidence": 0.9151350259780884
+  },
+  {
+   "gameTime": "1 - 23:46",
+   "label": "PASS",
+   "position": "1426080",
+   "half": "1",
+   "confidence": 0.8340097665786743
+  },
+  {
+   "gameTime": "1 - 23:49",
+   "label": "PASS",
+   "position": "1429120",
+   "half": "1",
+   "confidence": 0.8565004467964172
+  },
+  {
+   "gameTime": "1 - 23:51",
+   "label": "PASS",
+   "position": "1431320",
+   "half": "1",
+   "confidence": 0.820567786693573
+  },
+  {
+   "gameTime": "1 - 23:54",
+   "label": "PASS",
+   "position": "1434760",
+   "half": "1",
+   "confidence": 0.8664431571960449
+  },
+  {
+   "gameTime": "1 - 23:56",
+   "label": "PASS",
+   "position": "1436920",
+   "half": "1",
+   "confidence": 0.9027332067489624
+  },
+  {
+   "gameTime": "1 - 23:58",
+   "label": "PASS",
+   "position": "1438280",
+   "half": "1",
+   "confidence": 0.9084932208061218
+  },
+  {
+   "gameTime": "1 - 24:02",
+   "label": "PASS",
+   "position": "1442760",
+   "half": "1",
+   "confidence": 0.8902643322944641
+  },
+  {
+   "gameTime": "1 - 24:06",
+   "label": "PASS",
+   "position": "1446240",
+   "half": "1",
+   "confidence": 0.8895918726921082
+  },
+  {
+   "gameTime": "1 - 24:10",
+   "label": "PASS",
+   "position": "1450480",
+   "half": "1",
+   "confidence": 0.8925029635429382
+  },
+  {
+   "gameTime": "1 - 24:13",
+   "label": "PASS",
+   "position": "1453080",
+   "half": "1",
+   "confidence": 0.5841630101203918
+  },
+  {
+   "gameTime": "1 - 24:15",
+   "label": "PASS",
+   "position": "1455760",
+   "half": "1",
+   "confidence": 0.7827041745185852
+  },
+  {
+   "gameTime": "1 - 24:17",
+   "label": "PASS",
+   "position": "1457400",
+   "half": "1",
+   "confidence": 0.8528423309326172
+  },
+  {
+   "gameTime": "1 - 24:23",
+   "label": "PASS",
+   "position": "1463760",
+   "half": "1",
+   "confidence": 0.8932892680168152
+  },
+  {
+   "gameTime": "1 - 24:25",
+   "label": "PASS",
+   "position": "1465720",
+   "half": "1",
+   "confidence": 0.907773494720459
+  },
+  {
+   "gameTime": "1 - 25:38",
+   "label": "PASS",
+   "position": "1538160",
+   "half": "1",
+   "confidence": 0.8669973611831665
+  },
+  {
+   "gameTime": "1 - 25:40",
+   "label": "PASS",
+   "position": "1540280",
+   "half": "1",
+   "confidence": 0.9261792302131653
+  },
+  {
+   "gameTime": "1 - 25:44",
+   "label": "PASS",
+   "position": "1544280",
+   "half": "1",
+   "confidence": 0.5967985391616821
+  },
+  {
+   "gameTime": "1 - 26:02",
+   "label": "PASS",
+   "position": "1562440",
+   "half": "1",
+   "confidence": 0.4600725769996643
+  },
+  {
+   "gameTime": "1 - 26:03",
+   "label": "PASS",
+   "position": "1563800",
+   "half": "1",
+   "confidence": 0.45809516310691833
+  },
+  {
+   "gameTime": "1 - 26:05",
+   "label": "PASS",
+   "position": "1565960",
+   "half": "1",
+   "confidence": 0.7454877495765686
+  },
+  {
+   "gameTime": "1 - 26:08",
+   "label": "PASS",
+   "position": "1568480",
+   "half": "1",
+   "confidence": 0.8199556469917297
+  },
+  {
+   "gameTime": "1 - 26:10",
+   "label": "PASS",
+   "position": "1570480",
+   "half": "1",
+   "confidence": 0.8924148678779602
+  },
+  {
+   "gameTime": "1 - 26:11",
+   "label": "PASS",
+   "position": "1571400",
+   "half": "1",
+   "confidence": 0.89702969789505
+  },
+  {
+   "gameTime": "1 - 26:16",
+   "label": "PASS",
+   "position": "1576560",
+   "half": "1",
+   "confidence": 0.9044663310050964
+  },
+  {
+   "gameTime": "1 - 26:19",
+   "label": "PASS",
+   "position": "1579120",
+   "half": "1",
+   "confidence": 0.8883872032165527
+  },
+  {
+   "gameTime": "1 - 26:21",
+   "label": "PASS",
+   "position": "1581400",
+   "half": "1",
+   "confidence": 0.8938322067260742
+  },
+  {
+   "gameTime": "1 - 26:23",
+   "label": "PASS",
+   "position": "1583640",
+   "half": "1",
+   "confidence": 0.9010599851608276
+  },
+  {
+   "gameTime": "1 - 26:26",
+   "label": "PASS",
+   "position": "1586000",
+   "half": "1",
+   "confidence": 0.8819962739944458
+  },
+  {
+   "gameTime": "1 - 26:29",
+   "label": "PASS",
+   "position": "1589080",
+   "half": "1",
+   "confidence": 0.867265522480011
+  },
+  {
+   "gameTime": "1 - 26:32",
+   "label": "PASS",
+   "position": "1592280",
+   "half": "1",
+   "confidence": 0.8897289037704468
+  },
+  {
+   "gameTime": "1 - 26:36",
+   "label": "PASS",
+   "position": "1596520",
+   "half": "1",
+   "confidence": 0.9023596048355103
+  },
+  {
+   "gameTime": "1 - 26:38",
+   "label": "PASS",
+   "position": "1598040",
+   "half": "1",
+   "confidence": 0.8306220173835754
+  },
+  {
+   "gameTime": "1 - 26:41",
+   "label": "PASS",
+   "position": "1601160",
+   "half": "1",
+   "confidence": 0.8477916717529297
+  },
+  {
+   "gameTime": "1 - 26:44",
+   "label": "PASS",
+   "position": "1604440",
+   "half": "1",
+   "confidence": 0.8408852815628052
+  },
+  {
+   "gameTime": "1 - 26:48",
+   "label": "PASS",
+   "position": "1608400",
+   "half": "1",
+   "confidence": 0.44197964668273926
+  },
+  {
+   "gameTime": "1 - 27:18",
+   "label": "PASS",
+   "position": "1638040",
+   "half": "1",
+   "confidence": 0.7776662707328796
+  },
+  {
+   "gameTime": "1 - 27:56",
+   "label": "PASS",
+   "position": "1676160",
+   "half": "1",
+   "confidence": 0.9054924845695496
+  },
+  {
+   "gameTime": "1 - 27:58",
+   "label": "PASS",
+   "position": "1678200",
+   "half": "1",
+   "confidence": 0.8985432386398315
+  },
+  {
+   "gameTime": "1 - 28:01",
+   "label": "PASS",
+   "position": "1681760",
+   "half": "1",
+   "confidence": 0.9056049585342407
+  },
+  {
+   "gameTime": "1 - 28:08",
+   "label": "PASS",
+   "position": "1688360",
+   "half": "1",
+   "confidence": 0.8961060643196106
+  },
+  {
+   "gameTime": "1 - 28:10",
+   "label": "PASS",
+   "position": "1690760",
+   "half": "1",
+   "confidence": 0.9310274124145508
+  },
+  {
+   "gameTime": "1 - 28:12",
+   "label": "PASS",
+   "position": "1692720",
+   "half": "1",
+   "confidence": 0.8161219358444214
+  },
+  {
+   "gameTime": "1 - 28:17",
+   "label": "PASS",
+   "position": "1697360",
+   "half": "1",
+   "confidence": 0.9019811749458313
+  },
+  {
+   "gameTime": "1 - 28:20",
+   "label": "PASS",
+   "position": "1700160",
+   "half": "1",
+   "confidence": 0.7999612092971802
+  },
+  {
+   "gameTime": "1 - 28:23",
+   "label": "PASS",
+   "position": "1703440",
+   "half": "1",
+   "confidence": 0.8277091979980469
+  },
+  {
+   "gameTime": "1 - 28:25",
+   "label": "PASS",
+   "position": "1705080",
+   "half": "1",
+   "confidence": 0.8670231699943542
+  },
+  {
+   "gameTime": "1 - 28:26",
+   "label": "PASS",
+   "position": "1706760",
+   "half": "1",
+   "confidence": 0.7707788348197937
+  },
+  {
+   "gameTime": "1 - 28:29",
+   "label": "PASS",
+   "position": "1709480",
+   "half": "1",
+   "confidence": 0.8199948072433472
+  },
+  {
+   "gameTime": "1 - 28:31",
+   "label": "PASS",
+   "position": "1711760",
+   "half": "1",
+   "confidence": 0.54099041223526
+  },
+  {
+   "gameTime": "1 - 28:37",
+   "label": "PASS",
+   "position": "1717520",
+   "half": "1",
+   "confidence": 0.5123183131217957
+  },
+  {
+   "gameTime": "1 - 28:55",
+   "label": "PASS",
+   "position": "1735400",
+   "half": "1",
+   "confidence": 0.8928731083869934
+  },
+  {
+   "gameTime": "1 - 29:06",
+   "label": "PASS",
+   "position": "1746440",
+   "half": "1",
+   "confidence": 0.5513224601745605
+  },
+  {
+   "gameTime": "1 - 29:11",
+   "label": "PASS",
+   "position": "1751920",
+   "half": "1",
+   "confidence": 0.8783831596374512
+  },
+  {
+   "gameTime": "1 - 29:14",
+   "label": "PASS",
+   "position": "1754080",
+   "half": "1",
+   "confidence": 0.9209189414978027
+  },
+  {
+   "gameTime": "1 - 29:18",
+   "label": "PASS",
+   "position": "1758000",
+   "half": "1",
+   "confidence": 0.9208508729934692
+  },
+  {
+   "gameTime": "1 - 29:24",
+   "label": "PASS",
+   "position": "1764320",
+   "half": "1",
+   "confidence": 0.6095987558364868
+  },
+  {
+   "gameTime": "1 - 29:35",
+   "label": "PASS",
+   "position": "1775400",
+   "half": "1",
+   "confidence": 0.7503740191459656
+  },
+  {
+   "gameTime": "1 - 29:36",
+   "label": "PASS",
+   "position": "1776920",
+   "half": "1",
+   "confidence": 0.8969494104385376
+  },
+  {
+   "gameTime": "1 - 29:40",
+   "label": "PASS",
+   "position": "1780320",
+   "half": "1",
+   "confidence": 0.9201205968856812
+  },
+  {
+   "gameTime": "1 - 29:42",
+   "label": "PASS",
+   "position": "1782960",
+   "half": "1",
+   "confidence": 0.9229933023452759
+  },
+  {
+   "gameTime": "1 - 30:02",
+   "label": "PASS",
+   "position": "1802000",
+   "half": "1",
+   "confidence": 0.8063658475875854
+  },
+  {
+   "gameTime": "1 - 30:02",
+   "label": "PASS",
+   "position": "1802920",
+   "half": "1",
+   "confidence": 0.8019021153450012
+  },
+  {
+   "gameTime": "1 - 30:05",
+   "label": "PASS",
+   "position": "1805760",
+   "half": "1",
+   "confidence": 0.5388118624687195
+  },
+  {
+   "gameTime": "1 - 30:08",
+   "label": "PASS",
+   "position": "1808000",
+   "half": "1",
+   "confidence": 0.8928244709968567
+  },
+  {
+   "gameTime": "1 - 30:09",
+   "label": "PASS",
+   "position": "1809840",
+   "half": "1",
+   "confidence": 0.8795037269592285
+  },
+  {
+   "gameTime": "1 - 30:17",
+   "label": "PASS",
+   "position": "1817000",
+   "half": "1",
+   "confidence": 0.8902881741523743
+  },
+  {
+   "gameTime": "1 - 30:20",
+   "label": "PASS",
+   "position": "1820840",
+   "half": "1",
+   "confidence": 0.9033153653144836
+  },
+  {
+   "gameTime": "1 - 30:24",
+   "label": "PASS",
+   "position": "1824280",
+   "half": "1",
+   "confidence": 0.8077908754348755
+  },
+  {
+   "gameTime": "1 - 30:25",
+   "label": "PASS",
+   "position": "1825720",
+   "half": "1",
+   "confidence": 0.8309364318847656
+  },
+  {
+   "gameTime": "1 - 30:27",
+   "label": "PASS",
+   "position": "1827320",
+   "half": "1",
+   "confidence": 0.7769039869308472
+  },
+  {
+   "gameTime": "1 - 30:30",
+   "label": "PASS",
+   "position": "1830840",
+   "half": "1",
+   "confidence": 0.9092124700546265
+  },
+  {
+   "gameTime": "1 - 30:33",
+   "label": "PASS",
+   "position": "1833120",
+   "half": "1",
+   "confidence": 0.8210135698318481
+  },
+  {
+   "gameTime": "1 - 30:37",
+   "label": "PASS",
+   "position": "1837320",
+   "half": "1",
+   "confidence": 0.8509503602981567
+  },
+  {
+   "gameTime": "1 - 30:39",
+   "label": "PASS",
+   "position": "1839080",
+   "half": "1",
+   "confidence": 0.7798964381217957
+  },
+  {
+   "gameTime": "1 - 30:40",
+   "label": "PASS",
+   "position": "1840440",
+   "half": "1",
+   "confidence": 0.6997620463371277
+  },
+  {
+   "gameTime": "1 - 30:43",
+   "label": "PASS",
+   "position": "1843600",
+   "half": "1",
+   "confidence": 0.8532372713088989
+  },
+  {
+   "gameTime": "1 - 30:45",
+   "label": "PASS",
+   "position": "1845160",
+   "half": "1",
+   "confidence": 0.8397619128227234
+  },
+  {
+   "gameTime": "1 - 30:55",
+   "label": "PASS",
+   "position": "1855000",
+   "half": "1",
+   "confidence": 0.743850827217102
+  },
+  {
+   "gameTime": "1 - 30:57",
+   "label": "PASS",
+   "position": "1857600",
+   "half": "1",
+   "confidence": 0.8386212587356567
+  },
+  {
+   "gameTime": "1 - 30:59",
+   "label": "PASS",
+   "position": "1859040",
+   "half": "1",
+   "confidence": 0.8382952809333801
+  },
+  {
+   "gameTime": "1 - 31:00",
+   "label": "PASS",
+   "position": "1860600",
+   "half": "1",
+   "confidence": 0.8179752230644226
+  },
+  {
+   "gameTime": "1 - 31:02",
+   "label": "PASS",
+   "position": "1862400",
+   "half": "1",
+   "confidence": 0.8479769825935364
+  },
+  {
+   "gameTime": "1 - 31:03",
+   "label": "PASS",
+   "position": "1863960",
+   "half": "1",
+   "confidence": 0.869635283946991
+  },
+  {
+   "gameTime": "1 - 31:06",
+   "label": "PASS",
+   "position": "1866960",
+   "half": "1",
+   "confidence": 0.9018699526786804
+  },
+  {
+   "gameTime": "1 - 31:09",
+   "label": "PASS",
+   "position": "1869160",
+   "half": "1",
+   "confidence": 0.5747829675674438
+  },
+  {
+   "gameTime": "1 - 31:11",
+   "label": "PASS",
+   "position": "1871480",
+   "half": "1",
+   "confidence": 0.8575267791748047
+  },
+  {
+   "gameTime": "1 - 31:15",
+   "label": "PASS",
+   "position": "1875080",
+   "half": "1",
+   "confidence": 0.8664320707321167
+  },
+  {
+   "gameTime": "1 - 31:19",
+   "label": "PASS",
+   "position": "1879160",
+   "half": "1",
+   "confidence": 0.7975794672966003
+  },
+  {
+   "gameTime": "1 - 31:21",
+   "label": "PASS",
+   "position": "1881240",
+   "half": "1",
+   "confidence": 0.884570300579071
+  },
+  {
+   "gameTime": "1 - 31:23",
+   "label": "PASS",
+   "position": "1883120",
+   "half": "1",
+   "confidence": 0.6960197687149048
+  },
+  {
+   "gameTime": "1 - 31:25",
+   "label": "PASS",
+   "position": "1885160",
+   "half": "1",
+   "confidence": 0.8623993992805481
+  },
+  {
+   "gameTime": "1 - 31:27",
+   "label": "PASS",
+   "position": "1887200",
+   "half": "1",
+   "confidence": 0.8304756283760071
+  },
+  {
+   "gameTime": "1 - 31:29",
+   "label": "PASS",
+   "position": "1889320",
+   "half": "1",
+   "confidence": 0.9035595059394836
+  },
+  {
+   "gameTime": "1 - 31:30",
+   "label": "PASS",
+   "position": "1890440",
+   "half": "1",
+   "confidence": 0.8448415994644165
+  },
+  {
+   "gameTime": "1 - 31:32",
+   "label": "PASS",
+   "position": "1892560",
+   "half": "1",
+   "confidence": 0.8757228851318359
+  },
+  {
+   "gameTime": "1 - 31:35",
+   "label": "PASS",
+   "position": "1895680",
+   "half": "1",
+   "confidence": 0.8239466547966003
+  },
+  {
+   "gameTime": "1 - 31:38",
+   "label": "PASS",
+   "position": "1898600",
+   "half": "1",
+   "confidence": 0.899243950843811
+  },
+  {
+   "gameTime": "1 - 31:42",
+   "label": "PASS",
+   "position": "1902760",
+   "half": "1",
+   "confidence": 0.904730498790741
+  },
+  {
+   "gameTime": "1 - 31:45",
+   "label": "PASS",
+   "position": "1905240",
+   "half": "1",
+   "confidence": 0.8949325680732727
+  },
+  {
+   "gameTime": "1 - 31:47",
+   "label": "PASS",
+   "position": "1907800",
+   "half": "1",
+   "confidence": 0.8865801095962524
+  },
+  {
+   "gameTime": "1 - 31:48",
+   "label": "PASS",
+   "position": "1908840",
+   "half": "1",
+   "confidence": 0.8590272665023804
+  },
+  {
+   "gameTime": "1 - 31:52",
+   "label": "PASS",
+   "position": "1912040",
+   "half": "1",
+   "confidence": 0.9057244062423706
+  },
+  {
+   "gameTime": "1 - 31:54",
+   "label": "PASS",
+   "position": "1914640",
+   "half": "1",
+   "confidence": 0.9042209386825562
+  },
+  {
+   "gameTime": "1 - 31:57",
+   "label": "PASS",
+   "position": "1917000",
+   "half": "1",
+   "confidence": 0.798021674156189
+  },
+  {
+   "gameTime": "1 - 32:00",
+   "label": "PASS",
+   "position": "1920800",
+   "half": "1",
+   "confidence": 0.4307786524295807
+  },
+  {
+   "gameTime": "1 - 32:16",
+   "label": "PASS",
+   "position": "1936280",
+   "half": "1",
+   "confidence": 0.9134436845779419
+  },
+  {
+   "gameTime": "1 - 32:18",
+   "label": "PASS",
+   "position": "1938960",
+   "half": "1",
+   "confidence": 0.8824518322944641
+  },
+  {
+   "gameTime": "1 - 32:52",
+   "label": "PASS",
+   "position": "1972000",
+   "half": "1",
+   "confidence": 0.44272834062576294
+  },
+  {
+   "gameTime": "1 - 32:56",
+   "label": "PASS",
+   "position": "1976200",
+   "half": "1",
+   "confidence": 0.905070424079895
+  },
+  {
+   "gameTime": "1 - 33:00",
+   "label": "PASS",
+   "position": "1980080",
+   "half": "1",
+   "confidence": 0.8785327076911926
+  },
+  {
+   "gameTime": "1 - 33:02",
+   "label": "PASS",
+   "position": "1982680",
+   "half": "1",
+   "confidence": 0.6313797235488892
+  },
+  {
+   "gameTime": "1 - 33:11",
+   "label": "PASS",
+   "position": "1991640",
+   "half": "1",
+   "confidence": 0.6547546982765198
+  },
+  {
+   "gameTime": "1 - 33:12",
+   "label": "PASS",
+   "position": "1992440",
+   "half": "1",
+   "confidence": 0.5190232992172241
+  },
+  {
+   "gameTime": "1 - 33:16",
+   "label": "PASS",
+   "position": "1996320",
+   "half": "1",
+   "confidence": 0.8521491289138794
+  },
+  {
+   "gameTime": "1 - 33:35",
+   "label": "PASS",
+   "position": "2015720",
+   "half": "1",
+   "confidence": 0.8104074597358704
+  },
+  {
+   "gameTime": "1 - 33:36",
+   "label": "PASS",
+   "position": "2016640",
+   "half": "1",
+   "confidence": 0.49983900785446167
+  },
+  {
+   "gameTime": "1 - 33:38",
+   "label": "PASS",
+   "position": "2018080",
+   "half": "1",
+   "confidence": 0.5345125198364258
+  },
+  {
+   "gameTime": "1 - 33:41",
+   "label": "PASS",
+   "position": "2021760",
+   "half": "1",
+   "confidence": 0.8901684880256653
+  },
+  {
+   "gameTime": "1 - 33:44",
+   "label": "PASS",
+   "position": "2024960",
+   "half": "1",
+   "confidence": 0.9092839360237122
+  },
+  {
+   "gameTime": "1 - 33:53",
+   "label": "PASS",
+   "position": "2033600",
+   "half": "1",
+   "confidence": 0.7634378671646118
+  },
+  {
+   "gameTime": "1 - 33:55",
+   "label": "PASS",
+   "position": "2035480",
+   "half": "1",
+   "confidence": 0.8786482810974121
+  },
+  {
+   "gameTime": "1 - 33:57",
+   "label": "PASS",
+   "position": "2037640",
+   "half": "1",
+   "confidence": 0.6086223125457764
+  },
+  {
+   "gameTime": "1 - 34:05",
+   "label": "PASS",
+   "position": "2045440",
+   "half": "1",
+   "confidence": 0.8858551979064941
+  },
+  {
+   "gameTime": "1 - 34:07",
+   "label": "PASS",
+   "position": "2047160",
+   "half": "1",
+   "confidence": 0.8998273015022278
+  },
+  {
+   "gameTime": "1 - 34:09",
+   "label": "PASS",
+   "position": "2049040",
+   "half": "1",
+   "confidence": 0.8804430961608887
+  },
+  {
+   "gameTime": "1 - 34:15",
+   "label": "PASS",
+   "position": "2055440",
+   "half": "1",
+   "confidence": 0.8945639729499817
+  },
+  {
+   "gameTime": "1 - 34:17",
+   "label": "PASS",
+   "position": "2057160",
+   "half": "1",
+   "confidence": 0.8229732513427734
+  },
+  {
+   "gameTime": "1 - 34:18",
+   "label": "PASS",
+   "position": "2058480",
+   "half": "1",
+   "confidence": 0.5257370471954346
+  },
+  {
+   "gameTime": "1 - 34:20",
+   "label": "PASS",
+   "position": "2060440",
+   "half": "1",
+   "confidence": 0.8795717358589172
+  },
+  {
+   "gameTime": "1 - 34:28",
+   "label": "PASS",
+   "position": "2068640",
+   "half": "1",
+   "confidence": 0.8364173173904419
+  },
+  {
+   "gameTime": "1 - 34:31",
+   "label": "PASS",
+   "position": "2071960",
+   "half": "1",
+   "confidence": 0.8900586366653442
+  },
+  {
+   "gameTime": "1 - 34:34",
+   "label": "PASS",
+   "position": "2074400",
+   "half": "1",
+   "confidence": 0.6764710545539856
+  },
+  {
+   "gameTime": "1 - 34:57",
+   "label": "PASS",
+   "position": "2097120",
+   "half": "1",
+   "confidence": 0.5615097284317017
+  },
+  {
+   "gameTime": "1 - 35:00",
+   "label": "PASS",
+   "position": "2100200",
+   "half": "1",
+   "confidence": 0.9122025370597839
+  },
+  {
+   "gameTime": "1 - 35:03",
+   "label": "PASS",
+   "position": "2103520",
+   "half": "1",
+   "confidence": 0.8940027356147766
+  },
+  {
+   "gameTime": "1 - 35:11",
+   "label": "PASS",
+   "position": "2111120",
+   "half": "1",
+   "confidence": 0.8799117803573608
+  },
+  {
+   "gameTime": "1 - 35:15",
+   "label": "PASS",
+   "position": "2115240",
+   "half": "1",
+   "confidence": 0.8966094851493835
+  },
+  {
+   "gameTime": "1 - 35:17",
+   "label": "PASS",
+   "position": "2117440",
+   "half": "1",
+   "confidence": 0.8584597706794739
+  },
+  {
+   "gameTime": "1 - 35:34",
+   "label": "PASS",
+   "position": "2134560",
+   "half": "1",
+   "confidence": 0.8631998896598816
+  },
+  {
+   "gameTime": "1 - 36:08",
+   "label": "PASS",
+   "position": "2168160",
+   "half": "1",
+   "confidence": 0.5073432326316833
+  },
+  {
+   "gameTime": "1 - 37:03",
+   "label": "PASS",
+   "position": "2223280",
+   "half": "1",
+   "confidence": 0.7259112596511841
+  },
+  {
+   "gameTime": "1 - 37:15",
+   "label": "PASS",
+   "position": "2235720",
+   "half": "1",
+   "confidence": 0.9224653244018555
+  },
+  {
+   "gameTime": "1 - 37:18",
+   "label": "PASS",
+   "position": "2238680",
+   "half": "1",
+   "confidence": 0.5232772827148438
+  },
+  {
+   "gameTime": "1 - 37:21",
+   "label": "PASS",
+   "position": "2241680",
+   "half": "1",
+   "confidence": 0.904488742351532
+  },
+  {
+   "gameTime": "1 - 37:24",
+   "label": "PASS",
+   "position": "2244640",
+   "half": "1",
+   "confidence": 0.8932751417160034
+  },
+  {
+   "gameTime": "1 - 37:26",
+   "label": "PASS",
+   "position": "2246520",
+   "half": "1",
+   "confidence": 0.8912872076034546
+  },
+  {
+   "gameTime": "1 - 37:27",
+   "label": "PASS",
+   "position": "2247760",
+   "half": "1",
+   "confidence": 0.7886486053466797
+  },
+  {
+   "gameTime": "1 - 37:31",
+   "label": "PASS",
+   "position": "2251400",
+   "half": "1",
+   "confidence": 0.8843072652816772
+  },
+  {
+   "gameTime": "1 - 37:33",
+   "label": "PASS",
+   "position": "2253240",
+   "half": "1",
+   "confidence": 0.46138229966163635
+  },
+  {
+   "gameTime": "1 - 37:37",
+   "label": "PASS",
+   "position": "2257640",
+   "half": "1",
+   "confidence": 0.8878006935119629
+  },
+  {
+   "gameTime": "1 - 40:06",
+   "label": "PASS",
+   "position": "2406960",
+   "half": "1",
+   "confidence": 0.4249047338962555
+  },
+  {
+   "gameTime": "1 - 40:10",
+   "label": "PASS",
+   "position": "2410000",
+   "half": "1",
+   "confidence": 0.6974290013313293
+  },
+  {
+   "gameTime": "1 - 40:36",
+   "label": "PASS",
+   "position": "2436000",
+   "half": "1",
+   "confidence": 0.7495212554931641
+  },
+  {
+   "gameTime": "1 - 40:38",
+   "label": "PASS",
+   "position": "2438600",
+   "half": "1",
+   "confidence": 0.9062302708625793
+  },
+  {
+   "gameTime": "1 - 40:41",
+   "label": "PASS",
+   "position": "2441200",
+   "half": "1",
+   "confidence": 0.6795293688774109
+  },
+  {
+   "gameTime": "1 - 40:43",
+   "label": "PASS",
+   "position": "2443120",
+   "half": "1",
+   "confidence": 0.7673076391220093
+  },
+  {
+   "gameTime": "1 - 40:45",
+   "label": "PASS",
+   "position": "2445760",
+   "half": "1",
+   "confidence": 0.8551430702209473
+  },
+  {
+   "gameTime": "1 - 40:49",
+   "label": "PASS",
+   "position": "2449000",
+   "half": "1",
+   "confidence": 0.6594047546386719
+  },
+  {
+   "gameTime": "1 - 40:53",
+   "label": "PASS",
+   "position": "2453640",
+   "half": "1",
+   "confidence": 0.6203922033309937
+  },
+  {
+   "gameTime": "1 - 40:59",
+   "label": "PASS",
+   "position": "2459080",
+   "half": "1",
+   "confidence": 0.7873613238334656
+  },
+  {
+   "gameTime": "1 - 41:04",
+   "label": "PASS",
+   "position": "2464960",
+   "half": "1",
+   "confidence": 0.6408429145812988
+  },
+  {
+   "gameTime": "1 - 41:07",
+   "label": "PASS",
+   "position": "2467880",
+   "half": "1",
+   "confidence": 0.5464284420013428
+  },
+  {
+   "gameTime": "1 - 41:11",
+   "label": "PASS",
+   "position": "2471720",
+   "half": "1",
+   "confidence": 0.5234048366546631
+  },
+  {
+   "gameTime": "1 - 41:22",
+   "label": "PASS",
+   "position": "2482640",
+   "half": "1",
+   "confidence": 0.900499165058136
+  },
+  {
+   "gameTime": "1 - 41:26",
+   "label": "PASS",
+   "position": "2486640",
+   "half": "1",
+   "confidence": 0.8824443817138672
+  },
+  {
+   "gameTime": "1 - 41:29",
+   "label": "PASS",
+   "position": "2489440",
+   "half": "1",
+   "confidence": 0.7453293800354004
+  },
+  {
+   "gameTime": "1 - 41:33",
+   "label": "PASS",
+   "position": "2493400",
+   "half": "1",
+   "confidence": 0.7793634533882141
+  },
+  {
+   "gameTime": "1 - 41:36",
+   "label": "PASS",
+   "position": "2496160",
+   "half": "1",
+   "confidence": 0.9082487225532532
+  },
+  {
+   "gameTime": "1 - 41:39",
+   "label": "PASS",
+   "position": "2499640",
+   "half": "1",
+   "confidence": 0.8873614072799683
+  },
+  {
+   "gameTime": "1 - 41:42",
+   "label": "PASS",
+   "position": "2502000",
+   "half": "1",
+   "confidence": 0.7751993536949158
+  },
+  {
+   "gameTime": "1 - 41:46",
+   "label": "PASS",
+   "position": "2506720",
+   "half": "1",
+   "confidence": 0.792851984500885
+  },
+  {
+   "gameTime": "1 - 41:48",
+   "label": "PASS",
+   "position": "2508960",
+   "half": "1",
+   "confidence": 0.7303555607795715
+  },
+  {
+   "gameTime": "1 - 41:50",
+   "label": "PASS",
+   "position": "2510920",
+   "half": "1",
+   "confidence": 0.5493801832199097
+  },
+  {
+   "gameTime": "1 - 41:54",
+   "label": "PASS",
+   "position": "2514280",
+   "half": "1",
+   "confidence": 0.9118520021438599
+  },
+  {
+   "gameTime": "1 - 41:58",
+   "label": "PASS",
+   "position": "2518880",
+   "half": "1",
+   "confidence": 0.7918020486831665
+  },
+  {
+   "gameTime": "1 - 42:01",
+   "label": "PASS",
+   "position": "2521520",
+   "half": "1",
+   "confidence": 0.45090818405151367
+  },
+  {
+   "gameTime": "1 - 42:07",
+   "label": "PASS",
+   "position": "2527480",
+   "half": "1",
+   "confidence": 0.8503328561782837
+  },
+  {
+   "gameTime": "1 - 42:09",
+   "label": "PASS",
+   "position": "2529520",
+   "half": "1",
+   "confidence": 0.9200016260147095
+  },
+  {
+   "gameTime": "1 - 42:12",
+   "label": "PASS",
+   "position": "2532160",
+   "half": "1",
+   "confidence": 0.8648388981819153
+  },
+  {
+   "gameTime": "1 - 42:17",
+   "label": "PASS",
+   "position": "2537920",
+   "half": "1",
+   "confidence": 0.8889473676681519
+  },
+  {
+   "gameTime": "1 - 42:20",
+   "label": "PASS",
+   "position": "2540560",
+   "half": "1",
+   "confidence": 0.8981937170028687
+  },
+  {
+   "gameTime": "1 - 42:22",
+   "label": "PASS",
+   "position": "2542560",
+   "half": "1",
+   "confidence": 0.926288902759552
+  },
+  {
+   "gameTime": "1 - 42:28",
+   "label": "PASS",
+   "position": "2548000",
+   "half": "1",
+   "confidence": 0.6133561134338379
+  },
+  {
+   "gameTime": "1 - 42:30",
+   "label": "PASS",
+   "position": "2550280",
+   "half": "1",
+   "confidence": 0.8660815358161926
+  },
+  {
+   "gameTime": "1 - 42:31",
+   "label": "PASS",
+   "position": "2551480",
+   "half": "1",
+   "confidence": 0.912544846534729
+  },
+  {
+   "gameTime": "1 - 42:33",
+   "label": "PASS",
+   "position": "2553640",
+   "half": "1",
+   "confidence": 0.8317333459854126
+  },
+  {
+   "gameTime": "1 - 42:35",
+   "label": "PASS",
+   "position": "2555120",
+   "half": "1",
+   "confidence": 0.8143991231918335
+  },
+  {
+   "gameTime": "1 - 42:37",
+   "label": "PASS",
+   "position": "2557640",
+   "half": "1",
+   "confidence": 0.887657642364502
+  },
+  {
+   "gameTime": "1 - 42:47",
+   "label": "PASS",
+   "position": "2567040",
+   "half": "1",
+   "confidence": 0.7853942513465881
+  },
+  {
+   "gameTime": "1 - 42:52",
+   "label": "PASS",
+   "position": "2572920",
+   "half": "1",
+   "confidence": 0.8935881853103638
+  },
+  {
+   "gameTime": "1 - 42:56",
+   "label": "PASS",
+   "position": "2576840",
+   "half": "1",
+   "confidence": 0.8328210115432739
+  },
+  {
+   "gameTime": "1 - 43:01",
+   "label": "PASS",
+   "position": "2581040",
+   "half": "1",
+   "confidence": 0.8749675750732422
+  },
+  {
+   "gameTime": "1 - 43:05",
+   "label": "PASS",
+   "position": "2585280",
+   "half": "1",
+   "confidence": 0.9083689451217651
+  },
+  {
+   "gameTime": "1 - 43:10",
+   "label": "PASS",
+   "position": "2590160",
+   "half": "1",
+   "confidence": 0.7388063669204712
+  },
+  {
+   "gameTime": "1 - 43:12",
+   "label": "PASS",
+   "position": "2592160",
+   "half": "1",
+   "confidence": 0.7129954099655151
+  },
+  {
+   "gameTime": "1 - 43:13",
+   "label": "SHOT",
+   "position": "2593760",
+   "half": "1",
+   "confidence": 0.8758329153060913
+  },
+  {
+   "gameTime": "1 - 44:42",
+   "label": "PASS",
+   "position": "2682640",
+   "half": "1",
+   "confidence": 0.5852850079536438
+  },
+  {
+   "gameTime": "1 - 44:45",
+   "label": "PASS",
+   "position": "2685320",
+   "half": "1",
+   "confidence": 0.9157288670539856
+  },
+  {
+   "gameTime": "1 - 44:48",
+   "label": "PASS",
+   "position": "2688440",
+   "half": "1",
+   "confidence": 0.8925236463546753
+  },
+  {
+   "gameTime": "1 - 44:52",
+   "label": "PASS",
+   "position": "2692400",
+   "half": "1",
+   "confidence": 0.8976529836654663
+  },
+  {
+   "gameTime": "1 - 44:54",
+   "label": "PASS",
+   "position": "2694880",
+   "half": "1",
+   "confidence": 0.9079574346542358
+  },
+  {
+   "gameTime": "1 - 44:56",
+   "label": "PASS",
+   "position": "2696400",
+   "half": "1",
+   "confidence": 0.885332465171814
+  },
+  {
+   "gameTime": "1 - 44:58",
+   "label": "PASS",
+   "position": "2698880",
+   "half": "1",
+   "confidence": 0.8941429853439331
+  },
+  {
+   "gameTime": "1 - 45:01",
+   "label": "PASS",
+   "position": "2701440",
+   "half": "1",
+   "confidence": 0.8541656732559204
+  },
+  {
+   "gameTime": "1 - 45:03",
+   "label": "PASS",
+   "position": "2703600",
+   "half": "1",
+   "confidence": 0.8845887184143066
+  },
+  {
+   "gameTime": "1 - 45:04",
+   "label": "PASS",
+   "position": "2704520",
+   "half": "1",
+   "confidence": 0.8873007893562317
+  },
+  {
+   "gameTime": "1 - 45:22",
+   "label": "PASS",
+   "position": "2722560",
+   "half": "1",
+   "confidence": 0.7746909856796265
+  },
+  {
+   "gameTime": "1 - 46:24",
+   "label": "PASS",
+   "position": "2784960",
+   "half": "1",
+   "confidence": 0.752666711807251
+  },
+  {
+   "gameTime": "1 - 46:49",
+   "label": "PASS",
+   "position": "2809240",
+   "half": "1",
+   "confidence": 0.8880869150161743
+  },
+  {
+   "gameTime": "1 - 46:52",
+   "label": "PASS",
+   "position": "2812240",
+   "half": "1",
+   "confidence": 0.8973445892333984
+  },
+  {
+   "gameTime": "1 - 46:54",
+   "label": "PASS",
+   "position": "2814640",
+   "half": "1",
+   "confidence": 0.9118978381156921
+  },
+  {
+   "gameTime": "1 - 47:00",
+   "label": "PASS",
+   "position": "2820240",
+   "half": "1",
+   "confidence": 0.44275933504104614
+  },
+  {
+   "gameTime": "1 - 47:02",
+   "label": "PASS",
+   "position": "2822640",
+   "half": "1",
+   "confidence": 0.49852436780929565
+  },
+  {
+   "gameTime": "1 - 47:59",
+   "label": "PASS",
+   "position": "2879640",
+   "half": "1",
+   "confidence": 0.7364321947097778
+  },
+  {
+   "gameTime": "1 - 48:20",
+   "label": "PASS",
+   "position": "2900080",
+   "half": "1",
+   "confidence": 0.5386701822280884
+  },
+  {
+   "gameTime": "1 - 48:26",
+   "label": "PASS",
+   "position": "2906920",
+   "half": "1",
+   "confidence": 0.8758742213249207
+  },
+  {
+   "gameTime": "1 - 48:31",
+   "label": "PASS",
+   "position": "2911160",
+   "half": "1",
+   "confidence": 0.7948627471923828
+  },
+  {
+   "gameTime": "1 - 49:19",
+   "label": "PASS",
+   "position": "2959840",
+   "half": "1",
+   "confidence": 0.8732225298881531
+  },
+  {
+   "gameTime": "1 - 49:28",
+   "label": "PASS",
+   "position": "2968080",
+   "half": "1",
+   "confidence": 0.8246421813964844
+  },
+  {
+   "gameTime": "1 - 49:30",
+   "label": "PASS",
+   "position": "2970760",
+   "half": "1",
+   "confidence": 0.8873046040534973
+  },
+  {
+   "gameTime": "1 - 49:33",
+   "label": "PASS",
+   "position": "2973520",
+   "half": "1",
+   "confidence": 0.9260801076889038
+  },
+  {
+   "gameTime": "1 - 49:35",
+   "label": "PASS",
+   "position": "2975960",
+   "half": "1",
+   "confidence": 0.8591705560684204
+  },
+  {
+   "gameTime": "1 - 49:38",
+   "label": "PASS",
+   "position": "2978560",
+   "half": "1",
+   "confidence": 0.7444078326225281
+  },
+  {
+   "gameTime": "1 - 49:44",
+   "label": "PASS",
+   "position": "2984320",
+   "half": "1",
+   "confidence": 0.4721025824546814
+  },
+  {
+   "gameTime": "1 - 49:48",
+   "label": "PASS",
+   "position": "2988480",
+   "half": "1",
+   "confidence": 0.6237174272537231
+  },
+  {
+   "gameTime": "1 - 50:08",
+   "label": "PASS",
+   "position": "3008040",
+   "half": "1",
+   "confidence": 0.8805997967720032
+  },
+  {
+   "gameTime": "1 - 50:10",
+   "label": "PASS",
+   "position": "3010320",
+   "half": "1",
+   "confidence": 0.8886421322822571
+  },
+  {
+   "gameTime": "1 - 50:14",
+   "label": "PASS",
+   "position": "3014800",
+   "half": "1",
+   "confidence": 0.8338584899902344
+  },
+  {
+   "gameTime": "1 - 50:17",
+   "label": "PASS",
+   "position": "3017120",
+   "half": "1",
+   "confidence": 0.879630446434021
+  },
+  {
+   "gameTime": "1 - 50:20",
+   "label": "PASS",
+   "position": "3020560",
+   "half": "1",
+   "confidence": 0.8599603772163391
+  },
+  {
+   "gameTime": "1 - 50:21",
+   "label": "PASS",
+   "position": "3021920",
+   "half": "1",
+   "confidence": 0.8803791999816895
+  },
+  {
+   "gameTime": "1 - 50:24",
+   "label": "PASS",
+   "position": "3024560",
+   "half": "1",
+   "confidence": 0.8678297996520996
+  },
+  {
+   "gameTime": "1 - 50:25",
+   "label": "PASS",
+   "position": "3025760",
+   "half": "1",
+   "confidence": 0.745949387550354
+  },
+  {
+   "gameTime": "1 - 50:28",
+   "label": "PASS",
+   "position": "3028680",
+   "half": "1",
+   "confidence": 0.8744910359382629
+  },
+  {
+   "gameTime": "1 - 50:30",
+   "label": "PASS",
+   "position": "3030920",
+   "half": "1",
+   "confidence": 0.853212833404541
+  },
+  {
+   "gameTime": "1 - 50:33",
+   "label": "PASS",
+   "position": "3033800",
+   "half": "1",
+   "confidence": 0.89398193359375
+  },
+  {
+   "gameTime": "1 - 50:37",
+   "label": "PASS",
+   "position": "3037640",
+   "half": "1",
+   "confidence": 0.8396705389022827
+  },
+  {
+   "gameTime": "1 - 50:39",
+   "label": "PASS",
+   "position": "3039240",
+   "half": "1",
+   "confidence": 0.9142829775810242
+  },
+  {
+   "gameTime": "1 - 50:42",
+   "label": "PASS",
+   "position": "3042160",
+   "half": "1",
+   "confidence": 0.8696432113647461
+  },
+  {
+   "gameTime": "1 - 50:45",
+   "label": "PASS",
+   "position": "3045000",
+   "half": "1",
+   "confidence": 0.806128978729248
+  },
+  {
+   "gameTime": "1 - 50:53",
+   "label": "PASS",
+   "position": "3053360",
+   "half": "1",
+   "confidence": 0.9079409837722778
+  },
+  {
+   "gameTime": "1 - 50:54",
+   "label": "PASS",
+   "position": "3054640",
+   "half": "1",
+   "confidence": 0.5741163492202759
+  },
+  {
+   "gameTime": "1 - 51:11",
+   "label": "PASS",
+   "position": "3071640",
+   "half": "1",
+   "confidence": 0.521721601486206
+  },
+  {
+   "gameTime": "1 - 51:13",
+   "label": "PASS",
+   "position": "3073000",
+   "half": "1",
+   "confidence": 0.8228425979614258
+  },
+  {
+   "gameTime": "1 - 51:15",
+   "label": "PASS",
+   "position": "3075360",
+   "half": "1",
+   "confidence": 0.8953347206115723
+  },
+  {
+   "gameTime": "1 - 51:19",
+   "label": "PASS",
+   "position": "3079800",
+   "half": "1",
+   "confidence": 0.77665776014328
+  },
+  {
+   "gameTime": "1 - 51:28",
+   "label": "PASS",
+   "position": "3088080",
+   "half": "1",
+   "confidence": 0.8981919288635254
+  },
+  {
+   "gameTime": "1 - 51:31",
+   "label": "PASS",
+   "position": "3091080",
+   "half": "1",
+   "confidence": 0.6352800726890564
+  },
+  {
+   "gameTime": "1 - 51:35",
+   "label": "PASS",
+   "position": "3095400",
+   "half": "1",
+   "confidence": 0.8927384614944458
+  },
+  {
+   "gameTime": "1 - 51:39",
+   "label": "PASS",
+   "position": "3099280",
+   "half": "1",
+   "confidence": 0.9036282300949097
+  },
+  {
+   "gameTime": "1 - 51:41",
+   "label": "PASS",
+   "position": "3101760",
+   "half": "1",
+   "confidence": 0.8159574270248413
+  },
+  {
+   "gameTime": "1 - 51:43",
+   "label": "PASS",
+   "position": "3103760",
+   "half": "1",
+   "confidence": 0.9086028933525085
+  },
+  {
+   "gameTime": "1 - 51:45",
+   "label": "PASS",
+   "position": "3105960",
+   "half": "1",
+   "confidence": 0.8913275599479675
+  },
+  {
+   "gameTime": "1 - 51:48",
+   "label": "PASS",
+   "position": "3108280",
+   "half": "1",
+   "confidence": 0.8868261575698853
+  },
+  {
+   "gameTime": "1 - 51:55",
+   "label": "PASS",
+   "position": "3115760",
+   "half": "1",
+   "confidence": 0.8206097483634949
+  },
+  {
+   "gameTime": "1 - 52:47",
+   "label": "PASS",
+   "position": "3167040",
+   "half": "1",
+   "confidence": 0.5163537263870239
+  },
+  {
+   "gameTime": "1 - 52:49",
+   "label": "PASS",
+   "position": "3169800",
+   "half": "1",
+   "confidence": 0.8992525339126587
+  },
+  {
+   "gameTime": "1 - 52:50",
+   "label": "PASS",
+   "position": "3170680",
+   "half": "1",
+   "confidence": 0.9285311698913574
+  },
+  {
+   "gameTime": "1 - 52:53",
+   "label": "PASS",
+   "position": "3173480",
+   "half": "1",
+   "confidence": 0.7333985567092896
+  },
+  {
+   "gameTime": "1 - 53:19",
+   "label": "PASS",
+   "position": "3199000",
+   "half": "1",
+   "confidence": 0.5898258090019226
+  },
+  {
+   "gameTime": "1 - 53:22",
+   "label": "PASS",
+   "position": "3202800",
+   "half": "1",
+   "confidence": 0.5836476683616638
+  },
+  {
+   "gameTime": "1 - 53:24",
+   "label": "PASS",
+   "position": "3204000",
+   "half": "1",
+   "confidence": 0.8842265009880066
+  },
+  {
+   "gameTime": "1 - 53:28",
+   "label": "PASS",
+   "position": "3208160",
+   "half": "1",
+   "confidence": 0.7822033166885376
+  },
+  {
+   "gameTime": "1 - 53:30",
+   "label": "PASS",
+   "position": "3210160",
+   "half": "1",
+   "confidence": 0.49744755029678345
+  },
+  {
+   "gameTime": "1 - 53:34",
+   "label": "PASS",
+   "position": "3214520",
+   "half": "1",
+   "confidence": 0.883928656578064
+  },
+  {
+   "gameTime": "1 - 53:36",
+   "label": "PASS",
+   "position": "3216960",
+   "half": "1",
+   "confidence": 0.7622715830802917
+  },
+  {
+   "gameTime": "1 - 53:41",
+   "label": "PASS",
+   "position": "3221640",
+   "half": "1",
+   "confidence": 0.834754467010498
+  },
+  {
+   "gameTime": "1 - 53:44",
+   "label": "PASS",
+   "position": "3224080",
+   "half": "1",
+   "confidence": 0.8483709096908569
+  },
+  {
+   "gameTime": "1 - 53:47",
+   "label": "PASS",
+   "position": "3227720",
+   "half": "1",
+   "confidence": 0.8320773839950562
+  },
+  {
+   "gameTime": "1 - 53:49",
+   "label": "PASS",
+   "position": "3229640",
+   "half": "1",
+   "confidence": 0.7424025535583496
+  },
+  {
+   "gameTime": "1 - 54:03",
+   "label": "PASS",
+   "position": "3243160",
+   "half": "1",
+   "confidence": 0.8829003572463989
+  },
+  {
+   "gameTime": "1 - 54:07",
+   "label": "PASS",
+   "position": "3247000",
+   "half": "1",
+   "confidence": 0.8799040913581848
+  },
+  {
+   "gameTime": "1 - 54:08",
+   "label": "PASS",
+   "position": "3248240",
+   "half": "1",
+   "confidence": 0.7992353439331055
+  },
+  {
+   "gameTime": "1 - 54:10",
+   "label": "PASS",
+   "position": "3250120",
+   "half": "1",
+   "confidence": 0.8621565699577332
+  },
+  {
+   "gameTime": "1 - 54:15",
+   "label": "PASS",
+   "position": "3255320",
+   "half": "1",
+   "confidence": 0.8152530789375305
+  },
+  {
+   "gameTime": "1 - 54:45",
+   "label": "PASS",
+   "position": "3285960",
+   "half": "1",
+   "confidence": 0.7364559173583984
+  },
+  {
+   "gameTime": "1 - 55:04",
+   "label": "PASS",
+   "position": "3304640",
+   "half": "1",
+   "confidence": 0.699595034122467
+  },
+  {
+   "gameTime": "1 - 55:22",
+   "label": "PASS",
+   "position": "3322360",
+   "half": "1",
+   "confidence": 0.784687876701355
+  },
+  {
+   "gameTime": "1 - 55:27",
+   "label": "PASS",
+   "position": "3327000",
+   "half": "1",
+   "confidence": 0.7051725387573242
+  },
+  {
+   "gameTime": "1 - 55:32",
+   "label": "PASS",
+   "position": "3332240",
+   "half": "1",
+   "confidence": 0.5018006563186646
+  },
+  {
+   "gameTime": "1 - 55:33",
+   "label": "PASS",
+   "position": "3333120",
+   "half": "1",
+   "confidence": 0.48292508721351624
+  },
+  {
+   "gameTime": "1 - 55:50",
+   "label": "PASS",
+   "position": "3350760",
+   "half": "1",
+   "confidence": 0.4389556348323822
+  },
+  {
+   "gameTime": "1 - 55:51",
+   "label": "PASS",
+   "position": "3351480",
+   "half": "1",
+   "confidence": 0.7204015851020813
+  },
+  {
+   "gameTime": "1 - 55:54",
+   "label": "PASS",
+   "position": "3354040",
+   "half": "1",
+   "confidence": 0.8003820180892944
+  },
+  {
+   "gameTime": "1 - 55:55",
+   "label": "PASS",
+   "position": "3355680",
+   "half": "1",
+   "confidence": 0.6440931558609009
+  },
+  {
+   "gameTime": "1 - 55:58",
+   "label": "PASS",
+   "position": "3358600",
+   "half": "1",
+   "confidence": 0.9146933555603027
+  },
+  {
+   "gameTime": "1 - 56:03",
+   "label": "PASS",
+   "position": "3363640",
+   "half": "1",
+   "confidence": 0.8863424062728882
+  },
+  {
+   "gameTime": "1 - 56:08",
+   "label": "PASS",
+   "position": "3368600",
+   "half": "1",
+   "confidence": 0.8963093757629395
+  },
+  {
+   "gameTime": "1 - 56:15",
+   "label": "PASS",
+   "position": "3375120",
+   "half": "1",
+   "confidence": 0.6950511336326599
+  },
+  {
+   "gameTime": "1 - 56:40",
+   "label": "PASS",
+   "position": "3400160",
+   "half": "1",
+   "confidence": 0.8644569516181946
+  },
+  {
+   "gameTime": "1 - 56:42",
+   "label": "PASS",
+   "position": "3402000",
+   "half": "1",
+   "confidence": 0.8373956680297852
+  },
+  {
+   "gameTime": "1 - 56:46",
+   "label": "PASS",
+   "position": "3406000",
+   "half": "1",
+   "confidence": 0.8608080744743347
+  },
+  {
+   "gameTime": "1 - 56:47",
+   "label": "PASS",
+   "position": "3407800",
+   "half": "1",
+   "confidence": 0.8515084385871887
+  },
+  {
+   "gameTime": "1 - 56:55",
+   "label": "PASS",
+   "position": "3415600",
+   "half": "1",
+   "confidence": 0.6907113194465637
+  },
+  {
+   "gameTime": "1 - 57:02",
+   "label": "PASS",
+   "position": "3422320",
+   "half": "1",
+   "confidence": 0.83814537525177
+  },
+  {
+   "gameTime": "1 - 57:08",
+   "label": "PASS",
+   "position": "3428040",
+   "half": "1",
+   "confidence": 0.7982512712478638
+  },
+  {
+   "gameTime": "1 - 57:12",
+   "label": "PASS",
+   "position": "3432000",
+   "half": "1",
+   "confidence": 0.8028721809387207
+  },
+  {
+   "gameTime": "1 - 57:13",
+   "label": "PASS",
+   "position": "3433880",
+   "half": "1",
+   "confidence": 0.8203393816947937
+  },
+  {
+   "gameTime": "1 - 57:16",
+   "label": "PASS",
+   "position": "3436640",
+   "half": "1",
+   "confidence": 0.7983536124229431
+  },
+  {
+   "gameTime": "1 - 57:19",
+   "label": "PASS",
+   "position": "3439640",
+   "half": "1",
+   "confidence": 0.8558780550956726
+  },
+  {
+   "gameTime": "1 - 57:23",
+   "label": "PASS",
+   "position": "3443240",
+   "half": "1",
+   "confidence": 0.9002348184585571
+  },
+  {
+   "gameTime": "1 - 57:32",
+   "label": "PASS",
+   "position": "3452200",
+   "half": "1",
+   "confidence": 0.43992263078689575
+  },
+  {
+   "gameTime": "1 - 57:34",
+   "label": "PASS",
+   "position": "3454640",
+   "half": "1",
+   "confidence": 0.8901944160461426
+  },
+  {
+   "gameTime": "1 - 58:19",
+   "label": "PASS",
+   "position": "3499920",
+   "half": "1",
+   "confidence": 0.7941282987594604
+  },
+  {
+   "gameTime": "1 - 58:22",
+   "label": "PASS",
+   "position": "3502160",
+   "half": "1",
+   "confidence": 0.7709463834762573
+  },
+  {
+   "gameTime": "1 - 58:26",
+   "label": "PASS",
+   "position": "3506400",
+   "half": "1",
+   "confidence": 0.8942450284957886
+  },
+  {
+   "gameTime": "1 - 58:28",
+   "label": "PASS",
+   "position": "3508800",
+   "half": "1",
+   "confidence": 0.8923707008361816
+  },
+  {
+   "gameTime": "1 - 58:32",
+   "label": "PASS",
+   "position": "3512080",
+   "half": "1",
+   "confidence": 0.7850909233093262
+  },
+  {
+   "gameTime": "1 - 58:34",
+   "label": "PASS",
+   "position": "3514800",
+   "half": "1",
+   "confidence": 0.6444786787033081
+  },
+  {
+   "gameTime": "1 - 58:38",
+   "label": "PASS",
+   "position": "3518880",
+   "half": "1",
+   "confidence": 0.5031909346580505
+  },
+  {
+   "gameTime": "1 - 58:42",
+   "label": "PASS",
+   "position": "3522000",
+   "half": "1",
+   "confidence": 0.8617883920669556
+  },
+  {
+   "gameTime": "1 - 58:50",
+   "label": "PASS",
+   "position": "3530640",
+   "half": "1",
+   "confidence": 0.7893161773681641
+  },
+  {
+   "gameTime": "1 - 58:51",
+   "label": "PASS",
+   "position": "3531640",
+   "half": "1",
+   "confidence": 0.5184746384620667
+  },
+  {
+   "gameTime": "1 - 58:57",
+   "label": "PASS",
+   "position": "3537160",
+   "half": "1",
+   "confidence": 0.8294493556022644
+  },
+  {
+   "gameTime": "1 - 58:58",
+   "label": "PASS",
+   "position": "3538000",
+   "half": "1",
+   "confidence": 0.9193772077560425
+  },
+  {
+   "gameTime": "1 - 58:59",
+   "label": "PASS",
+   "position": "3539560",
+   "half": "1",
+   "confidence": 0.8113614320755005
+  },
+  {
+   "gameTime": "1 - 59:02",
+   "label": "PASS",
+   "position": "3542800",
+   "half": "1",
+   "confidence": 0.828815758228302
+  },
+  {
+   "gameTime": "1 - 59:05",
+   "label": "PASS",
+   "position": "3545960",
+   "half": "1",
+   "confidence": 0.8850903511047363
+  },
+  {
+   "gameTime": "1 - 59:12",
+   "label": "PASS",
+   "position": "3552200",
+   "half": "1",
+   "confidence": 0.8592395782470703
+  },
+  {
+   "gameTime": "1 - 59:15",
+   "label": "PASS",
+   "position": "3555320",
+   "half": "1",
+   "confidence": 0.8942187428474426
+  },
+  {
+   "gameTime": "1 - 59:17",
+   "label": "PASS",
+   "position": "3557000",
+   "half": "1",
+   "confidence": 0.8811308741569519
+  },
+  {
+   "gameTime": "1 - 59:21",
+   "label": "PASS",
+   "position": "3561320",
+   "half": "1",
+   "confidence": 0.867501437664032
+  },
+  {
+   "gameTime": "1 - 59:23",
+   "label": "PASS",
+   "position": "3563560",
+   "half": "1",
+   "confidence": 0.8564087152481079
+  },
+  {
+   "gameTime": "1 - 59:26",
+   "label": "PASS",
+   "position": "3566080",
+   "half": "1",
+   "confidence": 0.873784065246582
+  },
+  {
+   "gameTime": "1 - 59:28",
+   "label": "PASS",
+   "position": "3568920",
+   "half": "1",
+   "confidence": 0.9165091514587402
+  },
+  {
+   "gameTime": "1 - 59:34",
+   "label": "PASS",
+   "position": "3574000",
+   "half": "1",
+   "confidence": 0.8062219619750977
+  },
+  {
+   "gameTime": "1 - 59:52",
+   "label": "PASS",
+   "position": "3592280",
+   "half": "1",
+   "confidence": 0.6449654698371887
+  },
+  {
+   "gameTime": "1 - 59:55",
+   "label": "PASS",
+   "position": "3595120",
+   "half": "1",
+   "confidence": 0.8864173889160156
+  },
+  {
+   "gameTime": "1 - 59:57",
+   "label": "PASS",
+   "position": "3597480",
+   "half": "1",
+   "confidence": 0.9270493388175964
+  },
+  {
+   "gameTime": "1 - 60:01",
+   "label": "PASS",
+   "position": "3601080",
+   "half": "1",
+   "confidence": 0.8818556666374207
+  },
+  {
+   "gameTime": "1 - 60:12",
+   "label": "PASS",
+   "position": "3612560",
+   "half": "1",
+   "confidence": 0.5847468376159668
+  },
+  {
+   "gameTime": "1 - 60:16",
+   "label": "PASS",
+   "position": "3616520",
+   "half": "1",
+   "confidence": 0.8919431567192078
+  },
+  {
+   "gameTime": "1 - 60:18",
+   "label": "PASS",
+   "position": "3618080",
+   "half": "1",
+   "confidence": 0.9010041952133179
+  },
+  {
+   "gameTime": "1 - 60:21",
+   "label": "PASS",
+   "position": "3621000",
+   "half": "1",
+   "confidence": 0.8405906558036804
+  },
+  {
+   "gameTime": "1 - 60:26",
+   "label": "PASS",
+   "position": "3626680",
+   "half": "1",
+   "confidence": 0.9240530133247375
+  },
+  {
+   "gameTime": "1 - 60:35",
+   "label": "PASS",
+   "position": "3635560",
+   "half": "1",
+   "confidence": 0.9124786257743835
+  },
+  {
+   "gameTime": "1 - 60:59",
+   "label": "PASS",
+   "position": "3659320",
+   "half": "1",
+   "confidence": 0.67168790102005
+  },
+  {
+   "gameTime": "1 - 61:03",
+   "label": "PASS",
+   "position": "3663720",
+   "half": "1",
+   "confidence": 0.8920751810073853
+  },
+  {
+   "gameTime": "1 - 61:07",
+   "label": "PASS",
+   "position": "3667480",
+   "half": "1",
+   "confidence": 0.8353887796401978
+  },
+  {
+   "gameTime": "1 - 61:11",
+   "label": "PASS",
+   "position": "3671320",
+   "half": "1",
+   "confidence": 0.8864852786064148
+  },
+  {
+   "gameTime": "1 - 61:12",
+   "label": "PASS",
+   "position": "3672960",
+   "half": "1",
+   "confidence": 0.8734505772590637
+  },
+  {
+   "gameTime": "1 - 61:18",
+   "label": "PASS",
+   "position": "3678400",
+   "half": "1",
+   "confidence": 0.9039896130561829
+  },
+  {
+   "gameTime": "1 - 61:20",
+   "label": "PASS",
+   "position": "3680400",
+   "half": "1",
+   "confidence": 0.9010801315307617
+  },
+  {
+   "gameTime": "1 - 61:24",
+   "label": "PASS",
+   "position": "3684400",
+   "half": "1",
+   "confidence": 0.8696720004081726
+  },
+  {
+   "gameTime": "1 - 61:29",
+   "label": "PASS",
+   "position": "3689160",
+   "half": "1",
+   "confidence": 0.42405468225479126
+  },
+  {
+   "gameTime": "1 - 61:59",
+   "label": "PASS",
+   "position": "3719040",
+   "half": "1",
+   "confidence": 0.46253347396850586
+  },
+  {
+   "gameTime": "1 - 62:09",
+   "label": "PASS",
+   "position": "3729320",
+   "half": "1",
+   "confidence": 0.8982933759689331
+  },
+  {
+   "gameTime": "1 - 62:11",
+   "label": "PASS",
+   "position": "3731880",
+   "half": "1",
+   "confidence": 0.8591700792312622
+  },
+  {
+   "gameTime": "1 - 62:15",
+   "label": "PASS",
+   "position": "3735320",
+   "half": "1",
+   "confidence": 0.90021151304245
+  },
+  {
+   "gameTime": "1 - 62:18",
+   "label": "PASS",
+   "position": "3738160",
+   "half": "1",
+   "confidence": 0.8863145709037781
+  },
+  {
+   "gameTime": "1 - 62:21",
+   "label": "PASS",
+   "position": "3741560",
+   "half": "1",
+   "confidence": 0.7756744623184204
+  },
+  {
+   "gameTime": "1 - 62:27",
+   "label": "PASS",
+   "position": "3747720",
+   "half": "1",
+   "confidence": 0.8765333890914917
+  },
+  {
+   "gameTime": "1 - 62:30",
+   "label": "PASS",
+   "position": "3750520",
+   "half": "1",
+   "confidence": 0.9086050987243652
+  },
+  {
+   "gameTime": "1 - 62:43",
+   "label": "PASS",
+   "position": "3763320",
+   "half": "1",
+   "confidence": 0.8581849336624146
+  },
+  {
+   "gameTime": "1 - 62:46",
+   "label": "PASS",
+   "position": "3766360",
+   "half": "1",
+   "confidence": 0.92254239320755
+  },
+  {
+   "gameTime": "1 - 62:47",
+   "label": "PASS",
+   "position": "3767640",
+   "half": "1",
+   "confidence": 0.5779447555541992
+  },
+  {
+   "gameTime": "1 - 62:59",
+   "label": "PASS",
+   "position": "3779000",
+   "half": "1",
+   "confidence": 0.8396347165107727
+  },
+  {
+   "gameTime": "1 - 62:59",
+   "label": "PASS",
+   "position": "3779800",
+   "half": "1",
+   "confidence": 0.6989866495132446
+  },
+  {
+   "gameTime": "1 - 63:45",
+   "label": "PASS",
+   "position": "3825000",
+   "half": "1",
+   "confidence": 0.4876127243041992
+  },
+  {
+   "gameTime": "1 - 63:53",
+   "label": "PASS",
+   "position": "3833640",
+   "half": "1",
+   "confidence": 0.8801938891410828
+  },
+  {
+   "gameTime": "1 - 63:55",
+   "label": "PASS",
+   "position": "3835480",
+   "half": "1",
+   "confidence": 0.8987903594970703
+  },
+  {
+   "gameTime": "1 - 63:58",
+   "label": "PASS",
+   "position": "3838640",
+   "half": "1",
+   "confidence": 0.9019015431404114
+  },
+  {
+   "gameTime": "1 - 64:01",
+   "label": "PASS",
+   "position": "3841160",
+   "half": "1",
+   "confidence": 0.881415843963623
+  },
+  {
+   "gameTime": "1 - 64:05",
+   "label": "PASS",
+   "position": "3845640",
+   "half": "1",
+   "confidence": 0.5353586077690125
+  },
+  {
+   "gameTime": "1 - 64:39",
+   "label": "PASS",
+   "position": "3879320",
+   "half": "1",
+   "confidence": 0.9140348434448242
+  },
+  {
+   "gameTime": "1 - 64:45",
+   "label": "PASS",
+   "position": "3885440",
+   "half": "1",
+   "confidence": 0.8880844116210938
+  },
+  {
+   "gameTime": "1 - 64:48",
+   "label": "PASS",
+   "position": "3888440",
+   "half": "1",
+   "confidence": 0.893169105052948
+  },
+  {
+   "gameTime": "1 - 64:49",
+   "label": "PASS",
+   "position": "3889920",
+   "half": "1",
+   "confidence": 0.8975658416748047
+  },
+  {
+   "gameTime": "1 - 64:52",
+   "label": "PASS",
+   "position": "3892320",
+   "half": "1",
+   "confidence": 0.8875692486763
+  },
+  {
+   "gameTime": "1 - 64:58",
+   "label": "PASS",
+   "position": "3898440",
+   "half": "1",
+   "confidence": 0.7022525072097778
+  },
+  {
+   "gameTime": "1 - 65:01",
+   "label": "PASS",
+   "position": "3901440",
+   "half": "1",
+   "confidence": 0.581752598285675
+  },
+  {
+   "gameTime": "1 - 65:07",
+   "label": "PASS",
+   "position": "3907160",
+   "half": "1",
+   "confidence": 0.5925018191337585
+  },
+  {
+   "gameTime": "1 - 65:11",
+   "label": "PASS",
+   "position": "3911160",
+   "half": "1",
+   "confidence": 0.8808833360671997
+  },
+  {
+   "gameTime": "1 - 65:19",
+   "label": "PASS",
+   "position": "3919800",
+   "half": "1",
+   "confidence": 0.837267279624939
+  },
+  {
+   "gameTime": "1 - 66:39",
+   "label": "PASS",
+   "position": "3999200",
+   "half": "1",
+   "confidence": 0.6470771431922913
+  },
+  {
+   "gameTime": "1 - 66:42",
+   "label": "PASS",
+   "position": "4002000",
+   "half": "1",
+   "confidence": 0.8343286514282227
+  },
+  {
+   "gameTime": "1 - 66:52",
+   "label": "PASS",
+   "position": "4012720",
+   "half": "1",
+   "confidence": 0.8067809343338013
+  },
+  {
+   "gameTime": "1 - 67:06",
+   "label": "PASS",
+   "position": "4026400",
+   "half": "1",
+   "confidence": 0.8740307092666626
+  },
+  {
+   "gameTime": "1 - 67:12",
+   "label": "PASS",
+   "position": "4032440",
+   "half": "1",
+   "confidence": 0.8675325512886047
+  },
+  {
+   "gameTime": "1 - 67:19",
+   "label": "PASS",
+   "position": "4039200",
+   "half": "1",
+   "confidence": 0.4993364214897156
+  },
+  {
+   "gameTime": "1 - 67:29",
+   "label": "PASS",
+   "position": "4049000",
+   "half": "1",
+   "confidence": 0.4307540953159332
+  },
+  {
+   "gameTime": "1 - 67:33",
+   "label": "PASS",
+   "position": "4053000",
+   "half": "1",
+   "confidence": 0.8535038232803345
+  },
+  {
+   "gameTime": "1 - 67:35",
+   "label": "PASS",
+   "position": "4055240",
+   "half": "1",
+   "confidence": 0.9023281931877136
+  },
+  {
+   "gameTime": "1 - 67:37",
+   "label": "PASS",
+   "position": "4057960",
+   "half": "1",
+   "confidence": 0.9132954478263855
+  },
+  {
+   "gameTime": "1 - 67:41",
+   "label": "PASS",
+   "position": "4061120",
+   "half": "1",
+   "confidence": 0.8207713961601257
+  },
+  {
+   "gameTime": "1 - 67:44",
+   "label": "PASS",
+   "position": "4064640",
+   "half": "1",
+   "confidence": 0.8676220178604126
+  },
+  {
+   "gameTime": "1 - 67:46",
+   "label": "PASS",
+   "position": "4066000",
+   "half": "1",
+   "confidence": 0.698772668838501
+  },
+  {
+   "gameTime": "1 - 67:52",
+   "label": "PASS",
+   "position": "4072440",
+   "half": "1",
+   "confidence": 0.7735668420791626
+  },
+  {
+   "gameTime": "1 - 67:54",
+   "label": "PASS",
+   "position": "4074560",
+   "half": "1",
+   "confidence": 0.9086848497390747
+  },
+  {
+   "gameTime": "1 - 68:02",
+   "label": "PASS",
+   "position": "4082520",
+   "half": "1",
+   "confidence": 0.8999355435371399
+  },
+  {
+   "gameTime": "1 - 68:04",
+   "label": "PASS",
+   "position": "4084960",
+   "half": "1",
+   "confidence": 0.9082304239273071
+  },
+  {
+   "gameTime": "1 - 68:06",
+   "label": "PASS",
+   "position": "4086400",
+   "half": "1",
+   "confidence": 0.9270251989364624
+  },
+  {
+   "gameTime": "1 - 68:09",
+   "label": "PASS",
+   "position": "4089360",
+   "half": "1",
+   "confidence": 0.8760259747505188
+  },
+  {
+   "gameTime": "1 - 68:15",
+   "label": "PASS",
+   "position": "4095360",
+   "half": "1",
+   "confidence": 0.7977752685546875
+  },
+  {
+   "gameTime": "1 - 68:16",
+   "label": "PASS",
+   "position": "4096520",
+   "half": "1",
+   "confidence": 0.8935138583183289
+  },
+  {
+   "gameTime": "1 - 68:18",
+   "label": "PASS",
+   "position": "4098960",
+   "half": "1",
+   "confidence": 0.9039772748947144
+  },
+  {
+   "gameTime": "1 - 68:23",
+   "label": "PASS",
+   "position": "4103320",
+   "half": "1",
+   "confidence": 0.7786897420883179
+  },
+  {
+   "gameTime": "1 - 68:57",
+   "label": "PASS",
+   "position": "4137920",
+   "half": "1",
+   "confidence": 0.46203288435935974
+  },
+  {
+   "gameTime": "1 - 69:28",
+   "label": "PASS",
+   "position": "4168000",
+   "half": "1",
+   "confidence": 0.7027283906936646
+  },
+  {
+   "gameTime": "1 - 69:33",
+   "label": "PASS",
+   "position": "4173800",
+   "half": "1",
+   "confidence": 0.42907223105430603
+  },
+  {
+   "gameTime": "1 - 69:39",
+   "label": "PASS",
+   "position": "4179320",
+   "half": "1",
+   "confidence": 0.4865124821662903
+  },
+  {
+   "gameTime": "1 - 69:42",
+   "label": "PASS",
+   "position": "4182160",
+   "half": "1",
+   "confidence": 0.8923740386962891
+  },
+  {
+   "gameTime": "1 - 69:47",
+   "label": "PASS",
+   "position": "4187280",
+   "half": "1",
+   "confidence": 0.5524617433547974
+  },
+  {
+   "gameTime": "1 - 69:50",
+   "label": "PASS",
+   "position": "4190880",
+   "half": "1",
+   "confidence": 0.8955755233764648
+  },
+  {
+   "gameTime": "1 - 70:00",
+   "label": "PASS",
+   "position": "4200040",
+   "half": "1",
+   "confidence": 0.5098463296890259
+  },
+  {
+   "gameTime": "1 - 70:02",
+   "label": "PASS",
+   "position": "4202800",
+   "half": "1",
+   "confidence": 0.8749531507492065
+  },
+  {
+   "gameTime": "1 - 70:05",
+   "label": "PASS",
+   "position": "4205520",
+   "half": "1",
+   "confidence": 0.9105647802352905
+  },
+  {
+   "gameTime": "1 - 70:08",
+   "label": "PASS",
+   "position": "4208960",
+   "half": "1",
+   "confidence": 0.8581041097640991
+  },
+  {
+   "gameTime": "1 - 70:14",
+   "label": "PASS",
+   "position": "4214800",
+   "half": "1",
+   "confidence": 0.8125270009040833
+  },
+  {
+   "gameTime": "1 - 70:16",
+   "label": "PASS",
+   "position": "4216200",
+   "half": "1",
+   "confidence": 0.8606119155883789
+  },
+  {
+   "gameTime": "1 - 70:19",
+   "label": "PASS",
+   "position": "4219640",
+   "half": "1",
+   "confidence": 0.8003777265548706
+  },
+  {
+   "gameTime": "1 - 70:23",
+   "label": "PASS",
+   "position": "4223920",
+   "half": "1",
+   "confidence": 0.7221967577934265
+  },
+  {
+   "gameTime": "1 - 70:28",
+   "label": "PASS",
+   "position": "4228000",
+   "half": "1",
+   "confidence": 0.7322045564651489
+  },
+  {
+   "gameTime": "1 - 70:30",
+   "label": "PASS",
+   "position": "4230720",
+   "half": "1",
+   "confidence": 0.5618717074394226
+  },
+  {
+   "gameTime": "1 - 70:34",
+   "label": "PASS",
+   "position": "4234840",
+   "half": "1",
+   "confidence": 0.8945795893669128
+  },
+  {
+   "gameTime": "1 - 70:44",
+   "label": "PASS",
+   "position": "4244960",
+   "half": "1",
+   "confidence": 0.7666107416152954
+  },
+  {
+   "gameTime": "1 - 70:46",
+   "label": "PASS",
+   "position": "4246080",
+   "half": "1",
+   "confidence": 0.5010389089584351
+  },
+  {
+   "gameTime": "1 - 70:48",
+   "label": "PASS",
+   "position": "4248200",
+   "half": "1",
+   "confidence": 0.686633825302124
+  },
+  {
+   "gameTime": "1 - 70:50",
+   "label": "PASS",
+   "position": "4250120",
+   "half": "1",
+   "confidence": 0.5648064017295837
+  },
+  {
+   "gameTime": "1 - 70:54",
+   "label": "PASS",
+   "position": "4254800",
+   "half": "1",
+   "confidence": 0.8689476251602173
+  },
+  {
+   "gameTime": "1 - 70:58",
+   "label": "PASS",
+   "position": "4258560",
+   "half": "1",
+   "confidence": 0.8521524667739868
+  },
+  {
+   "gameTime": "1 - 71:02",
+   "label": "PASS",
+   "position": "4262000",
+   "half": "1",
+   "confidence": 0.4404981732368469
+  },
+  {
+   "gameTime": "1 - 71:35",
+   "label": "PASS",
+   "position": "4295480",
+   "half": "1",
+   "confidence": 0.48917776346206665
+  },
+  {
+   "gameTime": "1 - 71:39",
+   "label": "PASS",
+   "position": "4299640",
+   "half": "1",
+   "confidence": 0.8795651197433472
+  },
+  {
+   "gameTime": "1 - 71:40",
+   "label": "PASS",
+   "position": "4300640",
+   "half": "1",
+   "confidence": 0.8739983439445496
+  },
+  {
+   "gameTime": "1 - 71:44",
+   "label": "PASS",
+   "position": "4304840",
+   "half": "1",
+   "confidence": 0.8953559994697571
+  },
+  {
+   "gameTime": "1 - 71:47",
+   "label": "PASS",
+   "position": "4307120",
+   "half": "1",
+   "confidence": 0.8703070878982544
+  },
+  {
+   "gameTime": "1 - 71:49",
+   "label": "PASS",
+   "position": "4309080",
+   "half": "1",
+   "confidence": 0.8159624934196472
+  },
+  {
+   "gameTime": "1 - 71:50",
+   "label": "PASS",
+   "position": "4310640",
+   "half": "1",
+   "confidence": 0.5330255627632141
+  },
+  {
+   "gameTime": "1 - 71:52",
+   "label": "PASS",
+   "position": "4312000",
+   "half": "1",
+   "confidence": 0.8586627244949341
+  },
+  {
+   "gameTime": "1 - 71:55",
+   "label": "PASS",
+   "position": "4315880",
+   "half": "1",
+   "confidence": 0.8971241116523743
+  },
+  {
+   "gameTime": "1 - 72:04",
+   "label": "PASS",
+   "position": "4324720",
+   "half": "1",
+   "confidence": 0.7815959453582764
+  },
+  {
+   "gameTime": "1 - 72:05",
+   "label": "PASS",
+   "position": "4325560",
+   "half": "1",
+   "confidence": 0.8999508023262024
+  },
+  {
+   "gameTime": "1 - 72:07",
+   "label": "PASS",
+   "position": "4327440",
+   "half": "1",
+   "confidence": 0.7437835335731506
+  },
+  {
+   "gameTime": "1 - 72:16",
+   "label": "PASS",
+   "position": "4336040",
+   "half": "1",
+   "confidence": 0.4281560778617859
+  },
+  {
+   "gameTime": "1 - 72:17",
+   "label": "PASS",
+   "position": "4337640",
+   "half": "1",
+   "confidence": 0.7983690500259399
+  },
+  {
+   "gameTime": "1 - 72:23",
+   "label": "PASS",
+   "position": "4343000",
+   "half": "1",
+   "confidence": 0.7471925616264343
+  },
+  {
+   "gameTime": "1 - 72:26",
+   "label": "PASS",
+   "position": "4346400",
+   "half": "1",
+   "confidence": 0.6621978282928467
+  },
+  {
+   "gameTime": "1 - 72:46",
+   "label": "PASS",
+   "position": "4366040",
+   "half": "1",
+   "confidence": 0.4196769595146179
+  },
+  {
+   "gameTime": "1 - 72:50",
+   "label": "PASS",
+   "position": "4370600",
+   "half": "1",
+   "confidence": 0.5329095721244812
+  },
+  {
+   "gameTime": "1 - 72:52",
+   "label": "PASS",
+   "position": "4372240",
+   "half": "1",
+   "confidence": 0.8959947824478149
+  },
+  {
+   "gameTime": "1 - 73:33",
+   "label": "PASS",
+   "position": "4413720",
+   "half": "1",
+   "confidence": 0.8504975438117981
+  },
+  {
+   "gameTime": "1 - 73:46",
+   "label": "PASS",
+   "position": "4426000",
+   "half": "1",
+   "confidence": 0.6891031265258789
+  },
+  {
+   "gameTime": "1 - 73:46",
+   "label": "PASS",
+   "position": "4426840",
+   "half": "1",
+   "confidence": 0.8763619661331177
+  },
+  {
+   "gameTime": "1 - 73:48",
+   "label": "PASS",
+   "position": "4428320",
+   "half": "1",
+   "confidence": 0.806082546710968
+  },
+  {
+   "gameTime": "1 - 73:51",
+   "label": "PASS",
+   "position": "4431920",
+   "half": "1",
+   "confidence": 0.8176061511039734
+  },
+  {
+   "gameTime": "1 - 73:54",
+   "label": "PASS",
+   "position": "4434480",
+   "half": "1",
+   "confidence": 0.8249433636665344
+  },
+  {
+   "gameTime": "1 - 74:39",
+   "label": "PASS",
+   "position": "4479480",
+   "half": "1",
+   "confidence": 0.9057635068893433
+  },
+  {
+   "gameTime": "1 - 74:41",
+   "label": "PASS",
+   "position": "4481800",
+   "half": "1",
+   "confidence": 0.8903652429580688
+  },
+  {
+   "gameTime": "1 - 74:43",
+   "label": "PASS",
+   "position": "4483120",
+   "half": "1",
+   "confidence": 0.8838188052177429
+  },
+  {
+   "gameTime": "1 - 74:44",
+   "label": "PASS",
+   "position": "4484400",
+   "half": "1",
+   "confidence": 0.5981277227401733
+  },
+  {
+   "gameTime": "1 - 74:47",
+   "label": "PASS",
+   "position": "4487120",
+   "half": "1",
+   "confidence": 0.7921463847160339
+  },
+  {
+   "gameTime": "1 - 74:52",
+   "label": "PASS",
+   "position": "4492240",
+   "half": "1",
+   "confidence": 0.43939200043678284
+  },
+  {
+   "gameTime": "1 - 74:57",
+   "label": "PASS",
+   "position": "4497000",
+   "half": "1",
+   "confidence": 0.6425502896308899
+  },
+  {
+   "gameTime": "1 - 74:59",
+   "label": "PASS",
+   "position": "4499960",
+   "half": "1",
+   "confidence": 0.8560535311698914
+  },
+  {
+   "gameTime": "1 - 75:07",
+   "label": "PASS",
+   "position": "4507480",
+   "half": "1",
+   "confidence": 0.9073419570922852
+  },
+  {
+   "gameTime": "1 - 75:14",
+   "label": "PASS",
+   "position": "4514800",
+   "half": "1",
+   "confidence": 0.6056399345397949
+  },
+  {
+   "gameTime": "1 - 75:17",
+   "label": "PASS",
+   "position": "4517320",
+   "half": "1",
+   "confidence": 0.8624509572982788
+  },
+  {
+   "gameTime": "1 - 75:20",
+   "label": "PASS",
+   "position": "4520440",
+   "half": "1",
+   "confidence": 0.5481076836585999
+  },
+  {
+   "gameTime": "1 - 75:43",
+   "label": "PASS",
+   "position": "4543000",
+   "half": "1",
+   "confidence": 0.4479520916938782
+  },
+  {
+   "gameTime": "1 - 75:44",
+   "label": "PASS",
+   "position": "4544320",
+   "half": "1",
+   "confidence": 0.7277265787124634
+  },
+  {
+   "gameTime": "1 - 75:46",
+   "label": "PASS",
+   "position": "4546840",
+   "half": "1",
+   "confidence": 0.8600625991821289
+  },
+  {
+   "gameTime": "1 - 76:06",
+   "label": "PASS",
+   "position": "4566240",
+   "half": "1",
+   "confidence": 0.6483832597732544
+  },
+  {
+   "gameTime": "1 - 76:07",
+   "label": "PASS",
+   "position": "4567240",
+   "half": "1",
+   "confidence": 0.9279043078422546
+  },
+  {
+   "gameTime": "1 - 76:11",
+   "label": "PASS",
+   "position": "4571480",
+   "half": "1",
+   "confidence": 0.8703008890151978
+  },
+  {
+   "gameTime": "1 - 76:14",
+   "label": "PASS",
+   "position": "4574320",
+   "half": "1",
+   "confidence": 0.8237860798835754
+  },
+  {
+   "gameTime": "1 - 76:15",
+   "label": "PASS",
+   "position": "4575480",
+   "half": "1",
+   "confidence": 0.5776939392089844
+  },
+  {
+   "gameTime": "1 - 76:17",
+   "label": "PASS",
+   "position": "4577960",
+   "half": "1",
+   "confidence": 0.8393670320510864
+  },
+  {
+   "gameTime": "1 - 76:20",
+   "label": "PASS",
+   "position": "4580960",
+   "half": "1",
+   "confidence": 0.9140318632125854
+  },
+  {
+   "gameTime": "1 - 76:24",
+   "label": "PASS",
+   "position": "4584080",
+   "half": "1",
+   "confidence": 0.883305549621582
+  },
+  {
+   "gameTime": "1 - 76:29",
+   "label": "PASS",
+   "position": "4589000",
+   "half": "1",
+   "confidence": 0.4878440499305725
+  },
+  {
+   "gameTime": "1 - 76:32",
+   "label": "PASS",
+   "position": "4592080",
+   "half": "1",
+   "confidence": 0.8321431875228882
+  },
+  {
+   "gameTime": "1 - 76:35",
+   "label": "PASS",
+   "position": "4595320",
+   "half": "1",
+   "confidence": 0.6343446373939514
+  },
+  {
+   "gameTime": "1 - 76:39",
+   "label": "PASS",
+   "position": "4599800",
+   "half": "1",
+   "confidence": 0.8644477128982544
+  },
+  {
+   "gameTime": "1 - 76:44",
+   "label": "SHOT",
+   "position": "4604680",
+   "half": "1",
+   "confidence": 0.7943316698074341
+  },
+  {
+   "gameTime": "1 - 77:42",
+   "label": "PASS",
+   "position": "4662880",
+   "half": "1",
+   "confidence": 0.7447352409362793
+  },
+  {
+   "gameTime": "1 - 77:47",
+   "label": "PASS",
+   "position": "4667040",
+   "half": "1",
+   "confidence": 0.6276715397834778
+  },
+  {
+   "gameTime": "1 - 77:51",
+   "label": "PASS",
+   "position": "4671040",
+   "half": "1",
+   "confidence": 0.8356671333312988
+  },
+  {
+   "gameTime": "1 - 78:04",
+   "label": "PASS",
+   "position": "4684160",
+   "half": "1",
+   "confidence": 0.7842028141021729
+  },
+  {
+   "gameTime": "1 - 78:05",
+   "label": "PASS",
+   "position": "4685000",
+   "half": "1",
+   "confidence": 0.6408029198646545
+  },
+  {
+   "gameTime": "1 - 78:07",
+   "label": "PASS",
+   "position": "4687040",
+   "half": "1",
+   "confidence": 0.5762869119644165
+  },
+  {
+   "gameTime": "1 - 78:08",
+   "label": "PASS",
+   "position": "4688800",
+   "half": "1",
+   "confidence": 0.8229503631591797
+  },
+  {
+   "gameTime": "1 - 78:12",
+   "label": "PASS",
+   "position": "4692640",
+   "half": "1",
+   "confidence": 0.8472450375556946
+  },
+  {
+   "gameTime": "1 - 78:13",
+   "label": "PASS",
+   "position": "4693840",
+   "half": "1",
+   "confidence": 0.42619219422340393
+  },
+  {
+   "gameTime": "1 - 78:15",
+   "label": "PASS",
+   "position": "4695480",
+   "half": "1",
+   "confidence": 0.5400227308273315
+  },
+  {
+   "gameTime": "1 - 78:19",
+   "label": "PASS",
+   "position": "4699440",
+   "half": "1",
+   "confidence": 0.5945181250572205
+  },
+  {
+   "gameTime": "1 - 78:20",
+   "label": "PASS",
+   "position": "4700640",
+   "half": "1",
+   "confidence": 0.44085273146629333
+  },
+  {
+   "gameTime": "1 - 78:44",
+   "label": "PASS",
+   "position": "4724320",
+   "half": "1",
+   "confidence": 0.6297127604484558
+  },
+  {
+   "gameTime": "1 - 78:45",
+   "label": "PASS",
+   "position": "4725080",
+   "half": "1",
+   "confidence": 0.8435990214347839
+  },
+  {
+   "gameTime": "1 - 78:59",
+   "label": "PASS",
+   "position": "4739840",
+   "half": "1",
+   "confidence": 0.8348779678344727
+  },
+  {
+   "gameTime": "1 - 79:27",
+   "label": "PASS",
+   "position": "4767720",
+   "half": "1",
+   "confidence": 0.8522601127624512
+  },
+  {
+   "gameTime": "1 - 79:29",
+   "label": "PASS",
+   "position": "4769600",
+   "half": "1",
+   "confidence": 0.9023234248161316
+  },
+  {
+   "gameTime": "1 - 79:37",
+   "label": "PASS",
+   "position": "4777240",
+   "half": "1",
+   "confidence": 0.8488332629203796
+  },
+  {
+   "gameTime": "1 - 79:46",
+   "label": "PASS",
+   "position": "4786600",
+   "half": "1",
+   "confidence": 0.8664495348930359
+  },
+  {
+   "gameTime": "1 - 80:21",
+   "label": "PASS",
+   "position": "4821640",
+   "half": "1",
+   "confidence": 0.44005250930786133
+  },
+  {
+   "gameTime": "1 - 80:22",
+   "label": "PASS",
+   "position": "4822760",
+   "half": "1",
+   "confidence": 0.9042229652404785
+  },
+  {
+   "gameTime": "1 - 81:39",
+   "label": "PASS",
+   "position": "4899520",
+   "half": "1",
+   "confidence": 0.4835928976535797
+  },
+  {
+   "gameTime": "1 - 81:44",
+   "label": "PASS",
+   "position": "4904560",
+   "half": "1",
+   "confidence": 0.6537608504295349
+  },
+  {
+   "gameTime": "1 - 81:50",
+   "label": "PASS",
+   "position": "4910960",
+   "half": "1",
+   "confidence": 0.8950217366218567
+  },
+  {
+   "gameTime": "1 - 81:56",
+   "label": "PASS",
+   "position": "4916920",
+   "half": "1",
+   "confidence": 0.4358012080192566
+  },
+  {
+   "gameTime": "1 - 82:00",
+   "label": "PASS",
+   "position": "4920680",
+   "half": "1",
+   "confidence": 0.8567043542861938
+  },
+  {
+   "gameTime": "1 - 82:06",
+   "label": "PASS",
+   "position": "4926960",
+   "half": "1",
+   "confidence": 0.6230319142341614
+  },
+  {
+   "gameTime": "1 - 82:08",
+   "label": "PASS",
+   "position": "4928160",
+   "half": "1",
+   "confidence": 0.4846554696559906
+  },
+  {
+   "gameTime": "1 - 82:12",
+   "label": "PASS",
+   "position": "4932440",
+   "half": "1",
+   "confidence": 0.5590592622756958
+  },
+  {
+   "gameTime": "1 - 82:13",
+   "label": "PASS",
+   "position": "4933160",
+   "half": "1",
+   "confidence": 0.4032561779022217
+  },
+  {
+   "gameTime": "1 - 82:15",
+   "label": "PASS",
+   "position": "4935240",
+   "half": "1",
+   "confidence": 0.6373254060745239
+  },
+  {
+   "gameTime": "1 - 82:22",
+   "label": "PASS",
+   "position": "4942520",
+   "half": "1",
+   "confidence": 0.800342857837677
+  },
+  {
+   "gameTime": "1 - 82:52",
+   "label": "PASS",
+   "position": "4972640",
+   "half": "1",
+   "confidence": 0.5821372866630554
+  },
+  {
+   "gameTime": "1 - 83:07",
+   "label": "PASS",
+   "position": "4987000",
+   "half": "1",
+   "confidence": 0.7563575506210327
+  },
+  {
+   "gameTime": "1 - 83:10",
+   "label": "PASS",
+   "position": "4990200",
+   "half": "1",
+   "confidence": 0.9160794019699097
+  },
+  {
+   "gameTime": "1 - 83:13",
+   "label": "PASS",
+   "position": "4993160",
+   "half": "1",
+   "confidence": 0.7652601003646851
+  },
+  {
+   "gameTime": "1 - 83:23",
+   "label": "PASS",
+   "position": "5003320",
+   "half": "1",
+   "confidence": 0.4906173646450043
+  },
+  {
+   "gameTime": "1 - 83:26",
+   "label": "PASS",
+   "position": "5006320",
+   "half": "1",
+   "confidence": 0.86134272813797
+  },
+  {
+   "gameTime": "1 - 84:29",
+   "label": "PASS",
+   "position": "5069960",
+   "half": "1",
+   "confidence": 0.6967039108276367
+  },
+  {
+   "gameTime": "1 - 84:36",
+   "label": "PASS",
+   "position": "5076480",
+   "half": "1",
+   "confidence": 0.4728538393974304
+  },
+  {
+   "gameTime": "1 - 84:43",
+   "label": "PASS",
+   "position": "5083880",
+   "half": "1",
+   "confidence": 0.6856130361557007
+  },
+  {
+   "gameTime": "1 - 84:46",
+   "label": "PASS",
+   "position": "5086840",
+   "half": "1",
+   "confidence": 0.7157865762710571
+  },
+  {
+   "gameTime": "1 - 84:51",
+   "label": "PASS",
+   "position": "5091400",
+   "half": "1",
+   "confidence": 0.5192121267318726
+  },
+  {
+   "gameTime": "1 - 85:21",
+   "label": "PASS",
+   "position": "5121040",
+   "half": "1",
+   "confidence": 0.44962263107299805
+  },
+  {
+   "gameTime": "1 - 85:24",
+   "label": "PASS",
+   "position": "5124840",
+   "half": "1",
+   "confidence": 0.6457143425941467
+  },
+  {
+   "gameTime": "1 - 85:28",
+   "label": "PASS",
+   "position": "5128560",
+   "half": "1",
+   "confidence": 0.874658465385437
+  },
+  {
+   "gameTime": "1 - 85:29",
+   "label": "PASS",
+   "position": "5129960",
+   "half": "1",
+   "confidence": 0.5333877801895142
+  },
+  {
+   "gameTime": "1 - 85:32",
+   "label": "PASS",
+   "position": "5132720",
+   "half": "1",
+   "confidence": 0.9051052927970886
+  },
+  {
+   "gameTime": "1 - 85:35",
+   "label": "PASS",
+   "position": "5135920",
+   "half": "1",
+   "confidence": 0.7872779965400696
+  },
+  {
+   "gameTime": "1 - 85:59",
+   "label": "PASS",
+   "position": "5159040",
+   "half": "1",
+   "confidence": 0.5048390030860901
+  },
+  {
+   "gameTime": "1 - 86:02",
+   "label": "PASS",
+   "position": "5162800",
+   "half": "1",
+   "confidence": 0.6990474462509155
+  },
+  {
+   "gameTime": "1 - 86:05",
+   "label": "PASS",
+   "position": "5165600",
+   "half": "1",
+   "confidence": 0.8232634663581848
+  },
+  {
+   "gameTime": "1 - 86:09",
+   "label": "PASS",
+   "position": "5169960",
+   "half": "1",
+   "confidence": 0.7956104874610901
+  },
+  {
+   "gameTime": "1 - 86:11",
+   "label": "SHOT",
+   "position": "5171760",
+   "half": "1",
+   "confidence": 0.8036285638809204
+  },
+  {
+   "gameTime": "1 - 86:13",
+   "label": "GOAL",
+   "position": "5173240",
+   "half": "1",
+   "confidence": 0.8830000162124634
+  },
+  {
+   "gameTime": "1 - 87:31",
+   "label": "PASS",
+   "position": "5251600",
+   "half": "1",
+   "confidence": 0.579078733921051
+  },
+  {
+   "gameTime": "1 - 87:33",
+   "label": "PASS",
+   "position": "5253600",
+   "half": "1",
+   "confidence": 0.8279191851615906
+  },
+  {
+   "gameTime": "1 - 87:37",
+   "label": "PASS",
+   "position": "5257640",
+   "half": "1",
+   "confidence": 0.8518150448799133
+  },
+  {
+   "gameTime": "1 - 87:44",
+   "label": "PASS",
+   "position": "5264640",
+   "half": "1",
+   "confidence": 0.6331728100776672
+  },
+  {
+   "gameTime": "1 - 87:45",
+   "label": "PASS",
+   "position": "5265080",
+   "half": "1",
+   "confidence": 0.5068926811218262
+  },
+  {
+   "gameTime": "1 - 88:44",
+   "label": "PASS",
+   "position": "5324880",
+   "half": "1",
+   "confidence": 0.7186566591262817
+  },
+  {
+   "gameTime": "1 - 88:46",
+   "label": "PASS",
+   "position": "5326760",
+   "half": "1",
+   "confidence": 0.8719967007637024
+  },
+  {
+   "gameTime": "1 - 89:34",
+   "label": "SHOT",
+   "position": "5374880",
+   "half": "1",
+   "confidence": 0.5412341952323914
+  },
+  {
+   "gameTime": "1 - 89:44",
+   "label": "PASS",
+   "position": "5384680",
+   "half": "1",
+   "confidence": 0.43218833208084106
+  },
+  {
+   "gameTime": "1 - 89:47",
+   "label": "PASS",
+   "position": "5387640",
+   "half": "1",
+   "confidence": 0.8119081258773804
+  },
+  {
+   "gameTime": "1 - 89:50",
+   "label": "PASS",
+   "position": "5390640",
+   "half": "1",
+   "confidence": 0.5961182117462158
+  },
+  {
+   "gameTime": "1 - 90:21",
+   "label": "PASS",
+   "position": "5421360",
+   "half": "1",
+   "confidence": 0.5200920104980469
+  },
+  {
+   "gameTime": "1 - 90:24",
+   "label": "PASS",
+   "position": "5424960",
+   "half": "1",
+   "confidence": 0.6342549324035645
+  },
+  {
+   "gameTime": "1 - 90:26",
+   "label": "PASS",
+   "position": "5426040",
+   "half": "1",
+   "confidence": 0.5251548886299133
+  },
+  {
+   "gameTime": "1 - 90:31",
+   "label": "PASS",
+   "position": "5431080",
+   "half": "1",
+   "confidence": 0.8915542364120483
+  },
+  {
+   "gameTime": "1 - 91:04",
+   "label": "PASS",
+   "position": "5464960",
+   "half": "1",
+   "confidence": 0.8901293873786926
+  },
+  {
+   "gameTime": "1 - 91:08",
+   "label": "PASS",
+   "position": "5468640",
+   "half": "1",
+   "confidence": 0.43600696325302124
+  },
+  {
+   "gameTime": "1 - 91:16",
+   "label": "PASS",
+   "position": "5476120",
+   "half": "1",
+   "confidence": 0.9138427972793579
+  },
+  {
+   "gameTime": "1 - 91:17",
+   "label": "PASS",
+   "position": "5477080",
+   "half": "1",
+   "confidence": 0.8274297714233398
+  },
+  {
+   "gameTime": "1 - 91:22",
+   "label": "PASS",
+   "position": "5482400",
+   "half": "1",
+   "confidence": 0.8670024871826172
+  },
+  {
+   "gameTime": "1 - 91:25",
+   "label": "PASS",
+   "position": "5485680",
+   "half": "1",
+   "confidence": 0.9238688349723816
+  },
+  {
+   "gameTime": "1 - 91:35",
+   "label": "PASS",
+   "position": "5495760",
+   "half": "1",
+   "confidence": 0.7307580709457397
+  },
+  {
+   "gameTime": "1 - 91:38",
+   "label": "PASS",
+   "position": "5498240",
+   "half": "1",
+   "confidence": 0.8331144452095032
+  },
+  {
+   "gameTime": "1 - 91:43",
+   "label": "PASS",
+   "position": "5503360",
+   "half": "1",
+   "confidence": 0.7545303702354431
+  },
+  {
+   "gameTime": "1 - 91:45",
+   "label": "PASS",
+   "position": "5505280",
+   "half": "1",
+   "confidence": 0.4608883261680603
+  },
+  {
+   "gameTime": "1 - 91:49",
+   "label": "PASS",
+   "position": "5509240",
+   "half": "1",
+   "confidence": 0.5389800667762756
+  },
+  {
+   "gameTime": "1 - 91:54",
+   "label": "PASS",
+   "position": "5514000",
+   "half": "1",
+   "confidence": 0.751029372215271
+  },
+  {
+   "gameTime": "1 - 91:56",
+   "label": "PASS",
+   "position": "5516160",
+   "half": "1",
+   "confidence": 0.7532867193222046
+  },
+  {
+   "gameTime": "1 - 92:03",
+   "label": "PASS",
+   "position": "5523800",
+   "half": "1",
+   "confidence": 0.4905760884284973
+  },
+  {
+   "gameTime": "1 - 92:06",
+   "label": "PASS",
+   "position": "5526960",
+   "half": "1",
+   "confidence": 0.8582853078842163
+  },
+  {
+   "gameTime": "1 - 92:12",
+   "label": "PASS",
+   "position": "5532760",
+   "half": "1",
+   "confidence": 0.8997324705123901
+  },
+  {
+   "gameTime": "1 - 92:19",
+   "label": "PASS",
+   "position": "5539480",
+   "half": "1",
+   "confidence": 0.8896706700325012
+  },
+  {
+   "gameTime": "1 - 92:21",
+   "label": "PASS",
+   "position": "5541440",
+   "half": "1",
+   "confidence": 0.6723445057868958
+  },
+  {
+   "gameTime": "1 - 92:23",
+   "label": "PASS",
+   "position": "5543080",
+   "half": "1",
+   "confidence": 0.6628075838088989
+  },
+  {
+   "gameTime": "1 - 92:26",
+   "label": "PASS",
+   "position": "5546440",
+   "half": "1",
+   "confidence": 0.8768304586410522
+  },
+  {
+   "gameTime": "1 - 92:32",
+   "label": "PASS",
+   "position": "5552800",
+   "half": "1",
+   "confidence": 0.9019177556037903
+  },
+  {
+   "gameTime": "1 - 92:35",
+   "label": "PASS",
+   "position": "5555560",
+   "half": "1",
+   "confidence": 0.7060655355453491
+  },
+  {
+   "gameTime": "1 - 92:36",
+   "label": "PASS",
+   "position": "5556720",
+   "half": "1",
+   "confidence": 0.7312228083610535
+  },
+  {
+   "gameTime": "1 - 92:40",
+   "label": "PASS",
+   "position": "5560360",
+   "half": "1",
+   "confidence": 0.5000645518302917
+  },
+  {
+   "gameTime": "1 - 92:43",
+   "label": "PASS",
+   "position": "5563160",
+   "half": "1",
+   "confidence": 0.8396655917167664
+  },
+  {
+   "gameTime": "1 - 92:46",
+   "label": "PASS",
+   "position": "5566360",
+   "half": "1",
+   "confidence": 0.9118449091911316
+  },
+  {
+   "gameTime": "1 - 92:47",
+   "label": "PASS",
+   "position": "5567760",
+   "half": "1",
+   "confidence": 0.44758301973342896
+  },
+  {
+   "gameTime": "1 - 93:43",
+   "label": "PASS",
+   "position": "5623080",
+   "half": "1",
+   "confidence": 0.47331681847572327
+  },
+  {
+   "gameTime": "1 - 93:47",
+   "label": "PASS",
+   "position": "5627640",
+   "half": "1",
+   "confidence": 0.8274199366569519
+  },
+  {
+   "gameTime": "1 - 93:50",
+   "label": "PASS",
+   "position": "5630000",
+   "half": "1",
+   "confidence": 0.4466060996055603
+  },
+  {
+   "gameTime": "1 - 94:34",
+   "label": "PASS",
+   "position": "5674000",
+   "half": "1",
+   "confidence": 0.4073823392391205
+  },
+  {
+   "gameTime": "1 - 94:45",
+   "label": "PASS",
+   "position": "5685080",
+   "half": "1",
+   "confidence": 0.6870557069778442
+  },
+  {
+   "gameTime": "1 - 94:47",
+   "label": "PASS",
+   "position": "5687560",
+   "half": "1",
+   "confidence": 0.8919809460639954
+  },
+  {
+   "gameTime": "1 - 94:50",
+   "label": "PASS",
+   "position": "5690240",
+   "half": "1",
+   "confidence": 0.7040806412696838
+  },
+  {
+   "gameTime": "1 - 94:56",
+   "label": "PASS",
+   "position": "5696600",
+   "half": "1",
+   "confidence": 0.5378230810165405
+  },
+  {
+   "gameTime": "1 - 95:03",
+   "label": "PASS",
+   "position": "5703680",
+   "half": "1",
+   "confidence": 0.8986121416091919
+  },
+  {
+   "gameTime": "1 - 95:15",
+   "label": "PASS",
+   "position": "5715320",
+   "half": "1",
+   "confidence": 0.9047912359237671
+  },
+  {
+   "gameTime": "1 - 95:17",
+   "label": "PASS",
+   "position": "5717000",
+   "half": "1",
+   "confidence": 0.5099523663520813
+  },
+  {
+   "gameTime": "1 - 95:18",
+   "label": "PASS",
+   "position": "5718720",
+   "half": "1",
+   "confidence": 0.8332527279853821
+  },
+  {
+   "gameTime": "1 - 95:21",
+   "label": "PASS",
+   "position": "5721520",
+   "half": "1",
+   "confidence": 0.8448341488838196
+  },
+  {
+   "gameTime": "1 - 95:25",
+   "label": "PASS",
+   "position": "5725240",
+   "half": "1",
+   "confidence": 0.7487239241600037
+  },
+  {
+   "gameTime": "1 - 95:39",
+   "label": "PASS",
+   "position": "5739720",
+   "half": "1",
+   "confidence": 0.677006721496582
+  },
+  {
+   "gameTime": "1 - 97:55",
+   "label": "PASS",
+   "position": "5875160",
+   "half": "1",
+   "confidence": 0.6339914798736572
+  },
+  {
+   "gameTime": "1 - 98:02",
+   "label": "PASS",
+   "position": "5882280",
+   "half": "1",
+   "confidence": 0.49610424041748047
+  },
+  {
+   "gameTime": "1 - 98:19",
+   "label": "PASS",
+   "position": "5899160",
+   "half": "1",
+   "confidence": 0.8645076751708984
+  },
+  {
+   "gameTime": "1 - 98:22",
+   "label": "PASS",
+   "position": "5902040",
+   "half": "1",
+   "confidence": 0.42822280526161194
+  },
+  {
+   "gameTime": "1 - 98:30",
+   "label": "PASS",
+   "position": "5910560",
+   "half": "1",
+   "confidence": 0.5688810348510742
+  },
+  {
+   "gameTime": "1 - 98:31",
+   "label": "PASS",
+   "position": "5911960",
+   "half": "1",
+   "confidence": 0.860970675945282
+  },
+  {
+   "gameTime": "1 - 98:39",
+   "label": "PASS",
+   "position": "5919760",
+   "half": "1",
+   "confidence": 0.890850841999054
+  },
+  {
+   "gameTime": "1 - 98:41",
+   "label": "PASS",
+   "position": "5921920",
+   "half": "1",
+   "confidence": 0.5572713613510132
+  },
+  {
+   "gameTime": "1 - 99:01",
+   "label": "PASS",
+   "position": "5941600",
+   "half": "1",
+   "confidence": 0.5082851648330688
+  },
+  {
+   "gameTime": "1 - 99:05",
+   "label": "PASS",
+   "position": "5945080",
+   "half": "1",
+   "confidence": 0.45940083265304565
+  },
+  {
+   "gameTime": "1 - 99:10",
+   "label": "PASS",
+   "position": "5950040",
+   "half": "1",
+   "confidence": 0.7498387098312378
+  },
+  {
+   "gameTime": "1 - 99:16",
+   "label": "PASS",
+   "position": "5956160",
+   "half": "1",
+   "confidence": 0.5510463714599609
+  },
+  {
+   "gameTime": "1 - 99:17",
+   "label": "PASS",
+   "position": "5957120",
+   "half": "1",
+   "confidence": 0.4909060597419739
+  },
+  {
+   "gameTime": "1 - 99:21",
+   "label": "PASS",
+   "position": "5961080",
+   "half": "1",
+   "confidence": 0.8499718904495239
+  },
+  {
+   "gameTime": "1 - 99:25",
+   "label": "PASS",
+   "position": "5965880",
+   "half": "1",
+   "confidence": 0.8275083303451538
+  },
+  {
+   "gameTime": "1 - 99:31",
+   "label": "PASS",
+   "position": "5971080",
+   "half": "1",
+   "confidence": 0.864317774772644
+  },
+  {
+   "gameTime": "1 - 99:38",
+   "label": "PASS",
+   "position": "5978480",
+   "half": "1",
+   "confidence": 0.6791764497756958
+  },
+  {
+   "gameTime": "1 - 99:44",
+   "label": "PASS",
+   "position": "5984920",
+   "half": "1",
+   "confidence": 0.5887457132339478
+  },
+  {
+   "gameTime": "1 - 100:08",
+   "label": "SHOT",
+   "position": "6008800",
+   "half": "1",
+   "confidence": 0.7493404150009155
+  },
+  {
+   "gameTime": "1 - 100:11",
+   "label": "PASS",
+   "position": "6011840",
+   "half": "1",
+   "confidence": 0.8291065096855164
+  },
+  {
+   "gameTime": "1 - 100:26",
+   "label": "PASS",
+   "position": "6026120",
+   "half": "1",
+   "confidence": 0.43286794424057007
+  },
+  {
+   "gameTime": "1 - 100:38",
+   "label": "PASS",
+   "position": "6038480",
+   "half": "1",
+   "confidence": 0.9168192744255066
+  },
+  {
+   "gameTime": "1 - 100:41",
+   "label": "PASS",
+   "position": "6041120",
+   "half": "1",
+   "confidence": 0.7421743869781494
+  },
+  {
+   "gameTime": "1 - 101:05",
+   "label": "SHOT",
+   "position": "6065640",
+   "half": "1",
+   "confidence": 0.5713530778884888
+  }
+ ]
+}

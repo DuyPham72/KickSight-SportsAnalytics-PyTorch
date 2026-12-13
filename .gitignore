@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# environments, caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# datasets (SoccerNet data is under NDA: never commit frames or videos)
+data/
+
+# weights (GitHub release) and machine-specific TensorRT engines
+weights/
+*.pt
+*.pth
+*.engine
+*.onnx
+
+# generated
+outputs/
+runs/
+*.mp4
