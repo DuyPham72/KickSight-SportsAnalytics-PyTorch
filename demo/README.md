@@ -12,6 +12,7 @@ ball positions and predicted actions, in the camera's view and on a top-down pit
 | `predictions/*.json` | every predicted action on the full game, in SoccerNet `results_spotting.json` format (time, label, confidence) |
 | `test_summary.md` | events found, false alarms and misses per game and class |
 | `calibration_side_by_side.gif` | the same 20 s and the same detected players through per-frame calibration (the usual approach, left) and KickSight (right) |
+| `figures/detection.png` | step 1 on one broadcast frame: boxes by class, track ids, each player's last 2 s (`python demo/make_detection_figure.py`; SoccerNet footage from the permitted clip) |
 | `figures/homography_broadcast.png` | one broadcast frame placed on the pitch: 19 landmarks found, the pitch model fitted through them, players in the image and in metres (SoccerNet footage, shown with permission) |
 | `figures/homography.png` | the same frame without broadcast pixels: the 19 landmarks found, the pitch model fitted through them, and the players in camera view and in metres (`python demo/make_homography_figure.py`) |
 | `figures/pipeline.png` | the three stages, what each uses and what each achieves (`python demo/make_pipeline_figure.py`) |

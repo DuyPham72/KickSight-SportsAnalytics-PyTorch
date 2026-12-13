@@ -45,13 +45,23 @@ flow where no lines are visible, and rejects close-ups it cannot support.
 
 <p align="center"><img src="demo/figures/pipeline.png" width="900"></p>
 
-1. **Detection & tracking:** YOLO26-m (TensorRT) finds players, goalkeepers, referees and the ball; ByteTrack links them over time.
-2. **Camera calibration:** ViTPose-S finds pitch landmarks and PnLCalib turns them into a camera. One camera position is
-   fitted per shot (PTZ refit), optical flow carries the camera through moments with no visible lines, and close-ups are rejected.
-3. **Action spotting:** a Transformer reads 7 s of player and ball positions in metres; a 5-model ensemble scores passes
-   and kicks, and a rule detects the ball crossing the goal line.
+**1. Detection & tracking.** YOLO26-m (TensorRT) finds players, goalkeepers, referees and the ball; ByteTrack links
+them over time.
 
-<p align="center"><img src="demo/figures/homography_broadcast.png" width="860"></p>
+<p align="center"><img src="demo/figures/detection.png" width="760"><br>
+<em>Boxes and track ids on one frame, with each player's path over the last 2 s.</em></p>
+
+**2. Camera calibration.** ViTPose-S finds pitch landmarks and PnLCalib turns them into a camera. One camera position is
+fitted per shot (PTZ refit), optical flow carries the camera through moments with no visible lines, and close-ups are rejected.
+
+<p align="center"><img src="demo/figures/homography_broadcast.png" width="860"><br>
+<em>Landmarks found in the frame, the pitch model fitted through them (H), and the players placed on the pitch in metres.</em></p>
+
+**3. Action spotting.** A Transformer reads 7 s of player and ball positions in metres; a 5-model ensemble scores passes
+and kicks, and a rule detects the ball crossing the goal line.
+
+<p align="center"><img src="demo/figures/pass_trace.png" width="720"><br>
+<em>The pass score over 5 s of a test game: the labelled pass is found at 0.90.</em></p>
 
 ## Quick start
 
@@ -143,7 +153,7 @@ and [SoccerNet](https://www.soccer-net.org/).
 ## Credits
 
 The 30-second broadcast clip in the demo (`demo/reading_fulham_broadcast.gif`, `demo/reading_fulham_broadcast.mp4`) and
-the frame in `demo/figures/homography_broadcast.png` are from the [SoccerNet](https://www.soccer-net.org/) Ball Action
+the frames in `demo/figures/homography_broadcast.png` and `demo/figures/detection.png` (the latter taken from that clip) are from the [SoccerNet](https://www.soccer-net.org/) Ball Action
 Spotting 2025 dataset (Reading – Fulham, English Championship, 1 October 2019). They are shown with the permission of
 the SoccerNet team. All rights to the footage remain with its owners; it may not be reused from this repository. To
 work with the full dataset, sign the [SoccerNet NDA](https://www.soccer-net.org/data).
