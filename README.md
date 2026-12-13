@@ -19,16 +19,33 @@ Two held-out test games of SoccerNet SN-BAS-2025, never used for training or tun
 
 Full experiment log: [docs/RESULTS.md](docs/RESULTS.md). More demos and figures: [demo/](demo/).
 
-## What makes it different
+## What makes KickSight different
 
-**1. Actions are spotted from pitch positions, not pixels.** Same action model, only the input changes:
+Typical ball-action spotting models read the broadcast image directly, and systems that do place players on the pitch
+usually calibrate the camera on each frame on its own. KickSight does two things differently.
 
-<p align="center"><img src="demo/figures/why_pitch_coordinates.png" width="720"></p>
+**1. It spots actions from positions on the pitch, not from pixels.** A pass looks different in pixels every time the
+camera pans or zooms, but on the pitch in metres it is always the same: the ball leaves one player and reaches another.
+Given the same action model, pitch coordinates are what make the difference:
 
-**2. The camera is tracked as one smoothly moving camera, not re-solved on every frame.** Per-frame calibration throws
-players tens of metres off whenever few pitch lines are visible (22 impossible jumps in one test minute; KickSight: 0).
+<p align="center"><img src="demo/figures/why_pitch_coordinates.png" width="760"></p>
 
-<p align="center"><img src="demo/calibration_side_by_side.gif" width="720"></p>
+**2. It treats the broadcast camera as one camera that moves smoothly, not a new camera on every frame.** Calibrating
+each frame on its own fails whenever few pitch lines are visible: players jump tens of metres or vanish for a frame.
+KickSight fits one camera position per shot, solves only pan, tilt and zoom per frame, follows the camera with optical
+flow where no lines are visible, and rejects close-ups it cannot support.
+
+<p align="center">
+  <img src="demo/calibration_side_by_side.gif" width="760"><br>
+  <em>The same 20 s, same detected players, through each calibration (no smoothing on either side). Left: per-frame
+  calibration throws players off the pitch or loses them. Right: KickSight.</em>
+</p>
+
+<p align="center"><img src="demo/figures/why_stable_calibration.png" width="760"></p>
+
+Over this test minute, per-frame calibration makes 22 impossible jumps (more than 10 m between consecutive frames);
+KickSight makes none, and has a camera on 98.6% of frames instead of 95.3%. On the test games this raises the action
+model's mAP@1 from 60.0 to 70.5 (figure above).
 
 ## How it works
 
@@ -92,13 +109,34 @@ The 12 SN-BAS classes are mapped to 3: PASS, HIGH PASS, CROSS, THROW IN → pass
 ## Project structure
 
 ```
-kicksight/      detection/ · calibration/ · actions/ · pipeline.py (video → events)
-evaluation/     extra evaluations on SoccerNet Game State
-scripts/        downloads, action-model training
-demo/           demo GIFs, figures and the scripts that make them
-docs/           full experiment log
-tests/          44 unit tests
-third_party/    PnLCalib (git submodule)
+kicksight/
+├── pipeline.py                 # video -> tracks + calibration (+ --live action spotting)
+├── export_results.py           # SoccerNet-format predictions, events.csv, demo clips for the test games
+├── paths.py                    # every path the project reads or writes
+├── detection/
+│   ├── detect_track.py         # YOLO26 + ByteTrack -> tracks.csv, ball.csv
+│   ├── train_detector.py       # fine-tune YOLO26-m
+│   └── export_engine.py        # TensorRT engine for the detector
+├── calibration/
+│   ├── keypoint_calib.py       # pitch landmarks + PnLCalib per sampled frame
+│   ├── keypoint_models.py      # ViTPose-S / HRNet keypoint networks
+│   ├── ptz_refit.py            # one camera position per shot, pan/tilt/zoom per frame
+│   ├── motion_tracking.py      # optical-flow camera tracking across gaps
+│   ├── closeup_gate.py         # reject unsupported close-up frames
+│   ├── build_keypoint_dataset.py, train_keypoints.py
+│   └── trt_engine.py, export_vitpose_engine.py
+└── actions/
+    ├── features.py             # tracks + homography -> pitch-coordinate windows
+    ├── model.py                # ActionHead (Transformer)
+    ├── soccertrack.py          # SoccerTrack v2 -> training halves
+    ├── train.py, evaluate.py   # one fold; ensemble scoring + threshold tuning
+    └── live.py                 # spot actions on a growing video
+evaluation/                     # SoccerNet-GSR detection / role / minimap checks, coverage, held-out comparison
+scripts/                        # downloads and the 5-fold training run
+demo/                           # demo GIFs, figures, predictions, and the scripts that make them
+docs/RESULTS.md                 # full experiment log
+tests/test_pipeline.py          # 44 unit tests
+third_party/PnLCalib            # git submodule (GPL-2.0)
 ```
 
 ## License
