@@ -8,7 +8,7 @@ Differences from the v1 builders (features_pitch / features_calibrated):
   * players are ordered nearest-to-ball first
   * bounding-box size features are zeroed: they are not comparable between the
     panoramic training footage and broadcast footage
-  * labels follow the proposal: pass = PASS/HIGH PASS/CROSS/THROW IN,
+  * 3-class labels: pass = PASS/HIGH PASS/CROSS/THROW IN,
     kick = SHOT, goal = GOAL
 """
 from __future__ import annotations
@@ -30,7 +30,7 @@ MAX_BALL_SPEED = 40.0   # m/s
 
 
 def load_events(labels_json, num_frames, fps=FPS):
-    """-> sorted list of (frame, class_idx) under the proposal's 3-class mapping."""
+    """-> sorted list of (frame, class_idx) under the 3-class mapping."""
     ev = []
     for a in json.load(open(labels_json, encoding="utf-8"))["annotations"]:
         c = LABEL_MAP.get(a["label"].upper())

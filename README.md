@@ -4,7 +4,7 @@ KickSight watches a broadcast soccer video and marks the moment of every **pass*
 It finds the players and the ball, works out where the camera is pointing so that every position can be placed on the
 pitch in metres, and spots the actions from those pitch positions over time.
 
-CSE 6367 Computer Vision project, on the SoccerNet Ball Action Spotting 2025 data (SN-BAS-2025, English Championship).
+Trained and evaluated on the SoccerNet Ball Action Spotting 2025 data (SN-BAS-2025, English Championship).
 
 ## Results
 

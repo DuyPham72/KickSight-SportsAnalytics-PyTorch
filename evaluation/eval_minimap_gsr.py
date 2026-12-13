@@ -1,4 +1,4 @@
-"""Pitch localisation error in metres (proposal eq. 8) on SoccerNet-GSR.
+"""Pitch localisation error in metres on SoccerNet-GSR.
 
 SoccerNet Game State Reconstruction clips carry ground-truth pitch positions for
 every player, referee and ball box. The ground-truth image boxes are projected

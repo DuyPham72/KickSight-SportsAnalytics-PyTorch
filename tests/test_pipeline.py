@@ -103,7 +103,7 @@ class BallTrack(unittest.TestCase):
 
 
 class Labels(unittest.TestCase):
-    def test_label_map_follows_proposal(self):
+    def test_label_map(self):
         self.assertEqual({k for k, v in D.LABEL_MAP.items() if v == 0}, {"PASS", "HIGH PASS", "CROSS", "THROW IN"})
         self.assertEqual(D.LABEL_MAP["SHOT"], 1); self.assertEqual(D.LABEL_MAP["GOAL"], 2)
         for other in ("DRIVE", "HEADER", "FREE KICK", "OUT"):

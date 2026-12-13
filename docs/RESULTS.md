@@ -259,7 +259,7 @@ Uncertainty, test games (95% interval, block bootstrap over one-minute blocks, 2
 Pass is tight; kick is +-0.13; the goal interval is nearly the whole range, i.e. 6 goals cannot support a claim.
 The pass gain over image coordinates (+0.13) is far outside both intervals.
 
-With and without valid pitch features (proposal's minimum comparison), final system #8 on the test games:
+With and without valid pitch features, final system #8 on the test games:
 
 | input | pass F1 | kick F1 | goal F1 | mAP@1 |
 |---|---|---|---|---|
@@ -340,7 +340,7 @@ Per-class accuracy at the default thresholds: most line classes 77-90%. Weak: si
 (near touchline, usually only partly in view), big rect. right bottom 55.8%, big rect. left bottom 61.3%,
 middle line 71.1%. Overall precision 73.0%, recall 94.6%.
 
-### Pitch localisation error in metres (proposal eq. 8), SoccerNet-GSR valid, 58 clips of 30 s
+### Pitch localisation error in metres, SoccerNet-GSR valid, 58 clips of 30 s
 
 Ground-truth image boxes are projected with our homography and compared with the ground-truth pitch
 position, so this isolates calibration from detection. Raw is scored on every 5th frame, refined on all
@@ -387,7 +387,7 @@ frames. As on the match video, the refit masks players (boxes from our detector)
 | Reading - Fulham | test | 57.1% | 78.4% | 91.3% |
 | Stoke - Huddersfield | test | 58.1% | 82.4% | 95.2% |
 
-Proposal video metrics on full games (refined):
+Video metrics on full games (refined):
 
 | game | role | frames valid | reliable (valid and <= 5 px reprojection) | reprojection px | jitter median px (p95) | glitch frames | speeds > 12 m/s | players off pitch | events on valid frame |
 |---|---|---|---|---|---|---|---|---|---|
@@ -826,11 +826,10 @@ Missed passes on the validation game, single model (223 of 778): 34% no calibrat
 
 `python -m unittest discover -s tests` - 44 tests (timeline, interpolation, ball track, labels, event
 matching, goal rule, model/checkpoint, inference, calibration, close-up gate). All pass.
-The proposal says 28; those were never in the repository, these replace them.
 
-## 5. Changes from the proposal
+## 5. Changes from the initial design
 
-| proposal | what was done | why |
+| initial design | what was done | why |
 |---|---|---|
 | PnLCalib frame-by-frame calibration with its own line refinement | fixed-camera 3-DoF pan/tilt/zoom refit on top of PnLCalib, with line-pixel alignment and gating; since 2026-12-05 the keypoints come from ViTPose-S trained on PnLCalib's labels | per-frame output jittered 4-7 px and jumped; the refit removes that |
 | ActionHead: d=128, three dilated convolutions, 75-frame (3 s) windows | same ActionHead, d=192, five dilated convolutions, 175-frame (7 s) windows | validation pass/kick F1 0.715/0.508 -> 0.757/0.739 |
@@ -842,7 +841,7 @@ The proposal says 28; those were never in the repository, these replace them.
 | 28 unit tests | 43 | see section 4 |
 | jersey OCR (optional) | not done | optional |
 
-Proposal's minimum comparisons, all in section 1: image vs pitch coordinates (#1 vs #5), learned vs
+Key comparisons, all in section 1: image vs pitch coordinates (#1 vs #5), learned vs
 rule-based pass (#5 vs #2), fixed vs tuned post-processing (pass F1 0.786 at the default 0.5 / 25 frames
 vs 0.802 tuned; kick and goal unchanged).
 

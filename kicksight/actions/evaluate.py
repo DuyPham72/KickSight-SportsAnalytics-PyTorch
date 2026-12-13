@@ -1,4 +1,4 @@
-"""Evaluate a stage-2 checkpoint on SN-BAS under the proposal's protocol.
+"""Evaluate a stage-2 checkpoint on SN-BAS under the held-out protocol.
 
   * thresholds / NMS are tuned per class on the validation games only, then frozen
   * test games are scored once: per-class P/R/F1 with TP/FP/FN, 3-class macro-F1
