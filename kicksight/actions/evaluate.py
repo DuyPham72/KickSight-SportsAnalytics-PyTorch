@@ -130,6 +130,8 @@ def main():
     ap.add_argument("--learned-goal", action="store_true", help="use the network's goal output instead of the geometric rule")
     ap.add_argument("--fallback-ckpt", type=Path, default=None, help="image-mode checkpoint used where no homography exists")
     ap.add_argument("--fallback-scale", type=float, default=0.7)
+    ap.add_argument("--video-dir", type=Path, default=None, help="video-branch scores, <dir>/<game>.npy (kicksight/actions/video.py)")
+    ap.add_argument("--video-weight", type=float, default=0.0, help="late fusion: pass/kick = (1 - w) * positions + w * video")
     ap.add_argument("--out", type=Path, default=None)
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()
@@ -154,6 +156,10 @@ def main():
 
     def scores(games, mode):
         out = [ensemble(g) for g in games]
+        if args.video_dir is not None and args.video_weight > 0:
+            for g, p in zip(games, out):
+                v = np.load(args.video_dir / f"{g.name}.npy").astype(np.float32)[:len(p)]
+                p[:len(v), :2] = (1 - args.video_weight) * p[:len(v), :2] + args.video_weight * v
         if fb is not None and mode == "pitch":
             for g, p in zip(games, out):
                 gi = load_game(g.name, "image", args)
@@ -162,7 +168,7 @@ def main():
                                    args.fallback_scale * D.frame_probs(fb, gi, args.device)[:, 0])
         return out
 
-    results = {"ckpt": [str(c) for c in args.ckpt], "goal": "learned" if args.learned_goal else "rule", "val_games": args.val, "test_games": args.test, "rows": []}
+    results = {"ckpt": [str(c) for c in args.ckpt], "video_weight": args.video_weight, "goal": "learned" if args.learned_goal else "rule", "val_games": args.val, "test_games": args.test, "rows": []}
     for mode in args.modes:
         va = [load_game(n, mode, args) for n in args.val]; te = [load_game(n, mode, args) for n in args.test]
         pva, pte = scores(va, mode), scores(te, mode)

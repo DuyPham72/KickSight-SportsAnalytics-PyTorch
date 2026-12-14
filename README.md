@@ -13,9 +13,70 @@ Green banner = correct prediction, red = false alarm, yellow = missed. Video: So
 
 Two held-out test games of SoccerNet SN-BAS-2025, never used for training or tuning:
 
-| pass F1 | kick F1 | goal F1 | macro-F1 | mAP@1 | speed (RTX 4070 Laptop) |
-|---|---|---|---|---|---|
-| **0.870** | **0.618** | **0.800** | **0.763** | **70.5** | 2.75× faster than real time |
+| | pass F1 | kick F1 | goal F1 | macro-F1 | mAP@1 | speed (RTX 4070 Laptop) |
+|---|---|---|---|---|---|---|
+| **KickSight** | **0.870** | 0.618 | **0.800** | **0.763** | **70.5** | 2.75× faster than real time |
+| same action model, per-frame calibration | 0.801 | 0.620 | 0.769 | 0.730 | 60.0 | |
+
+**What the numbers mean**
+
+- **F1 (per class)** balances precision (how many predicted events are real) and recall (how many real events are
+  found). A prediction counts as correct only if it is within **1 second** of the labelled event. 0.870 for pass means
+  most of the 2,057 test passes are found with few false alarms. Kicks (shots, 44 in the test games) look
+  like hard passes, so they are the hardest class; there are only 6 goals.
+- **macro-F1** is the plain average of the three F1 scores. Every class counts equally, so the handful of goals and
+  shots weigh as much as the thousands of passes: a model cannot score well by being good at passes alone.
+- **mAP@1** is SoccerNet's official metric for this task, computed with SoccerNet's own evaluator. It ranks all
+  predictions by confidence and measures how well real events are ranked above false ones (average precision, 1 s
+  tolerance, averaged over the classes). It needs no decision threshold, so it shows the quality of the scores
+  themselves. The +10.5 points over per-frame calibration come only from the camera model: same detections, same
+  action model.
+- **Speed** is the whole pipeline (detection, calibration, action spotting) on one laptop GPU: 5 minutes of video in
+  109 s. It can run live on a broadcast.
+
+With 44 shots and 6 goals, one more or one fewer changes those F1 scores a lot; pass F1 and mAP@1 are the most
+reliable numbers.
+
+**Per-frame calibration vs KickSight**
+
+Both start from the same landmarks (ViTPose-S) on the same frames and feed the same action model. Per-frame calibration
+fits a new, independent camera to every frame. KickSight fits one fixed camera position per shot, lets only pan, tilt
+and zoom change from frame to frame, follows the camera with optical flow between frames with lines, and rejects
+close-ups. What that changes:
+
+| | per-frame calibration | KickSight |
+|---|---|---|
+| frames with a camera (test games) | 65.6% | 66.8% |
+| jitter: jump of the image centre on the pitch in 0.2 s, median / worst 1% | 0.34 m / 83.5 m | 0.14 m / 1.6 m |
+| 0.2 s steps with a jump over 5 m (no real camera moves that fast) | 5.4% | 0.1% |
+| frames where the camera points more than 5 m outside the pitch | 0.87% | <0.01% |
+| passes found at 90% precision (test games) | 69% | 84% |
+| validation games, pass / kick / goal F1 | 0.678 / 0.506 / 0.400 | 0.775 / 0.576 / 0.429 |
+| test games, mAP@1 | 60.0 | 70.5 |
+
+<p align="center"><img src="demo/figures/camera_stability.png" width="900"></p>
+
+*Left: where the centre of the image lands on the pitch over one test minute. KickSight (green) follows the play the
+way a camera operator pans; per-frame calibration (grey) mostly agrees but keeps jumping to the other half of the pitch
+or off it for a frame. Middle: over both test games, 1 step in 20 jumps more than 5 m in 0.2 s with per-frame
+calibration, 1 in 1,000 with KickSight. Right: per-frame calibration points the camera far outside the pitch on almost
+1 frame in 100.*
+
+Every such jump moves all players and the ball at once. A pass is the ball moving quickly from one player to another,
+so a jump looks like a pass that did not happen, and fast ball movement, the main sign of a real pass, becomes less
+reliable.
+
+<p align="center"><img src="demo/figures/precision_recall.png" width="860"></p>
+
+*Same action model and same test games; only the calibration changes. Left: if 9 out of 10 predicted passes must be
+real, KickSight finds 84% of the 2,057 passes and per-frame calibration 69%, about 300 more passes found at the same
+error rate. Right: mAP@1 is the mean of the three average precisions; KickSight is higher for every class.*
+
+The test F1 scores look closer (macro-F1 0.763 vs 0.730) for three reasons. F1 is measured at one decision threshold,
+chosen on the validation games, and that threshold absorbs part of the noise. A prediction may be up to 1 s off, which
+forgives small timing errors. And the test games have only 44 shots and 6 goals, so kick and goal F1 move with one
+event either way. The measures that use all predictions and many events show the difference: pass AP 76.5 → 86.2,
+mAP@1 60.0 → 70.5, and pass F1 on the 5 validation games +0.10.
 
 Full experiment log: [docs/RESULTS.md](docs/RESULTS.md). More demos and figures: [demo/](demo/).
 
@@ -56,6 +117,13 @@ fitted per shot (PTZ refit), optical flow carries the camera through moments wit
 
 <p align="center"><img src="demo/figures/homography_broadcast.png" width="860"><br>
 <em>Landmarks found in the frame, the pitch model fitted through them (H), and the players placed on the pitch in metres.</em></p>
+
+A broadcast does not always show the main wide camera. Only wide play can be mapped to the pitch; the other views are
+left without a homography rather than given a wrong one:
+
+<p align="center"><img src="demo/figures/camera_views.png" width="900"><br>
+<em>Share of all frames of the two test games. About 1 test pass in 20 (104 of 2,057) happens during a close-up. With
+no positions on the pitch there, many of them are missed.</em></p>
 
 **3. Action spotting.** A Transformer reads 7 s of player and ball positions in metres; a 5-model ensemble scores passes
 and kicks, and a rule detects the ball crossing the goal line.
@@ -134,6 +202,7 @@ kicksight/
     ├── model.py                # ActionHead (Transformer)
     ├── soccertrack.py          # SoccerTrack v2 -> training halves
     ├── train.py, evaluate.py   # one fold; ensemble scoring + threshold tuning
+    ├── video.py                # optional pixel model for pass/kick, blended in by evaluate.py --video-dir
     └── live.py                 # spot actions on a growing video
 evaluation/                     # SoccerNet-GSR detection / role / minimap checks, coverage, held-out comparison
 scripts/                        # downloads and the 5-fold training run
@@ -153,7 +222,7 @@ and [SoccerNet](https://www.soccer-net.org/).
 ## Credits
 
 The 30-second broadcast clip in the demo (`demo/reading_fulham_broadcast.gif`, `demo/reading_fulham_broadcast.mp4`) and
-the frames in `demo/figures/homography_broadcast.png` and `demo/figures/detection.png` (the latter taken from that clip) are from the [SoccerNet](https://www.soccer-net.org/) Ball Action
+the frames in `demo/figures/homography_broadcast.png`, `demo/figures/detection.png` and `demo/figures/camera_views.png` (the latter two taken from that clip) are from the [SoccerNet](https://www.soccer-net.org/) Ball Action
 Spotting 2025 dataset (Reading – Fulham, English Championship, 1 October 2019). They are shown with the permission of
 the SoccerNet team. All rights to the footage remain with its owners; it may not be reused from this repository. To
 work with the full dataset, sign the [SoccerNet NDA](https://www.soccer-net.org/data).

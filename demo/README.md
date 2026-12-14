@@ -14,6 +14,9 @@ ball positions and predicted actions, in the camera's view and on a top-down pit
 | `calibration_side_by_side.gif` | the same 20 s and the same detected players through per-frame calibration (the usual approach, left) and KickSight (right) |
 | `figures/detection.png` | step 1 on one broadcast frame: boxes by class, track ids, each player's last 2 s (`python demo/make_detection_figure.py`; SoccerNet footage from the permitted clip) |
 | `figures/homography_broadcast.png` | one broadcast frame placed on the pitch: 19 landmarks found, the pitch model fitted through them, players in the image and in metres (SoccerNet footage, shown with permission) |
+| `figures/camera_stability.png` | per-frame calibration vs KickSight: where the image centre lands on the pitch over one test minute, jitter over both test games, cameras pointing far outside the pitch (`python demo/make_comparison.py`) |
+| `figures/precision_recall.png` | what mAP@1 60.0 vs 70.5 means: pass precision-recall curves and average precision per class (`python demo/make_comparison.py`) |
+| `figures/camera_views.png` | the broadcast camera views (wide, close-up, others) and which can be mapped to the pitch, with their share of the test frames (`python demo/make_camera_views_figure.py`; SoccerNet footage from the permitted clip) |
 | `figures/homography.png` | the same frame without broadcast pixels: the 19 landmarks found, the pitch model fitted through them, and the players in camera view and in metres (`python demo/make_homography_figure.py`) |
 | `figures/pipeline.png` | the three stages, what each uses and what each achieves (`python demo/make_pipeline_figure.py`) |
 | `figures/why_pitch_coordinates.png` | the same action model on image pixels, per-frame calibration and KickSight (test macro-F1 and mAP@1) |
