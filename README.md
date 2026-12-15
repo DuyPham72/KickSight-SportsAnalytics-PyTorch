@@ -78,6 +78,11 @@ forgives small timing errors. And the test games have only 44 shots and 6 goals,
 event either way. The measures that use all predictions and many events show the difference: pass AP 76.5 → 86.2,
 mAP@1 60.0 → 70.5, and pass F1 on the 5 validation games +0.10.
 
+**Tried and not adopted.** A second model that reads the broadcast pixels (a small CNN, 5 folds like the action
+model), blended into the pass and kick scores, found one more shot on the test games (macro-F1 0.769 vs 0.763, mAP@1
+70.8 vs 70.5). That is well within the noise, and it would roughly double the run time, so KickSight uses positions
+only.
+
 Full experiment log: [docs/RESULTS.md](docs/RESULTS.md). More demos and figures: [demo/](demo/).
 
 ## What makes KickSight different
@@ -202,7 +207,7 @@ kicksight/
     ├── model.py                # ActionHead (Transformer)
     ├── soccertrack.py          # SoccerTrack v2 -> training halves
     ├── train.py, evaluate.py   # one fold; ensemble scoring + threshold tuning
-    ├── video.py                # optional pixel model for pass/kick, blended in by evaluate.py --video-dir
+    ├── video.py                # experimental pixel model for pass/kick (not used; see Results)
     └── live.py                 # spot actions on a growing video
 evaluation/                     # SoccerNet-GSR detection / role / minimap checks, coverage, held-out comparison
 scripts/                        # downloads and the 5-fold training run

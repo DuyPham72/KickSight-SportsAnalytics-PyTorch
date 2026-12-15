@@ -131,7 +131,8 @@ def main():
     ap.add_argument("--fallback-ckpt", type=Path, default=None, help="image-mode checkpoint used where no homography exists")
     ap.add_argument("--fallback-scale", type=float, default=0.7)
     ap.add_argument("--video-dir", type=Path, default=None, help="video-branch scores, <dir>/<game>.npy (kicksight/actions/video.py)")
-    ap.add_argument("--video-weight", type=float, default=0.0, help="late fusion: pass/kick = (1 - w) * positions + w * video")
+    ap.add_argument("--video-weight", type=float, nargs="+", default=[0.0], help="late fusion: pass/kick = (1 - w) * positions + w * video; "
+                    "one weight for both or two (pass, kick)")
     ap.add_argument("--out", type=Path, default=None)
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()
@@ -156,10 +157,11 @@ def main():
 
     def scores(games, mode):
         out = [ensemble(g) for g in games]
-        if args.video_dir is not None and args.video_weight > 0:
+        if args.video_dir is not None and max(args.video_weight) > 0:
+            w = np.resize(np.float32(args.video_weight), 2)
             for g, p in zip(games, out):
                 v = np.load(args.video_dir / f"{g.name}.npy").astype(np.float32)[:len(p)]
-                p[:len(v), :2] = (1 - args.video_weight) * p[:len(v), :2] + args.video_weight * v
+                p[:len(v), :2] = (1 - w) * p[:len(v), :2] + w * v
         if fb is not None and mode == "pitch":
             for g, p in zip(games, out):
                 gi = load_game(g.name, "image", args)
