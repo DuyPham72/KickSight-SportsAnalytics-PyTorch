@@ -18,70 +18,31 @@ Two held-out test games of SoccerNet SN-BAS-2025, never used for training or tun
 | **KickSight** | **0.870** | 0.618 | **0.800** | **0.763** | **70.5** | 2.75× faster than real time |
 | same action model, per-frame calibration | 0.801 | 0.620 | 0.769 | 0.730 | 60.0 | |
 
-**What the numbers mean**
+- **F1**: balance of precision and recall; a prediction must be within 1 s of the real event.
+- **macro-F1**: mean F1 of the three classes, so rare shots and goals count as much as passes.
+- **mAP@1**: SoccerNet's official metric; ranking quality of all predictions, no threshold needed.
+- The test games have 2,057 passes but only 44 shots and 6 goals, so pass F1 and mAP@1 are the most reliable numbers.
 
-- **F1 (per class)** balances precision (how many predicted events are real) and recall (how many real events are
-  found). A prediction counts as correct only if it is within **1 second** of the labelled event. 0.870 for pass means
-  most of the 2,057 test passes are found with few false alarms. Kicks (shots, 44 in the test games) look
-  like hard passes, so they are the hardest class; there are only 6 goals.
-- **macro-F1** is the plain average of the three F1 scores. Every class counts equally, so the handful of goals and
-  shots weigh as much as the thousands of passes: a model cannot score well by being good at passes alone.
-- **mAP@1** is SoccerNet's official metric for this task, computed with SoccerNet's own evaluator. It ranks all
-  predictions by confidence and measures how well real events are ranked above false ones (average precision, 1 s
-  tolerance, averaged over the classes). It needs no decision threshold, so it shows the quality of the scores
-  themselves. The +10.5 points over per-frame calibration come only from the camera model: same detections, same
-  action model.
-- **Speed** is the whole pipeline (detection, calibration, action spotting) on one laptop GPU: 5 minutes of video in
-  109 s. It can run live on a broadcast.
+**Why the camera model matters.** Same landmarks, same action model; only the calibration differs. Per-frame
+calibration fits a new camera on every frame; KickSight fits one camera per shot and only lets pan, tilt and zoom move.
 
-With 44 shots and 6 goals, one more or one fewer changes those F1 scores a lot; pass F1 and mAP@1 are the most
-reliable numbers.
-
-**Per-frame calibration vs KickSight**
-
-Both start from the same landmarks (ViTPose-S) on the same frames and feed the same action model. Per-frame calibration
-fits a new, independent camera to every frame. KickSight fits one fixed camera position per shot, lets only pan, tilt
-and zoom change from frame to frame, follows the camera with optical flow between frames with lines, and rejects
-close-ups. What that changes:
-
-| | per-frame calibration | KickSight |
+| | per-frame | KickSight |
 |---|---|---|
-| frames with a camera (test games) | 65.6% | 66.8% |
-| jitter: jump of the image centre on the pitch in 0.2 s, median / worst 1% | 0.34 m / 83.5 m | 0.14 m / 1.6 m |
-| 0.2 s steps with a jump over 5 m (no real camera moves that fast) | 5.4% | 0.1% |
-| frames where the camera points more than 5 m outside the pitch | 0.87% | <0.01% |
-| passes found at 90% precision (test games) | 69% | 84% |
-| validation games, pass / kick / goal F1 | 0.678 / 0.506 / 0.400 | 0.775 / 0.576 / 0.429 |
-| test games, mAP@1 | 60.0 | 70.5 |
+| jitter of the image centre in 0.2 s, median / worst 1% | 0.34 / 83.5 m | 0.14 / 1.6 m |
+| frames pointing > 5 m outside the pitch | 0.87% | <0.01% |
+| passes found at 90% precision | 69% | 84% |
 
 <p align="center"><img src="demo/figures/camera_stability.png" width="900"></p>
 
-*Left: where the centre of the image lands on the pitch over one test minute. KickSight (green) follows the play the
-way a camera operator pans; per-frame calibration (grey) mostly agrees but keeps jumping to the other half of the pitch
-or off it for a frame. Middle: over both test games, 1 step in 20 jumps more than 5 m in 0.2 s with per-frame
-calibration, 1 in 1,000 with KickSight. Right: per-frame calibration points the camera far outside the pitch on almost
-1 frame in 100.*
-
-Every such jump moves all players and the ball at once. A pass is the ball moving quickly from one player to another,
-so a jump looks like a pass that did not happen, and fast ball movement, the main sign of a real pass, becomes less
-reliable.
+*Per-frame calibration (grey) keeps jumping across or off the pitch; KickSight (green) pans smoothly. Each jump moves
+every player and the ball at once, which looks like a pass that never happened.*
 
 <p align="center"><img src="demo/figures/precision_recall.png" width="860"></p>
 
-*Same action model and same test games; only the calibration changes. Left: if 9 out of 10 predicted passes must be
-real, KickSight finds 84% of the 2,057 passes and per-frame calibration 69%, about 300 more passes found at the same
-error rate. Right: mAP@1 is the mean of the three average precisions; KickSight is higher for every class.*
+*At the same error rate, KickSight finds about 300 more passes, and its average precision is higher for every class.*
 
-The test F1 scores look closer (macro-F1 0.763 vs 0.730) for three reasons. F1 is measured at one decision threshold,
-chosen on the validation games, and that threshold absorbs part of the noise. A prediction may be up to 1 s off, which
-forgives small timing errors. And the test games have only 44 shots and 6 goals, so kick and goal F1 move with one
-event either way. The measures that use all predictions and many events show the difference: pass AP 76.5 → 86.2,
-mAP@1 60.0 → 70.5, and pass F1 on the 5 validation games +0.10.
-
-**Tried and not adopted.** A second model that reads the broadcast pixels (a small CNN, 5 folds like the action
-model), blended into the pass and kick scores, found one more shot on the test games (macro-F1 0.769 vs 0.763, mAP@1
-70.8 vs 70.5). That is well within the noise, and it would roughly double the run time, so KickSight uses positions
-only.
+Not adopted: a pixel-based video model blended in added one shot on test (macro-F1 0.769), within noise, at about
+twice the run time.
 
 Full experiment log: [docs/RESULTS.md](docs/RESULTS.md). More demos and figures: [demo/](demo/).
 
